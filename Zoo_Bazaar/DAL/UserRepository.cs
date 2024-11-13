@@ -1,0 +1,169 @@
+﻿using Shared;
+using System;
+using System.Data.SqlClient;
+
+namespace DAL
+{
+    public class UserRepository : IUserRepository
+    {
+        private string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123";
+
+        public LoginStatus CheckNonUserCredentials(string email, string password, out int roleId)
+        {
+            roleId = -1;
+            try
+            {
+                string query = "SELECT RoleID, Password FROM Employees WHERE Email = @Email";
+
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    conn.Open();
+                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Email", email);
+
+                        using (SqlDataReader reader = cmd.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                string storedPassword = reader.GetString(1);
+                                roleId = reader.GetInt32(0);
+
+                                if (password != storedPassword)
+                                {
+                                    return LoginStatus.InvalidPassword;
+                                }
+
+                                return LoginStatus.Success;
+                            }
+                            else
+                            {
+                                return LoginStatus.UserNotFound;
+                            }
+                        }
+                    }
+                }
+            }
+            catch (SqlException)
+            {
+                return LoginStatus.DatabaseError;
+            }
+            catch (Exception)
+            {
+                return LoginStatus.DatabaseError;
+            }
+        }
+
+        public LoginStatus CheckUserCredentials(string email, string password, out int roleId)
+        {
+            roleId = -1;
+            try
+            {
+                string query = "SELECT RoleID, Password FROM Customers WHERE Email = @Email";
+
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    conn.Open();
+                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Email", email);
+
+                        using (SqlDataReader reader = cmd.ExecuteReader())
+                        {
+                            if (reader.Read())
+                            {
+                                string storedPassword = reader.GetString(1);
+                                roleId = reader.GetInt32(0);
+
+                                if (password != storedPassword)
+                                {
+                                    return LoginStatus.InvalidPassword;
+                                }
+
+                                return LoginStatus.Success;
+                            }
+                            else
+                            {
+                                return LoginStatus.UserNotFound;
+                            }
+                        }
+                    }
+                }
+            }
+            catch (SqlException)
+            {
+                return LoginStatus.DatabaseError;
+            }
+            catch (Exception)
+            {
+                return LoginStatus.DatabaseError;
+            }
+        }
+
+        public LoginStatus CheckDesktopLogin(string email, string password)
+        {
+            int roleId;
+            var status = CheckNonUserCredentials(email, password, out roleId);
+
+            if (status == LoginStatus.Success)
+            {
+                if (roleId == 1 || roleId == 2 || roleId == 3)
+                {
+                    return LoginStatus.Success;
+                }
+
+                return LoginStatus.NotAdmin;
+            }
+
+            return status;
+        }
+
+        public LoginStatus CheckWebLogin(string email, string password)
+        {
+            int roleId;
+            var status = CheckUserCredentials(email, password, out roleId);
+
+            if (status == LoginStatus.Success)
+            {
+                if (roleId == 4)
+                {
+                    return LoginStatus.Success;
+                }
+
+                return LoginStatus.NotUser;
+            }
+
+            return status;
+        }
+
+        public bool RegisterUser(string email, string password, string firstName, string lastName, int roleId)
+        {
+            try
+            {
+                string fullName = $"{firstName} {lastName}";
+
+                string query = "INSERT INTO Customers (Email, Password, FullName, RoleID) VALUES (@Email, @Password, @FullName, @RoleID)";
+
+                using (SqlConnection conn = new SqlConnection(connectionString))
+                {
+                    conn.Open();
+                    using (SqlCommand cmd = new SqlCommand(query, conn))
+                    {
+                        cmd.Parameters.AddWithValue("@Email", email);
+                        cmd.Parameters.AddWithValue("@Password", password);
+                        cmd.Parameters.AddWithValue("@FullName", fullName);
+                        cmd.Parameters.AddWithValue("@RoleID", roleId);
+
+                        int rowsAffected = cmd.ExecuteNonQuery();
+                        return rowsAffected > 0;
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Console.WriteLine($"An error occurred: {ex.Message}");
+                return false;
+            }
+        }
+    }
+}

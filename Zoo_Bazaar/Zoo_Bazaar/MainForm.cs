@@ -1,0 +1,119 @@
+﻿using BLL;
+using DAL;
+using System;
+using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Runtime.InteropServices;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows.Forms;
+
+namespace Zoo_Bazaar
+{
+    public partial class MainPage : Form
+    {
+        public const int WM_NCLBUTTONDOWN = 0xA1;
+        public const int HT_CAPTION = 0x2;
+
+
+        [DllImport("user32.dll")]
+        public static extern int SendMessage(IntPtr hWnd, int Msg, int wParam, int lParam);
+        [DllImport("user32.dll")]
+        public static extern bool ReleaseCapture();
+        public MainPage()
+        {
+            InitializeComponent();
+            MainPanel.Height = BtnEmployees.Height;
+            MainPanel.Top = BtnEmployees.Top;
+            MainPanel.Left = BtnEmployees.Left;
+            BtnEmployees.BackColor = Color.FromArgb(46, 51, 73);
+            this.MouseDown += new MouseEventHandler(MainPage_MouseDown);
+        }
+        public void loadform(object Form)
+        {
+            if (this.MainPanel.Controls.Count > 0)
+                this.MainPanel.Controls.RemoveAt(0);
+            Form f = Form as Form;
+            f.TopLevel = false;
+            f.Dock = DockStyle.Fill;
+            this.MainPanel.Controls.Add(f);
+            this.MainPanel.Tag = f;
+            f.Show();
+        }
+        private void BtnEmployees_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IEmployeeRepository employeeRepository = new EmployeeRepository();
+            IEmployeeService employeeService = new EmployeeService(employeeRepository);
+            buttonDesigner.ButtonDesign(new AddEmployeeForm(), PnlNav, BtnEmployees);
+
+        }
+
+        private void BtnAnimals_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IAnimalRepository animalRepository = new AnimalRepository();
+            ICategoryRepository categoryRepository = new CategoryRepository();
+            IAnimalService animalService = new AnimalService(animalRepository, categoryRepository);
+            buttonDesigner.ButtonDesign(new AddAnimalForm(animalService), PnlNav, BtnAnimals);
+
+        }
+
+        private void BtnSettings_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            buttonDesigner.ButtonDesign(new SettingsForm(), PnlNav, BtnSettings);
+        }
+
+        private void CloseApp_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
+
+        private void MinimizeBtn_Click(object sender, EventArgs e)
+        {
+            this.WindowState = FormWindowState.Minimized;
+        }
+
+        private void BtnMaximize_Click(object sender, EventArgs e)
+        {
+            if (this.WindowState == FormWindowState.Maximized)
+            {
+
+                this.WindowState = FormWindowState.Normal;
+            }
+            else
+            {
+
+                this.WindowState = FormWindowState.Maximized;
+            }
+        }
+
+        private void MainPage_MouseDown(object sender, MouseEventArgs e)
+        {
+            if (e.Button == MouseButtons.Left)
+            {
+                ReleaseCapture();
+                SendMessage(Handle, WM_NCLBUTTONDOWN, HT_CAPTION, 0);
+            }
+        }
+
+        private void BtnContract_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IEmployeeRepository employeeRepository = new EmployeeRepository();
+            IEmployeeService employeeService = new EmployeeService(employeeRepository);
+            IContractRepository contractRepository = new ContractRepository();
+            IContractService contractService = new ContractService(contractRepository);
+            buttonDesigner.ButtonDesign(new Salary(employeeRepository, contractRepository), PnlNav, BtnEmployees);
+
+        }
+    }
+}

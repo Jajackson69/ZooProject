@@ -1,0 +1,23 @@
+﻿@page
+@model ZooRealWebsiteProject.Pages.IndexModel
+
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg">
+                <div class="card-header bg-primary text-white">
+                    <h4 class="card-title text-center">Welcome to Our Zoo!</h4>
+                </div>
+                <div class="card-body text-center">
+                    <p>Explore the amazing animals, exhibits, and services we offer. Join us today!</p>
+                    <a href="@Url.Page("/Login")" class="btn btn-primary btn-lg">Log In</a>
+                    <a href="@Url.Page("/Register")" class="btn btn-secondary btn-lg mt-3">Create an Account</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

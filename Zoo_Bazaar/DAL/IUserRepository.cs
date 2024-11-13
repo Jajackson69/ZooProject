@@ -1,0 +1,19 @@
+﻿using Shared;
+
+namespace DAL
+{
+    public interface IUserRepository
+    {
+        // Method to validate user info (email and password)
+        LoginStatus CheckNonUserCredentials(string email, string password, out int roleId);
+
+        // Method to check if the user is authorized to log in on the desktop app
+        LoginStatus CheckDesktopLogin(string email, string password);
+
+        // Method to check if the user is authorized to log in on the web app (role 4 for users)
+        LoginStatus CheckWebLogin(string email, string password);
+
+        // Method to register a new user
+        bool RegisterUser(string email, string password, string firstName, string lastName, int roleId);
+    }
+}
