@@ -115,5 +115,14 @@ namespace Zoo_Bazaar
             buttonDesigner.ButtonDesign(new Salary(employeeRepository, contractRepository), PnlNav, BtnEmployees);
 
         }
+
+        private void guna2ButtonTimeTable_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IScheduleRepository scheduleRepository = new ScheduleRepository();
+            IScheduleService scheduleService = new ScheduleService();
+            buttonDesigner.ButtonDesign(new TimeTable(scheduleService), PnlNav, BtnEmployees);
+        }
     }
 }

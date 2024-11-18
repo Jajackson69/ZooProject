@@ -54,6 +54,8 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges25 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges26 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges27 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges28 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges11 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges12 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             panel1 = new Panel();
@@ -66,6 +68,7 @@
             MinimizeBtn = new Guna.UI2.WinForms.Guna2Button();
             guna2Button6 = new Guna.UI2.WinForms.Guna2Button();
             panel2 = new Panel();
+            BtnContract = new Guna.UI2.WinForms.Guna2Button();
             guna2Button5 = new Guna.UI2.WinForms.Guna2Button();
             PnlNav = new Panel();
             BtnSettings = new Guna.UI2.WinForms.Guna2Button();
@@ -85,7 +88,7 @@
             guna2GradientPanel1 = new Guna.UI2.WinForms.Guna2GradientPanel();
             label4 = new Label();
             label3 = new Label();
-            BtnContract = new Guna.UI2.WinForms.Guna2Button();
+            guna2ButtonTimeTable = new Guna.UI2.WinForms.Guna2Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel2.SuspendLayout();
@@ -124,7 +127,7 @@
             BtnMaximize.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             BtnMaximize.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnMaximize.FillColor = Color.FromArgb(249, 249, 249);
-            BtnMaximize.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnMaximize.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnMaximize.ForeColor = Color.Gray;
             BtnMaximize.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnMaximize.HoverState.ForeColor = Color.White;
@@ -164,20 +167,20 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label9.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.Location = new Point(720, 27);
             label9.Name = "label9";
-            label9.Size = new Size(266, 30);
+            label9.Size = new Size(120, 15);
             label9.TabIndex = 2;
             label9.Text = "Welcome To the App";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.Location = new Point(104, 27);
             label2.Name = "label2";
-            label2.Size = new Size(143, 30);
+            label2.Size = new Size(70, 15);
             label2.TabIndex = 2;
             label2.Text = "Zoo Bazaar";
             // 
@@ -201,7 +204,7 @@
             CloseApp.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             CloseApp.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             CloseApp.FillColor = Color.FromArgb(249, 249, 249);
-            CloseApp.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            CloseApp.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             CloseApp.ForeColor = Color.Gray;
             CloseApp.HoverState.FillColor = Color.Red;
             CloseApp.Image = (Image)resources.GetObject("CloseApp.Image");
@@ -223,7 +226,7 @@
             MinimizeBtn.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             MinimizeBtn.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             MinimizeBtn.FillColor = Color.FromArgb(249, 249, 249);
-            MinimizeBtn.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MinimizeBtn.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             MinimizeBtn.ForeColor = Color.Gray;
             MinimizeBtn.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             MinimizeBtn.HoverState.ForeColor = Color.White;
@@ -246,7 +249,7 @@
             guna2Button6.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             guna2Button6.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2Button6.FillColor = Color.FromArgb(249, 249, 249);
-            guna2Button6.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button6.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button6.ForeColor = Color.Gray;
             guna2Button6.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2Button6.HoverState.ForeColor = Color.White;
@@ -260,6 +263,7 @@
             // 
             // panel2
             // 
+            panel2.Controls.Add(guna2ButtonTimeTable);
             panel2.Controls.Add(BtnContract);
             panel2.Controls.Add(guna2Button5);
             panel2.Controls.Add(PnlNav);
@@ -273,24 +277,49 @@
             panel2.Size = new Size(182, 651);
             panel2.TabIndex = 1;
             // 
+            // BtnContract
+            // 
+            BtnContract.BorderRadius = 20;
+            BtnContract.CustomizableEdges = customizableEdges13;
+            BtnContract.DisabledState.BorderColor = Color.DarkGray;
+            BtnContract.DisabledState.CustomBorderColor = Color.DarkGray;
+            BtnContract.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            BtnContract.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            BtnContract.Dock = DockStyle.Top;
+            BtnContract.FillColor = Color.FromArgb(249, 249, 249);
+            BtnContract.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnContract.ForeColor = Color.Gray;
+            BtnContract.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            BtnContract.HoverState.ForeColor = Color.White;
+            BtnContract.ImageOffset = new Point(5, 0);
+            BtnContract.Location = new Point(0, 236);
+            BtnContract.Name = "BtnContract";
+            BtnContract.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            BtnContract.Size = new Size(182, 45);
+            BtnContract.TabIndex = 25;
+            BtnContract.Text = "Contract";
+            BtnContract.TextAlign = HorizontalAlignment.Left;
+            BtnContract.TextOffset = new Point(10, 0);
+            BtnContract.Click += BtnContract_Click;
+            // 
             // guna2Button5
             // 
             guna2Button5.BorderRadius = 20;
-            guna2Button5.CustomizableEdges = customizableEdges13;
+            guna2Button5.CustomizableEdges = customizableEdges15;
             guna2Button5.DisabledState.BorderColor = Color.DarkGray;
             guna2Button5.DisabledState.CustomBorderColor = Color.DarkGray;
             guna2Button5.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             guna2Button5.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2Button5.Dock = DockStyle.Bottom;
             guna2Button5.FillColor = Color.FromArgb(249, 249, 249);
-            guna2Button5.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button5.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button5.ForeColor = Color.Gray;
             guna2Button5.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2Button5.HoverState.ForeColor = Color.White;
             guna2Button5.ImageOffset = new Point(5, 0);
             guna2Button5.Location = new Point(0, 606);
             guna2Button5.Name = "guna2Button5";
-            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges16;
             guna2Button5.Size = new Size(182, 45);
             guna2Button5.TabIndex = 22;
             guna2Button5.Text = "Logout";
@@ -307,21 +336,21 @@
             // BtnSettings
             // 
             BtnSettings.BorderRadius = 20;
-            BtnSettings.CustomizableEdges = customizableEdges15;
+            BtnSettings.CustomizableEdges = customizableEdges17;
             BtnSettings.DisabledState.BorderColor = Color.DarkGray;
             BtnSettings.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnSettings.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             BtnSettings.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnSettings.Dock = DockStyle.Top;
             BtnSettings.FillColor = Color.FromArgb(249, 249, 249);
-            BtnSettings.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnSettings.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnSettings.ForeColor = Color.Gray;
             BtnSettings.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnSettings.HoverState.ForeColor = Color.White;
             BtnSettings.ImageOffset = new Point(5, 0);
             BtnSettings.Location = new Point(0, 191);
             BtnSettings.Name = "BtnSettings";
-            BtnSettings.ShadowDecoration.CustomizableEdges = customizableEdges16;
+            BtnSettings.ShadowDecoration.CustomizableEdges = customizableEdges18;
             BtnSettings.Size = new Size(182, 45);
             BtnSettings.TabIndex = 17;
             BtnSettings.Text = "Settings";
@@ -332,21 +361,21 @@
             // BtnAnimals
             // 
             BtnAnimals.BorderRadius = 20;
-            BtnAnimals.CustomizableEdges = customizableEdges17;
+            BtnAnimals.CustomizableEdges = customizableEdges19;
             BtnAnimals.DisabledState.BorderColor = Color.DarkGray;
             BtnAnimals.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnAnimals.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             BtnAnimals.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnAnimals.Dock = DockStyle.Top;
             BtnAnimals.FillColor = Color.FromArgb(249, 249, 249);
-            BtnAnimals.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnAnimals.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnAnimals.ForeColor = Color.Gray;
             BtnAnimals.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnAnimals.HoverState.ForeColor = Color.White;
             BtnAnimals.ImageOffset = new Point(5, 0);
             BtnAnimals.Location = new Point(0, 146);
             BtnAnimals.Name = "BtnAnimals";
-            BtnAnimals.ShadowDecoration.CustomizableEdges = customizableEdges18;
+            BtnAnimals.ShadowDecoration.CustomizableEdges = customizableEdges20;
             BtnAnimals.Size = new Size(182, 45);
             BtnAnimals.TabIndex = 18;
             BtnAnimals.Text = "Animals";
@@ -357,21 +386,21 @@
             // BtnEmployees
             // 
             BtnEmployees.BorderRadius = 20;
-            BtnEmployees.CustomizableEdges = customizableEdges19;
+            BtnEmployees.CustomizableEdges = customizableEdges21;
             BtnEmployees.DisabledState.BorderColor = Color.DarkGray;
             BtnEmployees.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnEmployees.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             BtnEmployees.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnEmployees.Dock = DockStyle.Top;
             BtnEmployees.FillColor = Color.FromArgb(249, 249, 249);
-            BtnEmployees.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnEmployees.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnEmployees.ForeColor = Color.Gray;
             BtnEmployees.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnEmployees.HoverState.ForeColor = Color.White;
             BtnEmployees.ImageOffset = new Point(5, 0);
             BtnEmployees.Location = new Point(0, 101);
             BtnEmployees.Name = "BtnEmployees";
-            BtnEmployees.ShadowDecoration.CustomizableEdges = customizableEdges20;
+            BtnEmployees.ShadowDecoration.CustomizableEdges = customizableEdges22;
             BtnEmployees.Size = new Size(182, 45);
             BtnEmployees.TabIndex = 19;
             BtnEmployees.Text = "Emloyees";
@@ -394,7 +423,7 @@
             NameLbl.AutoSize = true;
             NameLbl.Location = new Point(45, 66);
             NameLbl.Name = "NameLbl";
-            NameLbl.Size = new Size(120, 32);
+            NameLbl.Size = new Size(60, 15);
             NameLbl.TabIndex = 1;
             NameLbl.Text = "Welcome ";
             // 
@@ -404,7 +433,7 @@
             guna2CirclePictureBox1.ImageRotate = 0F;
             guna2CirclePictureBox1.Location = new Point(51, 1);
             guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
-            guna2CirclePictureBox1.ShadowDecoration.CustomizableEdges = customizableEdges21;
+            guna2CirclePictureBox1.ShadowDecoration.CustomizableEdges = customizableEdges23;
             guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             guna2CirclePictureBox1.Size = new Size(66, 60);
             guna2CirclePictureBox1.TabIndex = 0;
@@ -436,12 +465,12 @@
             guna2GradientPanel3.BorderRadius = 20;
             guna2GradientPanel3.Controls.Add(label7);
             guna2GradientPanel3.Controls.Add(label8);
-            guna2GradientPanel3.CustomizableEdges = customizableEdges22;
+            guna2GradientPanel3.CustomizableEdges = customizableEdges24;
             guna2GradientPanel3.FillColor = Color.FromArgb(30, 170, 231);
             guna2GradientPanel3.FillColor2 = Color.Salmon;
             guna2GradientPanel3.Location = new Point(766, 46);
             guna2GradientPanel3.Name = "guna2GradientPanel3";
-            guna2GradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges23;
+            guna2GradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges25;
             guna2GradientPanel3.Size = new Size(240, 140);
             guna2GradientPanel3.TabIndex = 0;
             // 
@@ -449,11 +478,11 @@
             // 
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
-            label7.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.White;
             label7.Location = new Point(14, 55);
             label7.Name = "label7";
-            label7.Size = new Size(145, 34);
+            label7.Size = new Size(69, 17);
             label7.TabIndex = 2;
             label7.Text = "Currently ";
             // 
@@ -461,11 +490,11 @@
             // 
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
-            label8.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.White;
             label8.Location = new Point(14, 22);
             label8.Name = "label8";
-            label8.Size = new Size(161, 34);
+            label8.Size = new Size(77, 17);
             label8.TabIndex = 2;
             label8.Text = "Employees";
             // 
@@ -475,12 +504,12 @@
             guna2GradientPanel2.BorderRadius = 20;
             guna2GradientPanel2.Controls.Add(label5);
             guna2GradientPanel2.Controls.Add(label6);
-            guna2GradientPanel2.CustomizableEdges = customizableEdges24;
+            guna2GradientPanel2.CustomizableEdges = customizableEdges26;
             guna2GradientPanel2.FillColor = Color.FromArgb(255, 200, 196);
             guna2GradientPanel2.FillColor2 = Color.FromArgb(30, 170, 231);
             guna2GradientPanel2.Location = new Point(414, 46);
             guna2GradientPanel2.Name = "guna2GradientPanel2";
-            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges25;
+            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges27;
             guna2GradientPanel2.Size = new Size(240, 140);
             guna2GradientPanel2.TabIndex = 0;
             // 
@@ -488,11 +517,11 @@
             // 
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.White;
             label5.Location = new Point(14, 55);
             label5.Name = "label5";
-            label5.Size = new Size(145, 34);
+            label5.Size = new Size(69, 17);
             label5.TabIndex = 2;
             label5.Text = "Currently ";
             // 
@@ -500,11 +529,11 @@
             // 
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
-            label6.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.White;
             label6.Location = new Point(14, 22);
             label6.Name = "label6";
-            label6.Size = new Size(122, 34);
+            label6.Size = new Size(57, 17);
             label6.TabIndex = 2;
             label6.Text = "Animals";
             // 
@@ -514,12 +543,12 @@
             guna2GradientPanel1.BorderRadius = 20;
             guna2GradientPanel1.Controls.Add(label4);
             guna2GradientPanel1.Controls.Add(label3);
-            guna2GradientPanel1.CustomizableEdges = customizableEdges26;
+            guna2GradientPanel1.CustomizableEdges = customizableEdges28;
             guna2GradientPanel1.FillColor = Color.FromArgb(30, 170, 231);
             guna2GradientPanel1.FillColor2 = Color.LightGreen;
             guna2GradientPanel1.Location = new Point(48, 46);
             guna2GradientPanel1.Name = "guna2GradientPanel1";
-            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges27;
+            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges29;
             guna2GradientPanel1.Size = new Size(240, 140);
             guna2GradientPanel1.TabIndex = 0;
             // 
@@ -527,11 +556,11 @@
             // 
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
-            label4.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.White;
             label4.Location = new Point(14, 55);
             label4.Name = "label4";
-            label4.Size = new Size(145, 34);
+            label4.Size = new Size(69, 17);
             label4.TabIndex = 2;
             label4.Text = "Currently ";
             // 
@@ -539,38 +568,38 @@
             // 
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.White;
             label3.Location = new Point(14, 22);
             label3.Name = "label3";
-            label3.Size = new Size(161, 34);
+            label3.Size = new Size(77, 17);
             label3.TabIndex = 2;
             label3.Text = "Employees";
             // 
-            // BtnContract
+            // guna2ButtonTimeTable
             // 
-            BtnContract.BorderRadius = 20;
-            BtnContract.CustomizableEdges = customizableEdges11;
-            BtnContract.DisabledState.BorderColor = Color.DarkGray;
-            BtnContract.DisabledState.CustomBorderColor = Color.DarkGray;
-            BtnContract.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            BtnContract.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            BtnContract.Dock = DockStyle.Top;
-            BtnContract.FillColor = Color.FromArgb(249, 249, 249);
-            BtnContract.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BtnContract.ForeColor = Color.Gray;
-            BtnContract.HoverState.FillColor = Color.FromArgb(30, 170, 231);
-            BtnContract.HoverState.ForeColor = Color.White;
-            BtnContract.ImageOffset = new Point(5, 0);
-            BtnContract.Location = new Point(0, 236);
-            BtnContract.Name = "BtnContract";
-            BtnContract.ShadowDecoration.CustomizableEdges = customizableEdges12;
-            BtnContract.Size = new Size(182, 45);
-            BtnContract.TabIndex = 25;
-            BtnContract.Text = "Contract";
-            BtnContract.TextAlign = HorizontalAlignment.Left;
-            BtnContract.TextOffset = new Point(10, 0);
-            BtnContract.Click += BtnContract_Click;
+            guna2ButtonTimeTable.BorderRadius = 20;
+            guna2ButtonTimeTable.CustomizableEdges = customizableEdges11;
+            guna2ButtonTimeTable.DisabledState.BorderColor = Color.DarkGray;
+            guna2ButtonTimeTable.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2ButtonTimeTable.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2ButtonTimeTable.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2ButtonTimeTable.Dock = DockStyle.Top;
+            guna2ButtonTimeTable.FillColor = Color.FromArgb(249, 249, 249);
+            guna2ButtonTimeTable.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2ButtonTimeTable.ForeColor = Color.Gray;
+            guna2ButtonTimeTable.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            guna2ButtonTimeTable.HoverState.ForeColor = Color.White;
+            guna2ButtonTimeTable.ImageOffset = new Point(5, 0);
+            guna2ButtonTimeTable.Location = new Point(0, 281);
+            guna2ButtonTimeTable.Name = "guna2ButtonTimeTable";
+            guna2ButtonTimeTable.ShadowDecoration.CustomizableEdges = customizableEdges12;
+            guna2ButtonTimeTable.Size = new Size(182, 45);
+            guna2ButtonTimeTable.TabIndex = 26;
+            guna2ButtonTimeTable.Text = "Time Table";
+            guna2ButtonTimeTable.TextAlign = HorizontalAlignment.Left;
+            guna2ButtonTimeTable.TextOffset = new Point(10, 0);
+            guna2ButtonTimeTable.Click += guna2ButtonTimeTable_Click;
             // 
             // MainPage
             // 
@@ -636,5 +665,6 @@
 		private Label label3;
 		private Guna.UI2.WinForms.Guna2Button BtnMaximize;
         private Guna.UI2.WinForms.Guna2Button BtnContract;
+        private Guna.UI2.WinForms.Guna2Button guna2ButtonTimeTable;
     }
 }

@@ -341,6 +341,7 @@
             ClientSize = new Size(1220, 584);
             Controls.Add(panel2);
             Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.None;
             Name = "Salary";
             Text = "Salary";
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
