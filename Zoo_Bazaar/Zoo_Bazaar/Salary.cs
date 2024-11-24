@@ -3,7 +3,7 @@ using System.Data;
 using System.Data.SqlClient;
 
 //Remove usage of database here, Only BLL should be used to refer DAL
-
+//fix date, set it to european standards dd/MM/yyyy
 namespace Zoo_Bazaar
 {
     public partial class Salary : Form
@@ -106,7 +106,7 @@ namespace Zoo_Bazaar
                            SET FullName = @FullName, Position = @Position, Salary = @Salary, StartDate = @StartDate, EndDate = @EndDate, 
                                ContractType = @ContractType, TermanationStatus = 'Active', TermanationReason = NULL
                            WHERE EmployeeID = @EmployeeID";
-            string insertQuery = @"INSERT INTO Contract (EmployeeID, FullName, Position, Salary, StartDate, EndDate, ContractType, TermanationStatus)
+            string insertQuery = @"INSERT INTO Contract (EmployeeID, FullName, Position, Salary, FORMAT(StartDate, 'dd/MM/yyyy') AS StartDate, FORMAT(EndDate, 'dd/MM/yyyy') AS EndDate, ContractType, TermanationStatus)
                            VALUES (@EmployeeID, @FullName, @Position, @Salary, @StartDate, @EndDate, @ContractType, 'Active')";
 
             using (SqlConnection connection = new SqlConnection(connectionString))
@@ -259,6 +259,11 @@ namespace Zoo_Bazaar
                     dateTimePicker2.Value = DateTime.Today;
                 }
             }
+        }
+
+        private void Salary_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

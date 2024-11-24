@@ -60,8 +60,20 @@ namespace Zoo_Bazaar
             switch (status)
             {
                 case LoginStatus.Success:
-                    MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
-                    OpenMainWindow();
+                    // Get the employee ID by email
+                    int employeeId = _userService.GetEmployeeIdByEmail(email);
+                    if (employeeId != -1)
+                    {
+                        LoggedInUser.EmployeeId = employeeId;
+                        LoggedInUser.Username = email;  // Optionally store the username too
+
+                        MessageBox.Show("Login successful!", "Success", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                        OpenMainWindow();
+                    }
+                    else
+                    {
+                        MessageBox.Show("Employee not found. Please check your email.", "Login Failed", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
                     break;
 
                 case LoginStatus.UserNotFound:

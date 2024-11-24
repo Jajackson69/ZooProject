@@ -15,5 +15,6 @@ namespace BLL
 
         // Method to check if the user is authorized to log in on the web application (role 4)
         LoginStatus CheckWebLogin(string email, string password);
+        int GetEmployeeIdByEmail(string email);
     }
 }

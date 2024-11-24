@@ -10,7 +10,10 @@ namespace BLL
                          string emergencyContactRelationship, int roleId, string imagePath);
 
         DataTable LoadEmployees();
-        void DeleteEmployee(int employeeId);
+        DataTable LoadDeletedEmployees();
+        void UpdateEmployee(int employeeId, string phonenumber, string email);
+        void UpdateDeletedEmployee(int employeeId, string phonenumber, string email);
+        void DeleteEmployee(int employeeId, string deletionReason);
         Employee GetEmployeeById(int employeeId);
         DataTable GetEmployeeData();
     }

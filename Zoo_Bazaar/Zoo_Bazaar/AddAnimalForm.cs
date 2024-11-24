@@ -76,7 +76,7 @@ namespace Zoo_Bazaar
             {
                 try
                 {
-                    animalService.AddAnimal(newAnimal.Name, newAnimal.Species, newAnimal.Age,
+                    animalService.AddAnimal(newAnimal.Name, newAnimal.Species, newAnimal.Age, newAnimal.Gender,
                                             newAnimal.HealthStatus, newAnimal.Enclosure,
                                             newAnimal.DateOfBirth, newAnimal.Diet,
                                             newAnimal.EntryDate, newAnimal.ReasonForEntry);
@@ -103,6 +103,7 @@ namespace Zoo_Bazaar
             DateTime dateOfBirth = dtpBirthday.Value;
             DateTime entryDate = dtpYearOfEntry.Value;
             int age = CalculateAge(dateOfBirth);
+            string gender = comboBoxGender.SelectedItem?.ToString();    
 
             if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(species) ||
                 string.IsNullOrEmpty(healthStatus) || string.IsNullOrEmpty(diet))
@@ -119,10 +120,15 @@ namespace Zoo_Bazaar
 
             if (age < 0 || age > 200)
             {
+                if (dateOfBirth == entryDate)
+                {
+                    MessageBox.Show("No errors");
+                }
                 MessageBox.Show("Please enter a valid date of birth.");
                 return false;
             }
 
+            // Here we allow entryDate == dateOfBirth, so we remove the check for equality
             if (entryDate < dateOfBirth)
             {
                 MessageBox.Show("The entry date must be the same as or later than the date of birth.");
@@ -142,9 +148,11 @@ namespace Zoo_Bazaar
                 }
             }
 
-            newAnimal = new Animal(name, species, age, healthStatus, location, dateOfBirth, diet, entryDate, reasonForEntry);
+            newAnimal = new Animal(name, species, age, gender, healthStatus, location, dateOfBirth, diet, entryDate, reasonForEntry);
             return true;
         }
+
+
 
         private int CalculateAge(DateTime dateOfBirth)
         {
@@ -222,12 +230,14 @@ namespace Zoo_Bazaar
             if (isShowingAnimals)
             {
                 LoadDeletedAnimals();
+                label1.Text = "Currently Showing 'DeletedAnimals' list";
                 button1.Text = "Switch to Animals";
                 btnAddAnimal.Visible = false;
                 btnDeleteAnimal.Visible = false;
             }
             else
             {
+                label1.Text = "Currently Showing 'Animals' list";
                 LoadAnimals();
                 button1.Text = "Switch to Deleted Animals";
                 btnAddAnimal.Visible = true;
@@ -238,61 +248,34 @@ namespace Zoo_Bazaar
 
         private void btnUpdateAnimal_Click(object sender, EventArgs e)
         {
+            if (isShowingAnimals)
+            { UpdateAnimal(); }
+            else {UpdateDeletedAnimal(); }
+
+        }
+        private void UpdateAnimal()
+        {
             if (dataGridView1.SelectedRows.Count > 0)
             {
                 int animalId = Convert.ToInt32(dataGridView1.SelectedRows[0].Cells[0].Value);
+                string currentLocation = dataGridView1.SelectedRows[0].Cells["Enclosure"].Value.ToString();
+                string currentStatus = dataGridView1.SelectedRows[0].Cells["HealthStatus"].Value.ToString();
 
-                bool isActiveAnimal = isShowingAnimals;
-                if (ValidateInputs(out Animal updatedAnimal, isActiveAnimal))
+                UpdateAnimal updateForm = new UpdateAnimal(animalId, currentLocation, currentStatus);
+                if (updateForm.ShowDialog() == DialogResult.OK)
                 {
-                    updatedAnimal.AnimalID = animalId;
-
+                    string newLocation = updateForm.NewLocation;
+                    string newStatus = updateForm.NewStatus;
+                    int employeeId = LoggedInUser.EmployeeId;
                     try
                     {
-                        if (isActiveAnimal)
-                        {
-                            animalService.UpdateAnimal(
-                                animalId,
-                                updatedAnimal.Name,
-                                updatedAnimal.Species,
-                                updatedAnimal.Age,
-                                updatedAnimal.HealthStatus,
-                                updatedAnimal.Enclosure,
-                                updatedAnimal.DateOfBirth,
-                                updatedAnimal.Diet,
-                                updatedAnimal.EntryDate,
-                                updatedAnimal.ReasonForEntry
-                            );
-                        }
-                        else
-                        {
-                            DateTime deletionDate = DateTime.Now;
-                            string deletionReason = Interaction.InputBox("Enter reason for animal's deletion:", "Deletion Reason", "Rescue, transferred, etc.");
-
-                            if (string.IsNullOrEmpty(deletionReason))
-                            {
-                                MessageBox.Show("Deletion reason is required.");
-                                return;
-                            }
-
-                            animalService.UpdateDeletedAnimal(
-                                animalId,
-                                updatedAnimal.Name,
-                                updatedAnimal.Species,
-                                updatedAnimal.Age,
-                                updatedAnimal.HealthStatus,
-                                updatedAnimal.Enclosure,
-                                updatedAnimal.DateOfBirth,
-                                updatedAnimal.Diet,
-                                updatedAnimal.EntryDate,
-                                deletionDate,
-                                deletionReason
-                            );
-                        }
+                        animalService.UpdateAnimal(animalId, newLocation, newStatus);
+                        animalService.UpdateDeletedAnimal(animalId, newLocation, newStatus);
+                        string updateInfo = $"Changed location from {currentLocation} to {newLocation}, status from {currentStatus} to {newStatus}";
+                        animalService.LogUpdate(employeeId, "Animal", updateInfo);
 
                         MessageBox.Show("Animal updated successfully!");
                         LoadAnimals();
-                        LoadDeletedAnimals();
                     }
                     catch (Exception ex)
                     {
@@ -303,6 +286,48 @@ namespace Zoo_Bazaar
             else
             {
                 MessageBox.Show("Please select an animal to update.");
+            }
+        }
+        private void UpdateDeletedAnimal() 
+        {
+            if (dataGridView1.SelectedRows.Count > 0)
+            {
+                int animalId = Convert.ToInt32(dataGridView1.SelectedRows[0].Cells[0].Value);
+                string currentLocation = dataGridView1.SelectedRows[0].Cells["Enclosure"].Value.ToString();
+                string currentStatus = dataGridView1.SelectedRows[0].Cells["HealthStatus"].Value.ToString();
+
+                // Open UpdateAnimalForm with the selected animal info for deleted animals
+                UpdateAnimal updateForm = new UpdateAnimal(animalId, currentLocation, currentStatus);
+                if (updateForm.ShowDialog() == DialogResult.OK)
+                {
+                    string newLocation = updateForm.NewLocation;
+                    string newStatus = updateForm.NewStatus;
+
+                    // Get the logged-in user's ID from LoggedInUser
+                    int employeeId = LoggedInUser.EmployeeId;
+
+                    // Update deleted animal in the database
+                    try
+                    {
+                        // Call the UpdateDeletedAnimal method to handle updates in the DeletedAnimals table
+                        animalService.UpdateDeletedAnimal(animalId, newLocation, newStatus);
+
+                        // Log this update in the Updates table
+                        string updateInfo = $"Changed location from {currentLocation} to {newLocation}, status from {currentStatus} to {newStatus} (Deleted Animals)";
+                        animalService.LogUpdate(employeeId, "Deleted Animal", updateInfo);
+
+                        MessageBox.Show("Deleted animal updated successfully!");
+                        LoadDeletedAnimals();  // Refresh the list of deleted animals
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show("Error: " + ex.Message);
+                    }
+                }
+            }
+            else
+            {
+                MessageBox.Show("Please select a deleted animal to update.");
             }
         }
     }

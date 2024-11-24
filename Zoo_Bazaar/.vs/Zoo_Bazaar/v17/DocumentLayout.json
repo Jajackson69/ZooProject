@@ -1,12 +1,188 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\ashid\\Desktop\\ZOO BAZAAR\\zoo-bazaar-group-4\\Zoo_Bazaar\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\ibreedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\ibreedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\ibreedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\ibreedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\breedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\breedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 1,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ButtonManager.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\ButtonManager.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\ButtonManager.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\ButtonManager.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\ButtonManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:26:19.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BreedingForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.Designer.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.Designer.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.Designer.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.Designer.cs",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAewIoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:24:28.042Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BreedingService.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\BreedingService.cs",
+              "RelativeDocumentMoniker": "BLL\\BreedingService.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\BreedingService.cs",
+              "RelativeToolTip": "BLL\\BreedingService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:10:31.154Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IBreedingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\IBreedingRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\IBreedingRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\IBreedingRepository.cs",
+              "RelativeToolTip": "DAL\\IBreedingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:10:21.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BreedingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\BreedingRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
+              "RelativeToolTip": "DAL\\BreedingRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:03:52.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BreedingForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T19:58:34.629Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IBreedingService.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IBreedingService.cs",
+              "RelativeDocumentMoniker": "BLL\\IBreedingService.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IBreedingService.cs",
+              "RelativeToolTip": "BLL\\IBreedingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:10:45.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BreedingForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAD4vy8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T19:59:40.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BreedingChildForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingChildForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingChildForm.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T20:01:49.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BreedingChildForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingChildForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingChildForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T19:58:32.807Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

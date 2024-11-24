@@ -165,5 +165,32 @@ namespace DAL
                 return false;
             }
         }
+        public int GetEmployeeIdByEmail(string email)
+        {
+            using (var connection = new SqlConnection(connectionString))
+            {
+                connection.Open();
+
+                // SQL query to fetch the employee ID by email
+                string query = "SELECT EmployeeID FROM Employees WHERE Email = @Email";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@Email", email);
+
+                    var result = command.ExecuteScalar();
+
+                    if (result != null)
+                    {
+                        return Convert.ToInt32(result);
+                    }
+                    else
+                    {
+                       
+                        return -1;  
+                    }
+                }
+            }
+        }
     }
 }

@@ -40,8 +40,10 @@ namespace DAL
 
         public DataTable LoadEmployees()
         {
-            string query = "SELECT EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, EmergencyContactName, " +
-                           "EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, ProfileImagePath FROM Employees";
+            string query = "SELECT e.EmployeeID, e.FullName, e.Gender, e.PhoneNumber, e.Email, e.HomeAddress, FORMAT(e.DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, e.BSN, " +
+                           "e.EmergencyContactName, e.EmergencyContactPhoneNumber, e.EmergencyContactRelationship, r.RoleName, e.ProfileImagePath " +
+                           "FROM Employees e " +
+                           "INNER JOIN Roles r ON e.RoleID = r.RoleID";
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
@@ -55,19 +57,116 @@ namespace DAL
             }
         }
 
-        public void DeleteEmployee(int employeeId)
+        public DataTable LoadDeletedEmployees()
         {
+            string query = "SELECT e.EmployeeID, e.FullName, e.Gender, e.PhoneNumber, e.Email, e.HomeAddress, FORMAT(e.DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, e.BSN, " +
+                           "e.EmergencyContactName, e.EmergencyContactPhoneNumber, e.EmergencyContactRelationship, r.RoleName, " +
+                           "e.ProfileImagePath, e.DeletionReason, e.DeletedDate " +
+                           "FROM DeletedEmployees e " +
+                           "INNER JOIN Roles r ON e.RoleID = r.RoleID";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(query, conn);
+                SqlDataAdapter adapter = new SqlDataAdapter(cmd);
+                DataTable dataTable = new DataTable();
+
+                conn.Open();
+                adapter.Fill(dataTable);
+                return dataTable;
+            }
+        }
+
+
+
+        public void DeleteEmployee(int employeeId, string deletionReason)
+        {
+            string insertQuery = @"
+        INSERT INTO DeletedEmployees (EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, FORMAT(DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, BSN, EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, FORMAT(DeletedDate, 'dd/MM/yyyy') AS DeletedDate, DeletionReason)
+        SELECT EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, GETDATE(), @DeletionReason
+        FROM Employees
+        WHERE EmployeeID = @EmployeeID";
+
             string deleteQuery = "DELETE FROM Employees WHERE EmployeeID = @EmployeeID";
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
-                SqlCommand cmd = new SqlCommand(deleteQuery, conn);
-                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
-
                 conn.Open();
-                cmd.ExecuteNonQuery();
+
+                using (SqlTransaction transaction = conn.BeginTransaction())
+                {
+                    try
+                    {
+                        // Insert employee data into DeletedEmployees
+                        using (SqlCommand insertCmd = new SqlCommand(insertQuery, conn, transaction))
+                        {
+                            insertCmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+                            insertCmd.Parameters.AddWithValue("@DeletionReason", deletionReason);
+                            insertCmd.ExecuteNonQuery();
+                        }
+
+                        // Delete the employee from the Employees table
+                        using (SqlCommand deleteCmd = new SqlCommand(deleteQuery, conn, transaction))
+                        {
+                            deleteCmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+                            deleteCmd.ExecuteNonQuery();
+                        }
+
+                        
+                        transaction.Commit();
+                    }
+                    catch (Exception ex)
+                    {
+                        
+                        transaction.Rollback();
+                        Console.WriteLine("An error occurred while transferring employee data.");
+                        Console.WriteLine("Error Message: " + ex.Message);
+                        Console.WriteLine("Stack Trace: " + ex.StackTrace);
+                        throw new Exception("An error occurred while moving the employee to DeletedEmployees.", ex);
+                    }
+                }
             }
         }
+        public void UpdateEmployee(int employeeId, string phonenumber, string email)
+        {
+                string query = "UPDATE Employees SET PhoneNumber = @PhoneNumber, Email = @Email WHERE EmployeeID = @EmployeeID";
+
+                using (var connection = new SqlConnection(connectionString))
+                {
+                    SqlCommand command = new SqlCommand(query, connection);
+
+
+                    command.Parameters.AddWithValue("@PhoneNumber", phonenumber);
+                    command.Parameters.AddWithValue("@Email", email);
+                    command.Parameters.AddWithValue("@EmployeeID", employeeId);
+
+                    connection.Open();
+                    int rowsAffected = command.ExecuteNonQuery();
+
+                    if (rowsAffected == 0)
+                    {
+                        throw new Exception("Employee not found or no changes were made.");
+                    }
+                }
+        }
+        public void UpdateDeletedEmployee(int employeeId, string phonenumber, string email)
+        {
+            string query = "UPDATE DeletedEmployees SET PhoneNumber = @PhoneNumber, Email = @Email WHERE EmployeeID = @EmployeeID";
+
+            using (var connection = new SqlConnection(connectionString))
+            {
+                SqlCommand command = new SqlCommand(query, connection);
+
+
+                command.Parameters.AddWithValue("@PhoneNumber", phonenumber);
+                command.Parameters.AddWithValue("@Email", email);
+                command.Parameters.AddWithValue("@EmployeeID", employeeId);
+
+                connection.Open();
+                command.ExecuteNonQuery();
+            }
+        }
+
         public DataTable GetEmployeeData()
         {
             DataTable employeeTable = new DataTable();
@@ -92,7 +191,7 @@ namespace DAL
         }
         public Employee GetEmployeeById(int employeeId)
         {
-            string query = "SELECT EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, EmergencyContactName, " +
+            string query = "SELECT EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, FORMAT(DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, BSN, EmergencyContactName, " +
                            "EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, ProfileImagePath FROM Employees WHERE EmployeeID = @EmployeeID";
 
             using (SqlConnection conn = new SqlConnection(connectionString))

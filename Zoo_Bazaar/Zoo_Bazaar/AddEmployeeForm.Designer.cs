@@ -60,6 +60,8 @@
             TerminateContract = new Button();
             LblEmergencyContact = new Label();
             dtpYearOfEntry = new DateTimePicker();
+            label1 = new Label();
+            button1 = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             ((System.ComponentModel.ISupportInitialize)AddEmployeePicture).BeginInit();
             SuspendLayout();
@@ -368,6 +370,7 @@
             TerminateContract.TabIndex = 34;
             TerminateContract.Text = "Terminate Contract";
             TerminateContract.UseVisualStyleBackColor = true;
+            TerminateContract.Click += TerminateContract_Click;
             // 
             // LblEmergencyContact
             // 
@@ -389,12 +392,34 @@
             dtpYearOfEntry.Size = new Size(200, 37);
             dtpYearOfEntry.TabIndex = 35;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(748, 47);
+            label1.Name = "label1";
+            label1.Size = new Size(409, 30);
+            label1.TabIndex = 36;
+            label1.Text = "Currently showing 'Employees' list";
+            // 
+            // button1
+            // 
+            button1.Font = new Font("Segoe UI", 13.875F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            button1.Location = new Point(1036, 651);
+            button1.Name = "button1";
+            button1.Size = new Size(518, 63);
+            button1.TabIndex = 37;
+            button1.Text = "Switch to Deleted Employees";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
+            // 
             // AddEmployeeForm
             // 
             AutoScaleDimensions = new SizeF(14F, 30F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1986, 919);
+            Controls.Add(button1);
+            Controls.Add(label1);
             Controls.Add(dtpYearOfEntry);
             Controls.Add(textBoxEmergencyRelationship);
             Controls.Add(UpdateDataBtn);
@@ -470,5 +495,7 @@
         private Button TerminateContract;
         private Label LblEmergencyContact;
         private DateTimePicker dtpYearOfEntry;
+        private Label label1;
+        private Button button1;
     }
 }

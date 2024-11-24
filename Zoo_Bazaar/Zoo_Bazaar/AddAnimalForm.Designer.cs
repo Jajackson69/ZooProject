@@ -48,6 +48,9 @@
             btnDeleteAnimal = new Button();
             button1 = new Button();
             btnUpdateAnimal = new Button();
+            label1 = new Label();
+            comboBoxGender = new ComboBox();
+            label2 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -133,10 +136,10 @@
             // 
             // btnAddAnimal
             // 
-            btnAddAnimal.Location = new Point(459, 421);
+            btnAddAnimal.Location = new Point(467, 192);
             btnAddAnimal.Margin = new Padding(5);
             btnAddAnimal.Name = "btnAddAnimal";
-            btnAddAnimal.Size = new Size(202, 46);
+            btnAddAnimal.Size = new Size(364, 106);
             btnAddAnimal.TabIndex = 14;
             btnAddAnimal.Text = "Add Animal";
             btnAddAnimal.UseVisualStyleBackColor = true;
@@ -144,12 +147,14 @@
             // 
             // dtpYearOfEntry
             // 
+            dtpYearOfEntry.CustomFormat = "";
             dtpYearOfEntry.Format = DateTimePickerFormat.Short;
             dtpYearOfEntry.Location = new Point(182, 395);
             dtpYearOfEntry.Margin = new Padding(5);
             dtpYearOfEntry.Name = "dtpYearOfEntry";
             dtpYearOfEntry.Size = new Size(207, 39);
             dtpYearOfEntry.TabIndex = 15;
+            dtpYearOfEntry.Value = new DateTime(2024, 11, 18, 0, 58, 22, 0);
             // 
             // dataGridView1
             // 
@@ -157,7 +162,7 @@
             dataGridView1.Location = new Point(59, 531);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 82;
-            dataGridView1.Size = new Size(2068, 423);
+            dataGridView1.Size = new Size(2068, 906);
             dataGridView1.TabIndex = 17;
             // 
             // dtpBirthday
@@ -224,10 +229,10 @@
             // 
             // btnDeleteAnimal
             // 
-            btnDeleteAnimal.Location = new Point(725, 421);
+            btnDeleteAnimal.Location = new Point(467, 344);
             btnDeleteAnimal.Margin = new Padding(5);
             btnDeleteAnimal.Name = "btnDeleteAnimal";
-            btnDeleteAnimal.Size = new Size(202, 46);
+            btnDeleteAnimal.Size = new Size(364, 106);
             btnDeleteAnimal.TabIndex = 24;
             btnDeleteAnimal.Text = "Delete Animal";
             btnDeleteAnimal.UseVisualStyleBackColor = true;
@@ -246,14 +251,44 @@
             // 
             // btnUpdateAnimal
             // 
-            btnUpdateAnimal.Location = new Point(582, 325);
+            btnUpdateAnimal.Location = new Point(961, 192);
             btnUpdateAnimal.Margin = new Padding(5);
             btnUpdateAnimal.Name = "btnUpdateAnimal";
-            btnUpdateAnimal.Size = new Size(202, 46);
+            btnUpdateAnimal.Size = new Size(361, 106);
             btnUpdateAnimal.TabIndex = 26;
             btnUpdateAnimal.Text = "Update Animal";
             btnUpdateAnimal.UseVisualStyleBackColor = true;
             btnUpdateAnimal.Click += btnUpdateAnimal_Click;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(550, 496);
+            label1.Name = "label1";
+            label1.Size = new Size(348, 32);
+            label1.TabIndex = 27;
+            label1.Text = "Currently showing 'Animals' list";
+            // 
+            // comboBoxGender
+            // 
+            comboBoxGender.DropDownStyle = ComboBoxStyle.DropDownList;
+            comboBoxGender.FormattingEnabled = true;
+            comboBoxGender.Items.AddRange(new object[] { "Male", "Female" });
+            comboBoxGender.Location = new Point(182, 462);
+            comboBoxGender.Margin = new Padding(5);
+            comboBoxGender.Name = "comboBoxGender";
+            comboBoxGender.Size = new Size(207, 40);
+            comboBoxGender.TabIndex = 28;
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(61, 462);
+            label2.Margin = new Padding(5, 0, 5, 0);
+            label2.Name = "label2";
+            label2.Size = new Size(92, 32);
+            label2.TabIndex = 29;
+            label2.Text = "Gender";
             // 
             // AddAnimalForm
             // 
@@ -261,6 +296,9 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(1595, 1147);
+            Controls.Add(label2);
+            Controls.Add(comboBoxGender);
+            Controls.Add(label1);
             Controls.Add(btnUpdateAnimal);
             Controls.Add(button1);
             Controls.Add(btnDeleteAnimal);
@@ -313,5 +351,8 @@
         private Button btnDeleteAnimal;
         private Button button1;
         private Button btnUpdateAnimal;
+        private Label label1;
+        private ComboBox comboBoxGender;
+        private Label label2;
     }
 }

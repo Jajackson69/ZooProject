@@ -25,10 +25,23 @@ namespace BLL
         {
             return _employeeRepository.LoadEmployees();
         }
+        public DataTable LoadDeletedEmployees()
+        { 
+            return _employeeRepository.LoadDeletedEmployees();
+        }
 
-        public void DeleteEmployee(int employeeId)
+        public void UpdateEmployee(int employeeId, string phonenumber, string email)
         {
-            _employeeRepository.DeleteEmployee(employeeId);
+            _employeeRepository.UpdateEmployee(employeeId, phonenumber, email);
+        }
+
+        public void UpdateDeletedEmployee(int employeeId, string phonenumber, string email)
+        {
+            _employeeRepository.UpdateDeletedEmployee(employeeId,phonenumber,email);
+        }
+        public void DeleteEmployee(int employeeId, string deletionReason)
+        {
+            _employeeRepository.DeleteEmployee(employeeId, deletionReason);
         }
 
         public Employee GetEmployeeById(int employeeId)

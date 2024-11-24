@@ -54,6 +54,12 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges25 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges26 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges27 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges28 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
+            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges11 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges12 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             panel1 = new Panel();
@@ -66,6 +72,9 @@
             MinimizeBtn = new Guna.UI2.WinForms.Guna2Button();
             guna2Button6 = new Guna.UI2.WinForms.Guna2Button();
             panel2 = new Panel();
+            guna2ButtonTimeTable = new Guna.UI2.WinForms.Guna2Button();
+            BtnAssigne = new Guna.UI2.WinForms.Guna2Button();
+            BtnContract = new Guna.UI2.WinForms.Guna2Button();
             guna2Button5 = new Guna.UI2.WinForms.Guna2Button();
             PnlNav = new Panel();
             BtnSettings = new Guna.UI2.WinForms.Guna2Button();
@@ -85,7 +94,7 @@
             guna2GradientPanel1 = new Guna.UI2.WinForms.Guna2GradientPanel();
             label4 = new Label();
             label3 = new Label();
-            BtnContract = new Guna.UI2.WinForms.Guna2Button();
+            guna2Button1 = new Guna.UI2.WinForms.Guna2Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             panel2.SuspendLayout();
@@ -260,6 +269,9 @@
             // 
             // panel2
             // 
+            panel2.Controls.Add(guna2Button1);
+            panel2.Controls.Add(guna2ButtonTimeTable);
+            panel2.Controls.Add(BtnAssigne);
             panel2.Controls.Add(BtnContract);
             panel2.Controls.Add(guna2Button5);
             panel2.Controls.Add(PnlNav);
@@ -273,10 +285,85 @@
             panel2.Size = new Size(182, 651);
             panel2.TabIndex = 1;
             // 
+            // guna2ButtonTimeTable
+            // 
+            guna2ButtonTimeTable.BorderRadius = 20;
+            guna2ButtonTimeTable.CustomizableEdges = customizableEdges13;
+            guna2ButtonTimeTable.DisabledState.BorderColor = Color.DarkGray;
+            guna2ButtonTimeTable.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2ButtonTimeTable.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2ButtonTimeTable.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2ButtonTimeTable.Dock = DockStyle.Top;
+            guna2ButtonTimeTable.FillColor = Color.FromArgb(249, 249, 249);
+            guna2ButtonTimeTable.Font = new Font("Century Gothic", 10.8F);
+            guna2ButtonTimeTable.ForeColor = Color.Gray;
+            guna2ButtonTimeTable.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            guna2ButtonTimeTable.HoverState.ForeColor = Color.White;
+            guna2ButtonTimeTable.ImageOffset = new Point(5, 0);
+            guna2ButtonTimeTable.Location = new Point(0, 326);
+            guna2ButtonTimeTable.Name = "guna2ButtonTimeTable";
+            guna2ButtonTimeTable.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            guna2ButtonTimeTable.Size = new Size(182, 45);
+            guna2ButtonTimeTable.TabIndex = 27;
+            guna2ButtonTimeTable.Text = "TimeTable";
+            guna2ButtonTimeTable.TextAlign = HorizontalAlignment.Left;
+            guna2ButtonTimeTable.TextOffset = new Point(10, 0);
+            guna2ButtonTimeTable.Click += guna2ButtonTimeTable_Click;
+            // 
+            // BtnAssigne
+            // 
+            BtnAssigne.BorderRadius = 20;
+            BtnAssigne.CustomizableEdges = customizableEdges15;
+            BtnAssigne.DisabledState.BorderColor = Color.DarkGray;
+            BtnAssigne.DisabledState.CustomBorderColor = Color.DarkGray;
+            BtnAssigne.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            BtnAssigne.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            BtnAssigne.Dock = DockStyle.Top;
+            BtnAssigne.FillColor = Color.FromArgb(249, 249, 249);
+            BtnAssigne.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnAssigne.ForeColor = Color.Gray;
+            BtnAssigne.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            BtnAssigne.HoverState.ForeColor = Color.White;
+            BtnAssigne.ImageOffset = new Point(5, 0);
+            BtnAssigne.Location = new Point(0, 281);
+            BtnAssigne.Name = "BtnAssigne";
+            BtnAssigne.ShadowDecoration.CustomizableEdges = customizableEdges16;
+            BtnAssigne.Size = new Size(182, 45);
+            BtnAssigne.TabIndex = 26;
+            BtnAssigne.Text = "Assignee";
+            BtnAssigne.TextAlign = HorizontalAlignment.Left;
+            BtnAssigne.TextOffset = new Point(10, 0);
+            BtnAssigne.Click += BtnAssigne_Click;
+            // 
+            // BtnContract
+            // 
+            BtnContract.BorderRadius = 20;
+            BtnContract.CustomizableEdges = customizableEdges17;
+            BtnContract.DisabledState.BorderColor = Color.DarkGray;
+            BtnContract.DisabledState.CustomBorderColor = Color.DarkGray;
+            BtnContract.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            BtnContract.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            BtnContract.Dock = DockStyle.Top;
+            BtnContract.FillColor = Color.FromArgb(249, 249, 249);
+            BtnContract.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnContract.ForeColor = Color.Gray;
+            BtnContract.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            BtnContract.HoverState.ForeColor = Color.White;
+            BtnContract.ImageOffset = new Point(5, 0);
+            BtnContract.Location = new Point(0, 236);
+            BtnContract.Name = "BtnContract";
+            BtnContract.ShadowDecoration.CustomizableEdges = customizableEdges18;
+            BtnContract.Size = new Size(182, 45);
+            BtnContract.TabIndex = 25;
+            BtnContract.Text = "Contract";
+            BtnContract.TextAlign = HorizontalAlignment.Left;
+            BtnContract.TextOffset = new Point(10, 0);
+            BtnContract.Click += BtnContract_Click;
+            // 
             // guna2Button5
             // 
             guna2Button5.BorderRadius = 20;
-            guna2Button5.CustomizableEdges = customizableEdges13;
+            guna2Button5.CustomizableEdges = customizableEdges19;
             guna2Button5.DisabledState.BorderColor = Color.DarkGray;
             guna2Button5.DisabledState.CustomBorderColor = Color.DarkGray;
             guna2Button5.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -290,7 +377,7 @@
             guna2Button5.ImageOffset = new Point(5, 0);
             guna2Button5.Location = new Point(0, 606);
             guna2Button5.Name = "guna2Button5";
-            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges14;
+            guna2Button5.ShadowDecoration.CustomizableEdges = customizableEdges20;
             guna2Button5.Size = new Size(182, 45);
             guna2Button5.TabIndex = 22;
             guna2Button5.Text = "Logout";
@@ -307,7 +394,7 @@
             // BtnSettings
             // 
             BtnSettings.BorderRadius = 20;
-            BtnSettings.CustomizableEdges = customizableEdges15;
+            BtnSettings.CustomizableEdges = customizableEdges21;
             BtnSettings.DisabledState.BorderColor = Color.DarkGray;
             BtnSettings.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnSettings.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -321,7 +408,7 @@
             BtnSettings.ImageOffset = new Point(5, 0);
             BtnSettings.Location = new Point(0, 191);
             BtnSettings.Name = "BtnSettings";
-            BtnSettings.ShadowDecoration.CustomizableEdges = customizableEdges16;
+            BtnSettings.ShadowDecoration.CustomizableEdges = customizableEdges22;
             BtnSettings.Size = new Size(182, 45);
             BtnSettings.TabIndex = 17;
             BtnSettings.Text = "Settings";
@@ -332,7 +419,7 @@
             // BtnAnimals
             // 
             BtnAnimals.BorderRadius = 20;
-            BtnAnimals.CustomizableEdges = customizableEdges17;
+            BtnAnimals.CustomizableEdges = customizableEdges23;
             BtnAnimals.DisabledState.BorderColor = Color.DarkGray;
             BtnAnimals.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnAnimals.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -346,7 +433,7 @@
             BtnAnimals.ImageOffset = new Point(5, 0);
             BtnAnimals.Location = new Point(0, 146);
             BtnAnimals.Name = "BtnAnimals";
-            BtnAnimals.ShadowDecoration.CustomizableEdges = customizableEdges18;
+            BtnAnimals.ShadowDecoration.CustomizableEdges = customizableEdges24;
             BtnAnimals.Size = new Size(182, 45);
             BtnAnimals.TabIndex = 18;
             BtnAnimals.Text = "Animals";
@@ -357,7 +444,7 @@
             // BtnEmployees
             // 
             BtnEmployees.BorderRadius = 20;
-            BtnEmployees.CustomizableEdges = customizableEdges19;
+            BtnEmployees.CustomizableEdges = customizableEdges25;
             BtnEmployees.DisabledState.BorderColor = Color.DarkGray;
             BtnEmployees.DisabledState.CustomBorderColor = Color.DarkGray;
             BtnEmployees.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
@@ -371,7 +458,7 @@
             BtnEmployees.ImageOffset = new Point(5, 0);
             BtnEmployees.Location = new Point(0, 101);
             BtnEmployees.Name = "BtnEmployees";
-            BtnEmployees.ShadowDecoration.CustomizableEdges = customizableEdges20;
+            BtnEmployees.ShadowDecoration.CustomizableEdges = customizableEdges26;
             BtnEmployees.Size = new Size(182, 45);
             BtnEmployees.TabIndex = 19;
             BtnEmployees.Text = "Emloyees";
@@ -404,7 +491,7 @@
             guna2CirclePictureBox1.ImageRotate = 0F;
             guna2CirclePictureBox1.Location = new Point(51, 1);
             guna2CirclePictureBox1.Name = "guna2CirclePictureBox1";
-            guna2CirclePictureBox1.ShadowDecoration.CustomizableEdges = customizableEdges21;
+            guna2CirclePictureBox1.ShadowDecoration.CustomizableEdges = customizableEdges27;
             guna2CirclePictureBox1.ShadowDecoration.Mode = Guna.UI2.WinForms.Enums.ShadowMode.Circle;
             guna2CirclePictureBox1.Size = new Size(66, 60);
             guna2CirclePictureBox1.TabIndex = 0;
@@ -436,12 +523,12 @@
             guna2GradientPanel3.BorderRadius = 20;
             guna2GradientPanel3.Controls.Add(label7);
             guna2GradientPanel3.Controls.Add(label8);
-            guna2GradientPanel3.CustomizableEdges = customizableEdges22;
+            guna2GradientPanel3.CustomizableEdges = customizableEdges28;
             guna2GradientPanel3.FillColor = Color.FromArgb(30, 170, 231);
             guna2GradientPanel3.FillColor2 = Color.Salmon;
             guna2GradientPanel3.Location = new Point(766, 46);
             guna2GradientPanel3.Name = "guna2GradientPanel3";
-            guna2GradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges23;
+            guna2GradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges29;
             guna2GradientPanel3.Size = new Size(240, 140);
             guna2GradientPanel3.TabIndex = 0;
             // 
@@ -475,12 +562,12 @@
             guna2GradientPanel2.BorderRadius = 20;
             guna2GradientPanel2.Controls.Add(label5);
             guna2GradientPanel2.Controls.Add(label6);
-            guna2GradientPanel2.CustomizableEdges = customizableEdges24;
+            guna2GradientPanel2.CustomizableEdges = customizableEdges30;
             guna2GradientPanel2.FillColor = Color.FromArgb(255, 200, 196);
             guna2GradientPanel2.FillColor2 = Color.FromArgb(30, 170, 231);
             guna2GradientPanel2.Location = new Point(414, 46);
             guna2GradientPanel2.Name = "guna2GradientPanel2";
-            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges25;
+            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges31;
             guna2GradientPanel2.Size = new Size(240, 140);
             guna2GradientPanel2.TabIndex = 0;
             // 
@@ -514,12 +601,12 @@
             guna2GradientPanel1.BorderRadius = 20;
             guna2GradientPanel1.Controls.Add(label4);
             guna2GradientPanel1.Controls.Add(label3);
-            guna2GradientPanel1.CustomizableEdges = customizableEdges26;
+            guna2GradientPanel1.CustomizableEdges = customizableEdges32;
             guna2GradientPanel1.FillColor = Color.FromArgb(30, 170, 231);
             guna2GradientPanel1.FillColor2 = Color.LightGreen;
             guna2GradientPanel1.Location = new Point(48, 46);
             guna2GradientPanel1.Name = "guna2GradientPanel1";
-            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges27;
+            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges33;
             guna2GradientPanel1.Size = new Size(240, 140);
             guna2GradientPanel1.TabIndex = 0;
             // 
@@ -547,30 +634,30 @@
             label3.TabIndex = 2;
             label3.Text = "Employees";
             // 
-            // BtnContract
+            // guna2Button1
             // 
-            BtnContract.BorderRadius = 20;
-            BtnContract.CustomizableEdges = customizableEdges11;
-            BtnContract.DisabledState.BorderColor = Color.DarkGray;
-            BtnContract.DisabledState.CustomBorderColor = Color.DarkGray;
-            BtnContract.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
-            BtnContract.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
-            BtnContract.Dock = DockStyle.Top;
-            BtnContract.FillColor = Color.FromArgb(249, 249, 249);
-            BtnContract.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            BtnContract.ForeColor = Color.Gray;
-            BtnContract.HoverState.FillColor = Color.FromArgb(30, 170, 231);
-            BtnContract.HoverState.ForeColor = Color.White;
-            BtnContract.ImageOffset = new Point(5, 0);
-            BtnContract.Location = new Point(0, 236);
-            BtnContract.Name = "BtnContract";
-            BtnContract.ShadowDecoration.CustomizableEdges = customizableEdges12;
-            BtnContract.Size = new Size(182, 45);
-            BtnContract.TabIndex = 25;
-            BtnContract.Text = "Contract";
-            BtnContract.TextAlign = HorizontalAlignment.Left;
-            BtnContract.TextOffset = new Point(10, 0);
-            BtnContract.Click += BtnContract_Click;
+            guna2Button1.BorderRadius = 20;
+            guna2Button1.CustomizableEdges = customizableEdges11;
+            guna2Button1.DisabledState.BorderColor = Color.DarkGray;
+            guna2Button1.DisabledState.CustomBorderColor = Color.DarkGray;
+            guna2Button1.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
+            guna2Button1.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
+            guna2Button1.Dock = DockStyle.Top;
+            guna2Button1.FillColor = Color.FromArgb(249, 249, 249);
+            guna2Button1.Font = new Font("Century Gothic", 10.8F);
+            guna2Button1.ForeColor = Color.Gray;
+            guna2Button1.HoverState.FillColor = Color.FromArgb(30, 170, 231);
+            guna2Button1.HoverState.ForeColor = Color.White;
+            guna2Button1.ImageOffset = new Point(5, 0);
+            guna2Button1.Location = new Point(0, 371);
+            guna2Button1.Name = "guna2Button1";
+            guna2Button1.ShadowDecoration.CustomizableEdges = customizableEdges12;
+            guna2Button1.Size = new Size(182, 45);
+            guna2Button1.TabIndex = 28;
+            guna2Button1.Text = "Breeding";
+            guna2Button1.TextAlign = HorizontalAlignment.Left;
+            guna2Button1.TextOffset = new Point(10, 0);
+            guna2Button1.Click += guna2Button1_Click;
             // 
             // MainPage
             // 
@@ -636,5 +723,8 @@
 		private Label label3;
 		private Guna.UI2.WinForms.Guna2Button BtnMaximize;
         private Guna.UI2.WinForms.Guna2Button BtnContract;
+        private Guna.UI2.WinForms.Guna2Button BtnAssigne;
+        private Guna.UI2.WinForms.Guna2Button guna2ButtonTimeTable;
+        private Guna.UI2.WinForms.Guna2Button guna2Button1;
     }
 }

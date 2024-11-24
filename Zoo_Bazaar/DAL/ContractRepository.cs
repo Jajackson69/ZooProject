@@ -10,7 +10,7 @@ namespace DAL
         public DataTable GetContractData()
         {
             DataTable contractTable = new DataTable();
-            string query = "SELECT EmployeeID, FullName, Position, Salary, StartDate, EndDate, ContractType, TermanationStatus, TermanationReason FROM Contract"; // Query to fetch contract data
+            string query = "SELECT EmployeeID, FullName, Position, Salary, FORMAT(StartDate, 'dd/MM/yyyy') AS StartDate, FORMAT(EndDate, 'dd/MM/yyyy') AS EndDate, ContractType, TermanationStatus, TermanationReason FROM Contract"; // Query to fetch contract data
 
             using (SqlConnection connection = new SqlConnection(connectionString))
             {

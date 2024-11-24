@@ -3,24 +3,26 @@ using System.Data;
 using System.Windows.Forms;
 using DAL;
 using BLL;  
-using Shared;  
+using Shared;
+using Microsoft.VisualBasic;
+using System.Threading.Channels;
 
 namespace Zoo_Bazaar
 {
     public partial class AddEmployeeForm : Form
     {
-        private EmployeeService _employeeService;
+        private readonly IEmployeeService employeeService;
 
-        public AddEmployeeForm()
+        public AddEmployeeForm(IEmployeeService service)
         {
             InitializeComponent();
-            _employeeService = new EmployeeService(new EmployeeRepository());
+            employeeService = service;
             LoadEmployees();
         }
 
         private void LoadEmployees()
         {
-            DataTable employees = _employeeService.LoadEmployees();
+            DataTable employees = employeeService.LoadEmployees();
 
             if (employees.Rows.Count > 0)
             {
@@ -32,9 +34,23 @@ namespace Zoo_Bazaar
                 dataGridView1.DataSource = null;
             }
         }
+        private void LoadDeletedEmployees()
+        {
+            DataTable deletedEmployees = employeeService.LoadDeletedEmployees();
+            if (deletedEmployees.Rows.Count > 0)
+            {
+                dataGridView1.DataSource = deletedEmployees;
+            }
+            else
+            {
+                MessageBox.Show("No deleted employees found.");
+                dataGridView1.DataSource = null;
+            }
+        }
 
         private void AddEmployeeBtn_Click(object sender, EventArgs e)
         {
+            
             string fullName = textBoxName.Text;
             string gender = comboBoxGender.SelectedItem?.ToString();
             string phoneNumber = textBoxPhoneNumber.Text;
@@ -79,9 +95,9 @@ namespace Zoo_Bazaar
 
             try
             {
-                _employeeService.AddEmployee(fullName, gender, phoneNumber, email, homeAddress,
+                employeeService.AddEmployee(fullName, gender, phoneNumber, email, homeAddress,
                                              dateofbirth, bsn, emergencyContactName, emergencyContactPhoneNumber,
-                                             emergencyContactRelationship, roleId, imagePath); 
+                                             emergencyContactRelationship, roleId, imagePath);
                 MessageBox.Show("Employee added successfully.");
                 this.Close();
             }
@@ -95,10 +111,10 @@ namespace Zoo_Bazaar
         {
             if (dataGridView1.SelectedRows.Count > 0)
             {
-                
+
                 DataGridViewRow selectedRow = dataGridView1.SelectedRows[0];
 
-                
+
                 string imagePath = selectedRow.Cells["ProfileImagePath"].Value?.ToString();
 
                 if (!string.IsNullOrEmpty(imagePath) && System.IO.File.Exists(imagePath))
@@ -116,6 +132,59 @@ namespace Zoo_Bazaar
             {
                 AddEmployeePicture.Image = null; // Clear the PictureBox if no employee is selected
             }
+        }
+
+        private void TerminateContract_Click(object sender, EventArgs e)
+        {
+            if (dataGridView1.SelectedRows.Count > 0)
+            {
+                int employeeId = Convert.ToInt32(dataGridView1.SelectedRows[0].Cells[0].Value);
+                string deletionReason = Interaction.InputBox("Enter reason for deletion:", "Deletion Reason", "Transferred, resigned, etc.");
+
+                if (!string.IsNullOrEmpty(deletionReason))
+                {
+                    try
+                    {
+                        employeeService.DeleteEmployee(employeeId, deletionReason);
+                        MessageBox.Show("Employee deleted successfully!");
+                        LoadEmployees();
+                    }
+                    catch (Exception ex)
+                    {
+                        MessageBox.Show("Error: " + ex.Message);
+                    }
+                }
+                else
+                {
+                    MessageBox.Show("Deletion reason is required.");
+                }
+            }
+            else
+            {
+                MessageBox.Show("Please select an employee to delete.");
+            }
+        }
+
+        private bool isShowingEmployees = true;
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (isShowingEmployees)
+            {
+                LoadDeletedEmployees();
+                label1.Text = "Currently Showing 'DeletedEmployees' list";
+                button1.Text = "Switch to Employees";
+                AddEmployeeBtn.Visible = false;
+                TerminateContract.Visible = false;
+            }
+            else
+            {
+                label1.Text = "Currently Showing 'Employees' list";
+                LoadEmployees();
+                button1.Text = "Switch to Deleted Employees";
+                AddEmployeeBtn.Visible = true;
+                TerminateContract.Visible = true;
+            }
+            isShowingEmployees = !isShowingEmployees;
         }
     }
 }

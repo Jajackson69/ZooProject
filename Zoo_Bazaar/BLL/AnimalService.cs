@@ -17,9 +17,9 @@ namespace BLL
             categoryRepo = categoryRepository;
         }
 
-        public void AddAnimal(string name, string species, int age, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, string reasonForEntry)
+        public void AddAnimal(string name, string species, int age, string gender, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, string reasonForEntry)
         {
-            animalRepo.AddAnimal(name, species, age, healthStatus, enclosure, dateOfBirth, diet, entryDate, reasonForEntry);
+            animalRepo.AddAnimal(name, species, age, gender, healthStatus, enclosure, dateOfBirth, diet, entryDate, reasonForEntry);
         }
 
         public void DeleteAnimal(int animalId, string deletionReason)
@@ -27,7 +27,10 @@ namespace BLL
             animalRepo.DeleteAnimal(animalId, deletionReason); 
         }
 
-
+        public void LogUpdate(int employeeId, string section, string updateInfo)
+        {
+            animalRepo.LogUpdate(employeeId, section, updateInfo);
+        }
 
         public DataTable LoadAnimals()
         {
@@ -39,14 +42,14 @@ namespace BLL
             return animalRepo.LoadDeletedAnimals();
         }
 
-        public void UpdateAnimal(int animalId, string name, string species, int age, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, string reasonForEntry)
+        public void UpdateAnimal(int animalId, string healthStatus, string enclosure)
         {
-            animalRepo.UpdateAnimal(animalId, name, species, age, healthStatus, enclosure, dateOfBirth, diet, entryDate, reasonForEntry);
+            animalRepo.UpdateAnimal(animalId, healthStatus, enclosure);
         }
 
-        public void UpdateDeletedAnimal(int animalId, string name, string species, int age, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, DateTime deletionDate, string deletionReason)
+        public void UpdateDeletedAnimal(int animalId, string healthStatus, string enclosure)
         {
-            animalRepo.UpdateDeletedAnimal(animalId, name, species, age, healthStatus, enclosure, dateOfBirth, diet, entryDate, deletionDate, deletionReason);
+            animalRepo.UpdateDeletedAnimal(animalId, healthStatus, enclosure);
         }
         // method to get categories with locations and diets
         public Dictionary<string, Dictionary<string, (string Location, string Diet)>> GetAnimalCategoriesWithDetails()

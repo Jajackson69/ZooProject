@@ -53,5 +53,9 @@ namespace BLL
                     return LoginStatus.DatabaseError;
             }
         }
+        public int GetEmployeeIdByEmail(string email)
+        {
+            return _userRepository.GetEmployeeIdByEmail(email);
+        }
     }
 }

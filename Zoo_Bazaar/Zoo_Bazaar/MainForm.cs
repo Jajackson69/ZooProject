@@ -49,7 +49,7 @@ namespace Zoo_Bazaar
             buttonDesigner.myHomePage = this;
             IEmployeeRepository employeeRepository = new EmployeeRepository();
             IEmployeeService employeeService = new EmployeeService(employeeRepository);
-            buttonDesigner.ButtonDesign(new AddEmployeeForm(), PnlNav, BtnEmployees);
+            buttonDesigner.ButtonDesign(new AddEmployeeForm(employeeService), PnlNav, BtnEmployees);
 
         }
 
@@ -114,6 +114,36 @@ namespace Zoo_Bazaar
             IContractService contractService = new ContractService(contractRepository);
             buttonDesigner.ButtonDesign(new Salary(employeeRepository, contractRepository), PnlNav, BtnEmployees);
 
+        }
+
+        private void BtnAssigne_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            ICaretakerRepository caretakerRepository = new CaretakerRepository();
+            ICaretakerService caretakerService = new CaretakerService(caretakerRepository);
+            IAnimalRepository animalRepository = new AnimalRepository();
+            ICategoryRepository categoryRepository = new CategoryRepository();
+            IAnimalService animalService = new AnimalService(animalRepository, categoryRepository);
+            buttonDesigner.ButtonDesign(new AnimalCaretakerForm(animalService, caretakerService), PnlNav, BtnAssigne);
+        }
+
+        private void guna2ButtonTimeTable_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IScheduleRepository scheduleRepository = new ScheduleRepository();
+            IScheduleService scheduleService = new ScheduleService(scheduleRepository);
+            buttonDesigner.ButtonDesign(new TimeTableForm(scheduleService), PnlNav, BtnAssigne);
+        }
+
+        private void guna2Button1_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+            IBreedingRepository breedingRepository = new BreedingRepository();
+            IBreedingService breedingService = new BreedingService(breedingRepository);
+            buttonDesigner.ButtonDesign(new BreedingForm(breedingService), PnlNav, BtnAssigne);
         }
     }
 }
