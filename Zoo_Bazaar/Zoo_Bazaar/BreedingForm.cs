@@ -91,7 +91,7 @@ namespace Zoo_Bazaar
                     breedingService.InsertParentChildRelationship(maleId, femaleId, maleName, femaleName, childId, childName);
 
                     MessageBox.Show($"New child {childName} created successfully.");
-                    LoadChild(); // Refresh children list
+                    LoadChild(); 
                 }
                 catch (Exception ex)
                 {

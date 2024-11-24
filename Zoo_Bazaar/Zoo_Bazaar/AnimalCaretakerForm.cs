@@ -109,21 +109,21 @@ namespace Zoo_Bazaar
 
         private void BtnDelete_Click(object sender, EventArgs e)
         {
-            // Check if a row is selected in the DataGridView
+            
             if (dataGridViewAnimalCaretakersRelation.SelectedRows.Count > 0)
             {
-                // Get the selected AnimalID and CaretakerID from the DataGridView
+                
                 int animalId = Convert.ToInt32(dataGridViewAnimalCaretakersRelation.SelectedRows[0].Cells["AnimalID"].Value);
                 int caretakerId = Convert.ToInt32(dataGridViewAnimalCaretakersRelation.SelectedRows[0].Cells["CaretakerID"].Value);
 
-                // Prompt the user for a reason for deletion
+                
                 string deletionReason = Microsoft.VisualBasic.Interaction.InputBox(
                     "Please provide a reason for deleting this animal-caretaker relationship:",
                     "Reason for Deletion",
                     "No longer needed"
                 );
 
-                // Ensure the user entered a valid reason
+                
                 if (!string.IsNullOrWhiteSpace(deletionReason))
                 {
                     try

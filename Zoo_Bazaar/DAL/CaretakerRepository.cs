@@ -130,7 +130,7 @@ namespace DAL
                             deleteCmd.ExecuteNonQuery();
                         }
 
-                        // Commit the transaction
+                        
                         transaction.Commit();
                     }
                     catch (Exception ex)

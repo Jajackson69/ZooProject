@@ -5,19 +5,74 @@
     ViewData["Title"] = "Home Page";
 }
 
-<div class="container">
+<div class="container mt-5">
+    <!-- Hero Section -->
     <div class="row justify-content-center">
-        <div class="col-md-6">
-            <div class="card shadow-lg">
-                <div class="card-header bg-primary text-white">
-                    <h4 class="card-title text-center">Welcome to Our Zoo!</h4>
-                </div>
-                <div class="card-body text-center">
-                    <p>Explore the amazing animals, exhibits, and services we offer. Join us today!</p>
-                    <a href="@Url.Page("/Login")" class="btn btn-primary btn-lg">Log In</a>
-                    <a href="@Url.Page("/Register")" class="btn btn-secondary btn-lg mt-3">Create an Account</a>
+        <div class="col-md-8 text-center">
+            <div class="card shadow-lg rounded-3">
+                <!-- Hero Text Section Without Background Image -->
+                <div class="card-body">
+                    <h1 class="display-4 font-weight-bold text-dark mb-4" style="font-family: 'Caveat', cursive; text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);">
+                        Step into a World of Wonders!
+                    </h1>
+                    <p class="lead text-dark mb-4" style="font-family: 'Lora', serif; font-size: 1.25rem;">
+                        Immerse yourself in the magic of nature. Discover incredible animal exhibits, fun-filled events, and a mission of conservation.
+                    </p>
+                    <a href="@Url.Page("/About")" class="btn btn-success btn-lg" style="font-family: 'Lora', serif; text-transform: uppercase; letter-spacing: 1px;">
+                        Discover Our Story
+                    </a>
                 </div>
             </div>
         </div>
     </div>
+
+    <!-- Key Features Section with Custom Cards -->
+    <div class="row mt-5">
+        <div class="col-md-4 text-center">
+            <div class="card shadow-lg rounded-3 border-0">
+                <img src="/images/animal.png" class="card-img-top rounded-3" alt="Animal Exhibits">
+                <div class="card-body">
+                    <h4 class="card-title">Animal Exhibits</h4>
+                    <p>Discover a wide variety of species from across the globe. Our exhibits are designed to showcase animals in a safe, educational environment.</p>
+                    <a href="@Url.Page("/Animals")" class="btn btn-outline-success">View Exhibits</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 text-center">
+            <div class="card shadow-lg rounded-3 border-0">
+                <img src="/images/event.png" class="card-img-top rounded-3" alt="Zoo Events">
+                <div class="card-body">
+                    <h4 class="card-title">Zoo Events</h4>
+                    <p>Stay up-to-date with our thrilling zoo events, animal shows, and educational programs. Always something new and exciting for everyone!</p>
+                    <a href="@Url.Page("/Events")" class="btn btn-outline-success">Explore Events</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 text-center">
+            <div class="card shadow-lg rounded-3 border-0">
+                <img src="/images/user.png" class="card-img-top rounded-3" alt="Zoo Membership">
+                <div class="card-body">
+                    <h4 class="card-title">Become a Member</h4>
+                    <p>Support wildlife conservation and enjoy exclusive benefits by becoming a member of our zoo. Get involved in our mission and make a difference!</p>
+                    <a href="@Url.Page("/Membership")" class="btn btn-outline-success">Join Now</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Us Section -->
+    <div class="row mt-5">
+        <div class="col-md-12 text-center">
+            <div class="card shadow-lg rounded-3 border-0">
+                <div class="card-header bg-success text-white">
+                    <h4 class="card-title">About Us</h4>
+                </div>
+                <div class="card-body">
+                    <p class="lead">We are committed to wildlife conservation, education, and providing an unforgettable experience for every visitor. Learn more about our history and mission.</p>
+                    <a href="@Url.Page("/About")" class="btn btn-light btn-lg">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
 </div>

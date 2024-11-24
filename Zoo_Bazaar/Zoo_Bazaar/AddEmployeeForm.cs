@@ -125,7 +125,7 @@ namespace Zoo_Bazaar
                 else
                 {
                     AddEmployeePicture.Image = null; // Clear the PictureBox if there's no image or the image is missing
-                    MessageBox.Show("The selected employee doesn't have an image or the image is missing.");
+                    
                 }
             }
             else
