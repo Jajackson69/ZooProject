@@ -57,5 +57,7 @@ namespace BLL
         {
             return _userRepository.GetEmployeeIdByEmail(email);
         }
+        public int GetCustomerIdByEmail(string email)
+        { return _userRepository.GetCustomerIdByEmail(email); }
     }
 }

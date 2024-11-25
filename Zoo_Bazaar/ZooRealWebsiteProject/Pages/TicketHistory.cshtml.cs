@@ -1,6 +1,6 @@
-using BLL;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using BLL;
 using System.Data;
 
 namespace ZooRealWebsiteProject.Pages
@@ -8,23 +8,41 @@ namespace ZooRealWebsiteProject.Pages
     public class TicketHistoryModel : PageModel
     {
         private readonly ITicketService _ticketService;
+        private readonly IUserService _userService; // Needed to fetch CustomerId based on session
 
         public DataTable Tickets { get; private set; }
 
-        public TicketHistoryModel(ITicketService ticketService)
+        public TicketHistoryModel(ITicketService ticketService, IUserService userService)
         {
             _ticketService = ticketService;
+            _userService = userService;
         }
+
         public void OnGet()
         {
-            if (User.Identity.IsAuthenticated)
+            // Check if the user is logged in via session
+            string username = HttpContext.Session.GetString("Username");
+
+            if (string.IsNullOrEmpty(username))
             {
-                int customerId = int.Parse(User.FindFirst("id").Value);
+                // If the user is not logged in, show an empty ticket list
+                TempData["Error"] = "Please log in to view your ticket history.";
+                Tickets = new DataTable();
+                return;
+            }
+
+            // Retrieve CustomerId using the username
+            int customerId = _userService.GetCustomerIdByEmail(username);
+
+            if (customerId > 0)
+            {
+                // Load the tickets for the customer
                 Tickets = _ticketService.LoadTicketsByCustomer(customerId);
             }
             else
             {
-                Tickets = new DataTable(); // No tickets for unauthenticated users
+                TempData["Error"] = "Unable to retrieve your ticket history.";
+                Tickets = new DataTable();
             }
         }
     }

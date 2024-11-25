@@ -24,7 +24,7 @@
                 <tr>
                     <td>@row["TicketNumber"]</td>
                     <td>@row["Description"]</td>
-                    <td>@row["IssueDate"]</td>
+                    <td>@Convert.ToDateTime(row["IssueDate"]).ToString("dd/MM/yyyy")</td>
                     <td>@row["Price"]</td>
                 </tr>
             }

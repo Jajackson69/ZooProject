@@ -7,43 +7,52 @@ namespace ZooRealWebsiteProject.Pages
     public class TicketsModel : PageModel
     {
         private readonly ITicketService _ticketService;
+        private readonly IUserService _userService; // Needed to fetch CustomerId based on session
 
-        public TicketsModel(ITicketService ticketService)
+        public TicketsModel(ITicketService ticketService, IUserService userService)
         {
             _ticketService = ticketService;
+            _userService = userService;
         }
 
         [BindProperty]
         public string EventType { get; set; }
+
         [BindProperty]
         public int Quantity { get; set; }
 
         [BindProperty]
         public DateTime IssueDate { get; set; }
+
         public void OnGet()
         {
         }
 
         public IActionResult OnPost()
         {
-            if (User.Identity.IsAuthenticated)
+            // Check if user is logged in via session
+            string username = HttpContext.Session.GetString("Username");
+
+            if (string.IsNullOrEmpty(username))
             {
-                int customerId = int.Parse(User.FindFirst("id").Value);
-
-                _ticketService.PurchaseTicket(customerId, EventType, Quantity, IssueDate);
-
-                TempData["Success"] = "Tickets purchased successfully!";
-                return RedirectToPage("/Tickets");
+                TempData["Error"] = "Please log in to purchase tickets.";
+                return RedirectToPage("/Login");
             }
 
-            TempData["Error"] = "Please log in to purchase tickets.";
-            return Page();
-        }
+            // Retrieve CustomerId from username using the UserService
+            int customerId = _userService.GetCustomerIdByEmail(username);
 
-        private int GetCustomerIdByEmail(string email)
-        {
-            
-            return 1;
+            if (customerId <= 0)
+            {
+                TempData["Error"] = "Error retrieving user information.";
+                return RedirectToPage("/Login");
+            }
+
+            // Call the ticket service to purchase the ticket
+            _ticketService.PurchaseTicket(customerId, EventType, Quantity, IssueDate);
+
+            TempData["Success"] = "Tickets purchased successfully!";
+            return RedirectToPage("/Tickets");
         }
     }
 }

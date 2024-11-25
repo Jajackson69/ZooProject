@@ -1,20 +1,20 @@
-﻿using DAL;
+﻿using System;
 using System.Data;
-using System.Data.SqlClient;
+using System.Windows.Forms;
+using BLL;
 
-//Remove usage of database here, Only BLL should be used to refer DAL
-//fix date, set it to european standards dd/MM/yyyy
+
 namespace Zoo_Bazaar
 {
     public partial class Salary : Form
     {
-        private readonly IEmployeeRepository _employeeRepository;
-        private readonly IContractRepository _contractRepository;
-        public Salary(IEmployeeRepository employeeRepository, IContractRepository contractRepository)
+        private readonly IEmployeeService _employeeService;
+        private readonly IContractService _contractService;
+        public Salary(IEmployeeService employeeService, IContractService contractService)
         {
             InitializeComponent();
-            _employeeRepository = employeeRepository;
-            _contractRepository = contractRepository;
+            _employeeService = employeeService;
+            _contractService = contractService;
 
             LoadEmployeeData();
             LoadContractData();
@@ -27,7 +27,7 @@ namespace Zoo_Bazaar
         {
             try
             {
-                dataGridView1.DataSource = _employeeRepository.GetEmployeeData();
+                dataGridView1.DataSource = _employeeService.GetEmployeeData();
             }
             catch (Exception ex)
             {
@@ -39,17 +39,12 @@ namespace Zoo_Bazaar
         {
             try
             {
-                dataGridViewContracts.DataSource = _contractRepository.GetContractData();
+                dataGridViewContracts.DataSource = _contractService.GetContractData();
             }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
             }
-        }
-
-        private void ButtonAddSalary_Click(object sender, EventArgs e)
-        {
-
         }
 
         private void dataGridView1_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -66,102 +61,30 @@ namespace Zoo_Bazaar
         private void ButtonUpdate_Click(object sender, EventArgs e)
         {
             string position = textBoxPosition.Text;
-            int salary;
             string contractType = textBoxContractType.Text.Trim().ToLower();
-
-            if (string.IsNullOrWhiteSpace(position))
-            {
-                MessageBox.Show("Position must be filled in as a text value.");
-                return;
-            }
-
-            if (!int.TryParse(textBoxSalary.Text, out salary))
-            {
-                MessageBox.Show("Salary must be a valid integer.");
-                return;
-            }
-
-            if (contractType != "full-time" && contractType != "part-time")
-            {
-                MessageBox.Show("Contract Type must be either 'Full-Time' or 'Part-Time'.");
-                return;
-            }
-
+            int salary;
             DateTime startDate = dateTimePicker1.Value;
             DateTime endDate = dateTimePicker2.Value;
 
-            if (string.IsNullOrEmpty(textBoxID.Text))
+            if (string.IsNullOrEmpty(textBoxID.Text) || string.IsNullOrEmpty(position) || !int.TryParse(textBoxSalary.Text, out salary))
             {
-                MessageBox.Show("Please select an employee.");
+                MessageBox.Show("Please fill in all required fields with valid data.");
                 return;
             }
 
             int employeeID = int.Parse(textBoxID.Text);
             string fullName = textBoxName.Text;
 
-            string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123;";
-
-            string checkQuery = "SELECT COUNT(*) FROM Contract WHERE EmployeeID = @EmployeeID";
-            string updateQuery = @"UPDATE Contract 
-                           SET FullName = @FullName, Position = @Position, Salary = @Salary, StartDate = @StartDate, EndDate = @EndDate, 
-                               ContractType = @ContractType, TermanationStatus = 'Active', TermanationReason = NULL
-                           WHERE EmployeeID = @EmployeeID";
-            string insertQuery = @"INSERT INTO Contract (EmployeeID, FullName, Position, Salary, FORMAT(StartDate, 'dd/MM/yyyy') AS StartDate, FORMAT(EndDate, 'dd/MM/yyyy') AS EndDate, ContractType, TermanationStatus)
-                           VALUES (@EmployeeID, @FullName, @Position, @Salary, @StartDate, @EndDate, @ContractType, 'Active')";
-
-            using (SqlConnection connection = new SqlConnection(connectionString))
+            try
             {
-                try
-                {
-                    connection.Open();
-
-                    using (SqlCommand checkCommand = new SqlCommand(checkQuery, connection))
-                    {
-                        checkCommand.Parameters.AddWithValue("@EmployeeID", employeeID);
-                        int exists = (int)checkCommand.ExecuteScalar();
-
-                        if (exists > 0)
-                        {
-                            using (SqlCommand command = new SqlCommand(updateQuery, connection))
-                            {
-                                command.Parameters.AddWithValue("@EmployeeID", employeeID);
-                                command.Parameters.AddWithValue("@FullName", fullName);
-                                command.Parameters.AddWithValue("@Position", position);
-                                command.Parameters.AddWithValue("@Salary", salary);
-                                command.Parameters.AddWithValue("@StartDate", startDate);
-                                command.Parameters.AddWithValue("@EndDate", endDate);
-                                command.Parameters.AddWithValue("@ContractType", contractType);
-
-                                command.ExecuteNonQuery();
-                                MessageBox.Show("Contract information successfully updated and marked as active.");
-                            }
-                        }
-                        else
-                        {
-                            using (SqlCommand command = new SqlCommand(insertQuery, connection))
-                            {
-                                command.Parameters.AddWithValue("@EmployeeID", employeeID);
-                                command.Parameters.AddWithValue("@FullName", fullName);
-                                command.Parameters.AddWithValue("@Position", position);
-                                command.Parameters.AddWithValue("@Salary", salary);
-                                command.Parameters.AddWithValue("@StartDate", startDate);
-                                command.Parameters.AddWithValue("@EndDate", endDate);
-                                command.Parameters.AddWithValue("@ContractType", contractType);
-
-                                command.ExecuteNonQuery();
-                                MessageBox.Show("Contract information successfully added and marked as active.");
-                            }
-                        }
-                    }
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("An error occurred while adding or updating contract data: " + ex.Message);
-                }
+                _contractService.UpdateContract(employeeID, fullName, position, salary, startDate, endDate, contractType);
+                MessageBox.Show("Contract updated successfully!");
+                LoadContractData();
             }
-
-            LoadContractData();
-            ButtonClear_Click_1(null, null);
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error updating contract: {ex.Message}");
+            }
         }
 
         private void ButtonClear_Click_1(object sender, EventArgs e)
@@ -186,8 +109,7 @@ namespace Zoo_Bazaar
             int employeeID = Convert.ToInt32(dataGridViewContracts.CurrentRow.Cells["EmployeeID"].Value);
             string position = dataGridViewContracts.CurrentRow.Cells["Position"].Value?.ToString();
             string contractType = dataGridViewContracts.CurrentRow.Cells["ContractType"].Value?.ToString();
-
-            string terminationReason = Microsoft.VisualBasic.Interaction.InputBox("Please enter a termination reason:", "Termination Reason", "");
+            string terminationReason = Microsoft.VisualBasic.Interaction.InputBox("Enter the termination reason:", "Termination Reason", "");
 
             if (string.IsNullOrWhiteSpace(terminationReason))
             {
@@ -195,38 +117,16 @@ namespace Zoo_Bazaar
                 return;
             }
 
-            string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123;";
-
-            string updateQuery = @"UPDATE Contract 
-                           SET TermanationStatus = 'Inactive', TermanationReason = @TermanationReason 
-                           WHERE EmployeeID = @EmployeeID AND Position = @Position AND ContractType = @ContractType";
-
-            using (SqlConnection connection = new SqlConnection(connectionString))
+            try
             {
-                try
-                {
-                    connection.Open();
-
-                    using (SqlCommand command = new SqlCommand(updateQuery, connection))
-                    {
-                        command.Parameters.AddWithValue("@EmployeeID", employeeID);
-                        command.Parameters.AddWithValue("@Position", position);
-                        command.Parameters.AddWithValue("@ContractType", contractType);
-                        command.Parameters.AddWithValue("@TermanationReason", terminationReason);
-
-                        command.ExecuteNonQuery();
-                    }
-
-                    MessageBox.Show("Contract has been terminated and marked as inactive.");
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show("An error occurred while terminating the contract: " + ex.Message);
-                }
+                _contractService.TerminateContract(employeeID, position, contractType, terminationReason);
+                MessageBox.Show("Contract terminated successfully.");
+                LoadContractData();
             }
-
-            LoadContractData();
-            ButtonClear_Click_1(null, null);
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error terminating contract: {ex.Message}");
+            }
         }
 
         private void dataGridViewContracts_CellContentClick(object sender, DataGridViewCellEventArgs e)
@@ -264,6 +164,44 @@ namespace Zoo_Bazaar
         private void Salary_Load(object sender, EventArgs e)
         {
 
+        }
+
+        private void buttonAddContract_Click(object sender, EventArgs e)
+        {
+            if (dataGridView1.CurrentRow == null || string.IsNullOrEmpty(textBoxID.Text))
+            {
+                MessageBox.Show("Please select an employee from the list.");
+                return;
+            }
+
+            int employeeID = int.Parse(textBoxID.Text);
+            string fullName = textBoxName.Text;
+            string position = textBoxPosition.Text;
+            string contractType = textBoxContractType.Text.Trim().ToLower();
+            int salary;
+            DateTime startDate = dateTimePicker1.Value;
+            DateTime endDate = dateTimePicker2.Value;
+
+            if (string.IsNullOrEmpty(position) || string.IsNullOrEmpty(contractType) || !int.TryParse(textBoxSalary.Text, out salary))
+            {
+                MessageBox.Show("Please fill in all required fields with valid data.");
+                return;
+            }
+
+            try
+            {
+                // Add the contract using the contract service
+                _contractService.AddContract(employeeID, fullName, position, salary, startDate, endDate, contractType);
+
+                MessageBox.Show("Contract added successfully!");
+
+                // Reload the contracts to display the newly added contract
+                LoadContractData();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error adding contract: {ex.Message}");
+            }
         }
     }
 }

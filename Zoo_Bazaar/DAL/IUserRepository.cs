@@ -16,6 +16,8 @@ namespace DAL
         // Method to register a new user
         bool RegisterUser(string email, string password, string firstName, string lastName, int roleId);
         public int GetEmployeeIdByEmail(string email);
-                
+        public int GetCustomerIdByEmail(string email);
+
+
     }
 }

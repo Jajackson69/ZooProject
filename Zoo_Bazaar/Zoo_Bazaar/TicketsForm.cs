@@ -132,17 +132,17 @@ namespace Zoo_Bazaar
         {
             if (dataGridViewTickets.CurrentRow != null && dataGridViewTickets.CurrentRow.Cells["TicketID"] != null)
             {
-                // Fetch the TicketID from the selected row
+                
                 object ticketIdValue = dataGridViewTickets.CurrentRow.Cells["TicketID"].Value;
 
                 if (ticketIdValue != DBNull.Value)
                 {
-                    // Update the TicketIDTextbox
+                  
                     textBoxEmployeeID.Text = ticketIdValue.ToString();
                 }
                 else
                 {
-                    // Clear the textbox if no valid TicketID is selected
+                    
                     textBoxEmployeeID.Clear();
                 }
             }

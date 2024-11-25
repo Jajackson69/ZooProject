@@ -37,7 +37,7 @@
             ButtonClear = new Button();
             ButtonTerminate = new Button();
             ButtonUpdate = new Button();
-            ButtonAddSalary = new Button();
+            ButtonAddContract = new Button();
             textBoxSalary = new TextBox();
             SalaryLabel = new Label();
             textBoxPosition = new TextBox();
@@ -166,20 +166,20 @@
             ButtonUpdate.UseVisualStyleBackColor = false;
             ButtonUpdate.Click += ButtonUpdate_Click;
             // 
-            // ButtonAddSalary
+            // ButtonAddContract
             // 
-            ButtonAddSalary.BackColor = Color.DeepSkyBlue;
-            ButtonAddSalary.Cursor = Cursors.Hand;
-            ButtonAddSalary.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            ButtonAddSalary.ForeColor = Color.White;
-            ButtonAddSalary.Location = new Point(17, 958);
-            ButtonAddSalary.Margin = new Padding(4, 2, 4, 2);
-            ButtonAddSalary.Name = "ButtonAddSalary";
-            ButtonAddSalary.Size = new Size(214, 111);
-            ButtonAddSalary.TabIndex = 25;
-            ButtonAddSalary.Text = "Add Salary";
-            ButtonAddSalary.UseVisualStyleBackColor = false;
-            ButtonAddSalary.Click += ButtonAddSalary_Click;
+            ButtonAddContract.BackColor = Color.DeepSkyBlue;
+            ButtonAddContract.Cursor = Cursors.Hand;
+            ButtonAddContract.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            ButtonAddContract.ForeColor = Color.White;
+            ButtonAddContract.Location = new Point(17, 958);
+            ButtonAddContract.Margin = new Padding(4, 2, 4, 2);
+            ButtonAddContract.Name = "ButtonAddContract";
+            ButtonAddContract.Size = new Size(214, 111);
+            ButtonAddContract.TabIndex = 25;
+            ButtonAddContract.Text = "Add Contract";
+            ButtonAddContract.UseVisualStyleBackColor = false;
+            ButtonAddContract.Click += ButtonAddSalary_Click;
             // 
             // textBoxSalary
             // 
@@ -298,7 +298,7 @@
             panel1.Controls.Add(ButtonClear);
             panel1.Controls.Add(ButtonTerminate);
             panel1.Controls.Add(ButtonUpdate);
-            panel1.Controls.Add(ButtonAddSalary);
+            panel1.Controls.Add(ButtonAddContract);
             panel1.Controls.Add(textBoxSalary);
             panel1.Controls.Add(SalaryLabel);
             panel1.Controls.Add(textBoxPosition);
@@ -341,7 +341,7 @@
             ClientSize = new Size(2266, 1246);
             Controls.Add(panel2);
             Controls.Add(panel1);
-            Margin = new Padding(6, 6, 6, 6);
+            Margin = new Padding(6);
             Name = "Salary";
             Text = "Salary";
             Load += Salary_Load;
@@ -365,7 +365,7 @@
         private Button ButtonClear;
         private Button ButtonTerminate;
         private Button ButtonUpdate;
-        private Button ButtonAddSalary;
+        private Button ButtonAddContract;
         private TextBox textBoxSalary;
         private Label SalaryLabel;
         private TextBox textBoxPosition;
