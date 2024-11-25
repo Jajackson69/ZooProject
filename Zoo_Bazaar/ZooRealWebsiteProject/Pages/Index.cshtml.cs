@@ -4,20 +4,24 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using System.Security.Claims;
 using ZooRealWebsiteProject.Models;
+using BLL;
 
 namespace ZooRealWebsiteProject.Pages
 {
     public class IndexModel : PageModel
     {
         private readonly ILogger<IndexModel> _logger;
+        private readonly ITicketService _ticketService;
+
 
         [BindProperty]
         public PersonDTO PersonDTOModel { get; set; }
 
-        public IndexModel(ILogger<IndexModel> logger)
+        public IndexModel(ILogger<IndexModel> logger, ITicketService ticketService)
         {
             _logger = logger;
             PersonDTOModel = new PersonDTO();
+            _ticketService = ticketService;
         }
 
         public void OnGet()

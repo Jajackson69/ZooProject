@@ -3,108 +3,108 @@
   "WorkspaceRootPath": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\ticketsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\ticketsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\contact.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\wwwroot\\css\\about.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\wwwroot\\css\\about.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC3C87D8-95B5-4324-B58C-60EF67F96B57}|Shared\\Shared.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\shared\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC3C87D8-95B5-4324-B58C-60EF67F96B57}|Shared\\Shared.csproj|solutionrelative:shared\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FC3C87D8-95B5-4324-B58C-60EF67F96B57}|Shared\\Shared.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\shared\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FC3C87D8-95B5-4324-B58C-60EF67F96B57}|Shared\\Shared.csproj|solutionrelative:shared\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\timetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\timetableform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\schedule.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\tickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\tickets.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\buttonmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\tickethistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\tickethistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\ibreedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\ibreedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\animalcaretakerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\animalcaretakerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\ibreedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\ibreedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\animalcaretakerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\animalcaretakerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\bll\\breedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5E996471-112C-4381-8BDE-552E2BD5F9A1}|BLL\\BLL.csproj|solutionrelative:bll\\breedingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\addemployeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\addemployeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\addemployeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\addemployeeform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{2D67D830-CD55-43E8-AC92-23B84C9AABBF}|Zoo_Bazaar\\Zoo_Bazaar.csproj|solutionrelative:zoo_bazaar\\breedingchildform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\contractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\contractrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\caretakerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\caretakerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\animalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\animalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DBBD457C-87C8-4D27-A678-8965FEA75263}|DAL\\DAL.csproj|solutionrelative:dal\\breedingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|c:\\users\\ashid\\desktop\\betterzoo\\zooproject-ralph-and-jackson\\zoo_bazaar\\zoorealwebsiteproject\\pages\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADBF1F89-C9EE-4C69-9CF4-783422CFB6E9}|ZooRealWebsiteProject\\ZooRealWebsiteProject.csproj|solutionrelative:zoorealwebsiteproject\\pages\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -119,330 +119,314 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml*",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Index.cshtml*",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:58:13.24Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "About.css",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\wwwroot\\css\\About.css",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\wwwroot\\css\\About.css",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\wwwroot\\css\\About.css",
-              "RelativeToolTip": "ZooRealWebsiteProject\\wwwroot\\css\\About.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2024-11-24T21:54:51.779Z",
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\MainForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\MainForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\MainForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\MainForm.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAmwIoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T12:35:13.919Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "About.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\About.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\About.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\About.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\About.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:54:12.424Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Employee.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Shared\\Employee.cs",
-              "RelativeDocumentMoniker": "Shared\\Employee.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Shared\\Employee.cs",
-              "RelativeToolTip": "Shared\\Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\MainForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\MainForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\MainForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:51:07.226Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Contact.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Shared\\Contact.cs",
-              "RelativeDocumentMoniker": "Shared\\Contact.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Shared\\Contact.cs",
-              "RelativeToolTip": "Shared\\Contact.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:50:50.925Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Contact.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Contact.cshtml.cs",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Contact.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Contact.cshtml.cs",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Contact.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:43:01.922Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-25T12:34:44.345Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Contact.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Contact.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Contact.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Contact.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Contact.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:42:59.412Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Register.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Register.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Register.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Register.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Register.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:24:08.018Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "UserService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\UserService.cs",
-              "RelativeDocumentMoniker": "BLL\\UserService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\UserService.cs",
-              "RelativeToolTip": "BLL\\UserService.cs",
+              "Title": "TicketsForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\TicketsForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\TicketsForm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:20:52.97Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-25T12:32:21.064Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "IUserService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IUserService.cs",
-              "RelativeDocumentMoniker": "BLL\\IUserService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IUserService.cs",
-              "RelativeToolTip": "BLL\\IUserService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABBAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "TimeTableForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TimeTableForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\TimeTableForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TimeTableForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\TimeTableForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:17:41.778Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-25T12:31:54.793Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Logout.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Logout.cshtml.cs",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Logout.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Logout.cshtml.cs",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Logout.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T21:06:15.493Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "Logout.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Logout.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Logout.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Logout.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Logout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:06:05.686Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Program.cs",
               "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Program.cs",
               "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Program.cs",
               "RelativeToolTip": "ZooRealWebsiteProject\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAiwAcAAAA+AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:56:28.223Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-11-25T12:24:26.627Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-25T12:21:58.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\UserService.cs",
+              "RelativeDocumentMoniker": "BLL\\UserService.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\UserService.cs",
+              "RelativeToolTip": "BLL\\UserService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T12:20:46.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T12:19:23.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Index.cshtml",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-25T12:19:00.286Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Tickets.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Tickets.cshtml",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Tickets.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Tickets.cshtml",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Tickets.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-25T12:18:55.786Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 10,
-              "Title": "Login.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Login.cshtml.cs",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Login.cshtml.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Login.cshtml.cs",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Login.cshtml.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAywDYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:55:07.679Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Login.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Login.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Login.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Login.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Login.cshtml",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAiwCsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T20:55:05.525Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Schedule.cshtml",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Schedule.cshtml",
-              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\Schedule.cshtml",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\Schedule.cshtml",
-              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\Schedule.cshtml",
+              "Title": "TicketHistory.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\TicketHistory.cshtml",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\TicketHistory.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\TicketHistory.cshtml",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\TicketHistory.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2024-11-24T21:11:04.85Z",
+              "WhenOpened": "2024-11-25T12:18:54.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BreedingForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAADwv10AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:22:27.326Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "ButtonManager.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\ButtonManager.cs",
-              "RelativeDocumentMoniker": "Zoo_Bazaar\\ButtonManager.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\ButtonManager.cs",
-              "RelativeToolTip": "Zoo_Bazaar\\ButtonManager.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:26:19.911Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "BreedingForm.Designer.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.Designer.cs",
-              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.Designer.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.Designer.cs",
-              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.Designer.cs",
-              "ViewState": "AgIAAHYAAAAAAAAAAAAewIoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:24:28.042Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "BreedingService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\BreedingService.cs",
-              "RelativeDocumentMoniker": "BLL\\BreedingService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\BreedingService.cs",
-              "RelativeToolTip": "BLL\\BreedingService.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB8AAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:10:31.154Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "IBreedingRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\IBreedingRepository.cs",
-              "RelativeDocumentMoniker": "DAL\\IBreedingRepository.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\IBreedingRepository.cs",
-              "RelativeToolTip": "DAL\\IBreedingRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:10:21.717Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "BreedingRepository.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
-              "RelativeDocumentMoniker": "DAL\\BreedingRepository.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
-              "RelativeToolTip": "DAL\\BreedingRepository.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAAqwCwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:03:52.906Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 12,
               "Title": "BreedingForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
               "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.cs",
               "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs [Design]",
               "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T19:58:34.629Z"
+              "WhenOpened": "2024-11-24T22:22:25.514Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "IBreedingService.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IBreedingService.cs",
-              "RelativeDocumentMoniker": "BLL\\IBreedingService.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\BLL\\IBreedingService.cs",
-              "RelativeToolTip": "BLL\\IBreedingService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAhAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "AddEmployeeForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AddEmployeeForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\AddEmployeeForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AddEmployeeForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\AddEmployeeForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAH8AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:10:45.797Z"
+              "WhenOpened": "2024-11-24T22:21:51.739Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "BreedingForm.cs",
-              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
-              "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingForm.cs",
-              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingForm.cs",
-              "RelativeToolTip": "Zoo_Bazaar\\BreedingForm.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAD4vy8AAAAdAAAAAAAAAA==",
+              "DocumentIndex": 16,
+              "Title": "AddEmployeeForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AddEmployeeForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\AddEmployeeForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AddEmployeeForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\AddEmployeeForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T19:59:40.739Z"
+              "WhenOpened": "2024-11-24T22:21:49.567Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 24,
+              "DocumentIndex": 13,
+              "Title": "AnimalCaretakerForm.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:21:07.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AnimalCaretakerForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\AnimalCaretakerForm.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\AnimalCaretakerForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\AnimalCaretakerForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:21:05.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "BreedingChildForm.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
               "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingChildForm.cs",
               "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
               "RelativeToolTip": "Zoo_Bazaar\\BreedingChildForm.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAmwFsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T20:01:49.837Z",
+              "WhenOpened": "2024-11-24T22:21:02.385Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 25,
+              "DocumentIndex": 17,
               "Title": "BreedingChildForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs",
               "RelativeDocumentMoniker": "Zoo_Bazaar\\BreedingChildForm.cs",
               "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\BreedingChildForm.cs [Design]",
               "RelativeToolTip": "Zoo_Bazaar\\BreedingChildForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-11-24T19:58:32.807Z"
+              "WhenOpened": "2024-11-24T22:21:00.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\EmployeeRepository.cs",
+              "RelativeToolTip": "DAL\\EmployeeRepository.cs",
+              "ViewState": "AgIAANwAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:50.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ContractRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\ContractRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\ContractRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\ContractRepository.cs",
+              "RelativeToolTip": "DAL\\ContractRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:49.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\CategoryRepository.cs",
+              "RelativeToolTip": "DAL\\CategoryRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:46.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CaretakerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\CaretakerRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\CaretakerRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\CaretakerRepository.cs",
+              "RelativeToolTip": "DAL\\CaretakerRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwIQAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:28.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AnimalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\AnimalRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\AnimalRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\AnimalRepository.cs",
+              "RelativeToolTip": "DAL\\AnimalRepository.cs",
+              "ViewState": "AgIAALoAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:24.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BreedingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
+              "RelativeDocumentMoniker": "DAL\\BreedingRepository.cs",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\DAL\\BreedingRepository.cs",
+              "RelativeToolTip": "DAL\\BreedingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-24T22:20:23.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ThankYou.cshtml",
+              "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\ThankYou.cshtml",
+              "RelativeDocumentMoniker": "ZooRealWebsiteProject\\Pages\\ThankYou.cshtml",
+              "ToolTip": "C:\\Users\\ashid\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\ZooRealWebsiteProject\\Pages\\ThankYou.cshtml",
+              "RelativeToolTip": "ZooRealWebsiteProject\\Pages\\ThankYou.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-24T22:20:16.348Z"
             }
           ]
         }

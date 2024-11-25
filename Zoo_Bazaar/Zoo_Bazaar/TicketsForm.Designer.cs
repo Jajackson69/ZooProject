@@ -1,0 +1,230 @@
+﻿namespace Zoo_Bazaar
+{
+    partial class TicketsForm
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            EmployeesLabel = new Label();
+            textBoxRefundReason = new TextBox();
+            label5 = new Label();
+            buttonRefundsTickets = new Button();
+            label4 = new Label();
+            panel2 = new Panel();
+            dataGridViewRefunds = new DataGridView();
+            dataGridViewTickets = new DataGridView();
+            textBoxEmployeeID = new TextBox();
+            TicketIDTextbox = new Label();
+            ButtonClear = new Button();
+            panel1 = new Panel();
+            panel2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewRefunds).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewTickets).BeginInit();
+            panel1.SuspendLayout();
+            SuspendLayout();
+            // 
+            // EmployeesLabel
+            // 
+            EmployeesLabel.AutoSize = true;
+            EmployeesLabel.Font = new Font("Tahoma", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            EmployeesLabel.Location = new Point(42, 19);
+            EmployeesLabel.Margin = new Padding(2, 0, 2, 0);
+            EmployeesLabel.Name = "EmployeesLabel";
+            EmployeesLabel.Size = new Size(78, 23);
+            EmployeesLabel.TabIndex = 0;
+            EmployeesLabel.Text = "Tickets";
+            // 
+            // textBoxRefundReason
+            // 
+            textBoxRefundReason.Location = new Point(5, 180);
+            textBoxRefundReason.Margin = new Padding(2, 1, 2, 1);
+            textBoxRefundReason.Multiline = true;
+            textBoxRefundReason.Name = "textBoxRefundReason";
+            textBoxRefundReason.Size = new Size(265, 32);
+            textBoxRefundReason.TabIndex = 39;
+            // 
+            // label5
+            // 
+            label5.AutoSize = true;
+            label5.Font = new Font("Tahoma", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.Location = new Point(2, 147);
+            label5.Margin = new Padding(2, 0, 2, 0);
+            label5.Name = "label5";
+            label5.Size = new Size(121, 19);
+            label5.TabIndex = 38;
+            label5.Text = "Refund Reason:";
+            // 
+            // buttonRefundsTickets
+            // 
+            buttonRefundsTickets.BackColor = Color.DeepSkyBlue;
+            buttonRefundsTickets.Cursor = Cursors.Hand;
+            buttonRefundsTickets.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            buttonRefundsTickets.ForeColor = Color.White;
+            buttonRefundsTickets.Location = new Point(151, 404);
+            buttonRefundsTickets.Margin = new Padding(2, 1, 2, 1);
+            buttonRefundsTickets.Name = "buttonRefundsTickets";
+            buttonRefundsTickets.Size = new Size(115, 52);
+            buttonRefundsTickets.TabIndex = 37;
+            buttonRefundsTickets.Text = "Refund Ticket";
+            buttonRefundsTickets.UseVisualStyleBackColor = false;
+            buttonRefundsTickets.Click += buttonRefundsTickets_Click;
+            // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Tahoma", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            label4.Location = new Point(24, 316);
+            label4.Margin = new Padding(2, 0, 2, 0);
+            label4.Name = "label4";
+            label4.Size = new Size(88, 23);
+            label4.TabIndex = 4;
+            label4.Text = "Refunds";
+            label4.Click += label4_Click;
+            // 
+            // panel2
+            // 
+            panel2.Controls.Add(label4);
+            panel2.Controls.Add(dataGridViewRefunds);
+            panel2.Controls.Add(dataGridViewTickets);
+            panel2.Controls.Add(EmployeesLabel);
+            panel2.Location = new Point(271, -4);
+            panel2.Margin = new Padding(2, 1, 2, 1);
+            panel2.Name = "panel2";
+            panel2.Size = new Size(877, 610);
+            panel2.TabIndex = 7;
+            // 
+            // dataGridViewRefunds
+            // 
+            dataGridViewRefunds.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
+            dataGridViewRefunds.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewRefunds.Location = new Point(12, 349);
+            dataGridViewRefunds.Margin = new Padding(2, 1, 2, 1);
+            dataGridViewRefunds.Name = "dataGridViewRefunds";
+            dataGridViewRefunds.RowHeadersWidth = 82;
+            dataGridViewRefunds.ScrollBars = ScrollBars.Horizontal;
+            dataGridViewRefunds.Size = new Size(865, 233);
+            dataGridViewRefunds.TabIndex = 3;
+            // 
+            // dataGridViewTickets
+            // 
+            dataGridViewTickets.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            dataGridViewTickets.Location = new Point(12, 55);
+            dataGridViewTickets.Margin = new Padding(2, 1, 2, 1);
+            dataGridViewTickets.Name = "dataGridViewTickets";
+            dataGridViewTickets.RowHeadersWidth = 82;
+            dataGridViewTickets.Size = new Size(865, 218);
+            dataGridViewTickets.TabIndex = 2;
+            dataGridViewTickets.CellContentClick += dataGridViewTickets_SellectionChanged;
+            // 
+            // textBoxEmployeeID
+            // 
+            textBoxEmployeeID.Location = new Point(1, 76);
+            textBoxEmployeeID.Margin = new Padding(2, 1, 2, 1);
+            textBoxEmployeeID.Multiline = true;
+            textBoxEmployeeID.Name = "textBoxEmployeeID";
+            textBoxEmployeeID.Size = new Size(265, 32);
+            textBoxEmployeeID.TabIndex = 4;
+            // 
+            // TicketIDTextbox
+            // 
+            TicketIDTextbox.AutoSize = true;
+            TicketIDTextbox.Font = new Font("Tahoma", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            TicketIDTextbox.Location = new Point(10, 50);
+            TicketIDTextbox.Margin = new Padding(2, 0, 2, 0);
+            TicketIDTextbox.Name = "TicketIDTextbox";
+            TicketIDTextbox.Size = new Size(84, 19);
+            TicketIDTextbox.TabIndex = 3;
+            TicketIDTextbox.Text = "Ticket ID :";
+            // 
+            // ButtonClear
+            // 
+            ButtonClear.BackColor = Color.DeepSkyBlue;
+            ButtonClear.Cursor = Cursors.Hand;
+            ButtonClear.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            ButtonClear.ForeColor = Color.White;
+            ButtonClear.Location = new Point(2, 404);
+            ButtonClear.Margin = new Padding(2, 1, 2, 1);
+            ButtonClear.Name = "ButtonClear";
+            ButtonClear.Size = new Size(115, 52);
+            ButtonClear.TabIndex = 28;
+            ButtonClear.Text = "Clear";
+            ButtonClear.UseVisualStyleBackColor = false;
+            ButtonClear.Click += ButtonClear_Click;
+            // 
+            // panel1
+            // 
+            panel1.BackColor = SystemColors.ActiveCaption;
+            panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(textBoxRefundReason);
+            panel1.Controls.Add(label5);
+            panel1.Controls.Add(buttonRefundsTickets);
+            panel1.Controls.Add(ButtonClear);
+            panel1.Controls.Add(textBoxEmployeeID);
+            panel1.Controls.Add(TicketIDTextbox);
+            panel1.Dock = DockStyle.Left;
+            panel1.Location = new Point(0, 0);
+            panel1.Margin = new Padding(2, 1, 2, 1);
+            panel1.Name = "panel1";
+            panel1.Size = new Size(291, 604);
+            panel1.TabIndex = 6;
+            // 
+            // Tickets
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(1086, 604);
+            Controls.Add(panel2);
+            Controls.Add(panel1);
+            FormBorderStyle = FormBorderStyle.None;
+            Name = "Tickets";
+            Text = "Tickets";
+            panel2.ResumeLayout(false);
+            panel2.PerformLayout();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewRefunds).EndInit();
+            ((System.ComponentModel.ISupportInitialize)dataGridViewTickets).EndInit();
+            panel1.ResumeLayout(false);
+            panel1.PerformLayout();
+            ResumeLayout(false);
+        }
+
+        #endregion
+
+        private Label EmployeesLabel;
+        private TextBox textBoxRefundReason;
+        private Label label5;
+        private Button buttonRefundsTickets;
+        private ComboBox comboBoxDaysOfWeek;
+        private Label label3;
+        private Label label4;
+        private Panel panel2;
+        private DataGridView dataGridViewRefunds;
+        private DataGridView dataGridViewTickets;
+        private TextBox textBoxEmployeeID;
+        private Label TicketIDTextbox;
+        private Button ButtonClear;
+        private Panel panel1;
+    }
+}

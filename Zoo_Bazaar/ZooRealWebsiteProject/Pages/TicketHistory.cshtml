@@ -1,0 +1,39 @@
+﻿@page
+@model ZooRealWebsiteProject.Pages.TicketHistoryModel
+@{
+    ViewData["Title"] = "Tickets History";
+}
+
+<link rel="stylesheet" href="~/css/tickets.css" asp-append-version="true" />
+ 
+<h1>Your Ticket History</h1>
+<table class="table">
+    <thead>
+        <tr>
+            <th>Ticket Number</th>
+            <th>Event</th>
+            <th>Issue Date</th>
+            <th>Price</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Tickets.Rows.Count > 0)
+        {
+            @foreach (System.Data.DataRow row in Model.Tickets.Rows)
+            {
+                <tr>
+                    <td>@row["TicketNumber"]</td>
+                    <td>@row["Description"]</td>
+                    <td>@row["IssueDate"]</td>
+                    <td>@row["Price"]</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="4">No tickets found.</td>
+            </tr>
+        }
+    </tbody>
+</table>

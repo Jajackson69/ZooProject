@@ -1,6 +1,8 @@
 ﻿using System;
+using System.Collections.Generic;
+using System.ComponentModel;
 using System.Data;
-using System.Windows.Forms;
+using System.Data.SqlClient;
 using BLL;
 
 namespace Zoo_Bazaar
@@ -8,89 +10,62 @@ namespace Zoo_Bazaar
     public partial class TimeTableForm : Form
     {
         private readonly IScheduleService _scheduleService;
-
         public TimeTableForm(IScheduleService scheduleService)
         {
             InitializeComponent();
             _scheduleService = scheduleService;
             LoadEmployees();
-            LoadAllSchedules();
+            dataGridViewEmployees.SelectionChanged += dataGridViewEmployees_SelectionChanged;
+            dataGridViewTimeTable.SelectionChanged += dataGridViewTimeTable_SelectionChanged;
         }
 
-        // Handle selection change in the EmployeeDataGridView
-        private void dataGridViewEmployees_SelectionChanged(object sender, EventArgs e)
+        private void LoadEmployees()
         {
-            // Ensure there's a selected row
-            if (dataGridViewEmployees.CurrentRow != null)
-            {
-                // Check if the "EmployeeID" column exists before accessing it
-                if (dataGridViewEmployees.Columns.Contains("EmployeeID"))
-                {
-                    // Safely retrieve EmployeeID value
-                    int employeeId;
-                    if (int.TryParse(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value.ToString(), out employeeId))
-                    {
-                        // Retrieve employee name
-                        textBoxEmployeeName.Text = dataGridViewEmployees.CurrentRow.Cells["FullName"].Value.ToString();
 
-                        // Load the specific employee's schedule
-                        LoadSchedule(employeeId);
-                    }
-                    else
-                    {
-                        MessageBox.Show("Invalid EmployeeID value.");
-                    }
+            try
+            {
+                DataTable employees = _scheduleService.LoadEmployees();
+                if (employees != null && employees.Rows.Count > 0)
+                {
+                    dataGridViewEmployees.AutoGenerateColumns = true;
+                    dataGridViewEmployees.DataSource = employees;
                 }
                 else
                 {
-                    MessageBox.Show("EmployeeID column not found.");
+                    MessageBox.Show("No employees found.");
+                    dataGridViewEmployees.DataSource = null;
                 }
             }
-        }
-
-
-        // Load employees into the EmployeeDataGridView
-        private void LoadEmployees()
-        {
-            DataTable employees = _scheduleService.LoadEmployees();
-
-            if (employees.Rows.Count > 0)
+            catch (Exception ex)
             {
-                dataGridViewEmployees.DataSource = employees;
-            }
-            else
-            {
-                MessageBox.Show("No employees found.");
-                dataGridViewEmployees.DataSource = null;
+                MessageBox.Show($"Error loading employees: {ex.Message}");
             }
         }
 
-        // This is the method that loads all schedules (can be used to show all schedules in a general overview)
-        private void LoadAllSchedules()
-        {
-            _scheduleService.LoadAllSchedules();
-        }
-
-        // Load the schedule of the selected employee
         private void LoadSchedule(int employeeId)
         {
-            // Call the service to get the schedule data for this specific employee
-            DataTable schedule = _scheduleService.LoadSchedule(employeeId);
-
-            if (schedule.Rows.Count > 0)
+            try
             {
-                // Bind the specific employee's schedule to the timetable grid
-                dataGridViewTimeTable.DataSource = schedule;
+                DataTable schedule = _scheduleService.LoadSchedule(employeeId);
+                if (schedule != null && schedule.Rows.Count > 0)
+                {
+                    dataGridViewTimeTable.AutoGenerateColumns = true;
+                    dataGridViewTimeTable.DataSource = schedule;
+                }
+                else
+                {
+                    MessageBox.Show("No schedule found for the selected employee.");
+                    dataGridViewTimeTable.DataSource = null;
+                }
             }
-            else
+            catch (Exception ex)
             {
-                MessageBox.Show("No schedule found for the selected employee.");
-                dataGridViewTimeTable.DataSource = null; // Clear the schedule grid if no data is found
+                MessageBox.Show($"Error loading schedule: {ex.Message}");
             }
         }
 
 
-        // Form load event to populate combobox and employees
+
         private void TimeTable_Load(object sender, EventArgs e)
         {
             LoadEmployees();
@@ -98,14 +73,15 @@ namespace Zoo_Bazaar
             // Populate comboBoxDaysOfWeek with days of the week
             comboBoxDaysOfWeek.Items.AddRange(new string[]
             {
-                "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+        "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
             });
         }
 
-        // Add a schedule for the selected employee
+
+
         private void buttonAddTime_Click(object sender, EventArgs e)
         {
-            if (dataGridViewEmployees.CurrentRow == null)
+            if (dataGridViewEmployees.CurrentRow == null || dataGridViewEmployees.CurrentRow.Cells["EmployeeID"] == null)
             {
                 MessageBox.Show("Please select an employee.");
                 return;
@@ -117,27 +93,35 @@ namespace Zoo_Bazaar
                 return;
             }
 
-            if (dateTimePickerStart.Value >= dateTimePickerEnd.Value)
+            if (comboBoxShiftTime.SelectedItem == null)
             {
-                MessageBox.Show("Start time must be earlier than end time.");
+                MessageBox.Show("Please select a shift time.");
                 return;
             }
 
-            // Collect data
             int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
             string dayOfWeek = comboBoxDaysOfWeek.SelectedItem.ToString();
-            TimeSpan startTime = dateTimePickerStart.Value.TimeOfDay;
-            TimeSpan endTime = dateTimePickerEnd.Value.TimeOfDay;
+            string selectedShift = comboBoxShiftTime.SelectedItem.ToString();
+            TimeSpan startTime;
+            TimeSpan endTime;
+
+            if (selectedShift.Contains("Morning"))
+            {
+                startTime = new TimeSpan(8, 0, 0); // 8 AM
+                endTime = new TimeSpan(17, 0, 0);  // 5 PM
+            }
+            else
+            {
+                startTime = new TimeSpan(17, 0, 0); // 5 PM
+                endTime = new TimeSpan(23, 0, 0);  // 11 PM
+            }
+
             string taskDescription = textBoxTaskDescription.Text;
 
             try
             {
-                // Call the DAL method to add the schedule
                 _scheduleService.AddSchedule(employeeId, dayOfWeek, startTime, endTime, taskDescription);
-
                 MessageBox.Show("Schedule added successfully!");
-
-                // Refresh the schedule to reflect changes
                 LoadSchedule(employeeId);
             }
             catch (Exception ex)
@@ -146,10 +130,23 @@ namespace Zoo_Bazaar
             }
         }
 
-        // Update an existing schedule
+        private void dataGridViewEmployees_SelectionChanged(object sender, EventArgs e)
+        {
+            if (dataGridViewEmployees.CurrentRow != null && dataGridViewEmployees.CurrentRow.Cells["EmployeeID"] != null)
+            {
+                textBoxEmployeeName.Text = dataGridViewEmployees.CurrentRow.Cells["FullName"].Value.ToString();
+                int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
+                LoadSchedule(employeeId);
+            }
+            else
+            {
+                MessageBox.Show("No employee selected.");
+            }
+        }
+
         private void buttonUpdateTime_Click(object sender, EventArgs e)
         {
-            if (dataGridViewTimeTable.CurrentRow == null)
+            if (dataGridViewTimeTable.CurrentRow == null || dataGridViewTimeTable.CurrentRow.Cells["ScheduleID"] == null)
             {
                 MessageBox.Show("Please select a schedule entry to update.");
                 return;
@@ -161,86 +158,131 @@ namespace Zoo_Bazaar
                 return;
             }
 
-            if (dateTimePickerStart.Value >= dateTimePickerEnd.Value)
+            if (comboBoxShiftTime.SelectedItem == null)
             {
-                MessageBox.Show("Start time must be earlier than end time.");
+                MessageBox.Show("Please select a shift time.");
                 return;
             }
 
-            // Collect the data to be updated
             int scheduleId = Convert.ToInt32(dataGridViewTimeTable.CurrentRow.Cells["ScheduleID"].Value);
             string dayOfWeek = comboBoxDaysOfWeek.SelectedItem.ToString();
-            TimeSpan startTime = dateTimePickerStart.Value.TimeOfDay;
-            TimeSpan endTime = dateTimePickerEnd.Value.TimeOfDay;
+            string selectedShift = comboBoxShiftTime.SelectedItem.ToString();
+            TimeSpan startTime;
+            TimeSpan endTime;
+
+            if (selectedShift.Contains("Morning"))
+            {
+                startTime = new TimeSpan(8, 0, 0); // 8 AM
+                endTime = new TimeSpan(17, 0, 0);  // 5 PM
+            }
+            else
+            {
+                startTime = new TimeSpan(17, 0, 0); // 5 PM
+                endTime = new TimeSpan(23, 0, 0);  // 11 PM
+            }
+
             string taskDescription = textBoxTaskDescription.Text;
 
             try
             {
-                // Call the DAL method to update the schedule
                 _scheduleService.UpdateSchedule(scheduleId, dayOfWeek, startTime, endTime, taskDescription);
-
                 MessageBox.Show("Schedule updated successfully!");
 
-                // Refresh the schedule data
+                // Refresh the schedule
                 int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
                 LoadSchedule(employeeId);
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error updating schedule: {ex.Message}");
+                MessageBox.Show($"An error occurred while updating the schedule: {ex.Message}");
             }
         }
 
-        // Delete a selected schedule entry
         private void buttonDeleteTime_Click(object sender, EventArgs e)
         {
-            // Check if a schedule entry is selected
-            if (dataGridViewTimeTable.CurrentRow == null)
+            if (dataGridViewTimeTable.CurrentRow == null || dataGridViewTimeTable.CurrentRow.Cells["ScheduleID"] == null)
             {
                 MessageBox.Show("Please select a schedule entry to delete.");
                 return;
             }
 
+            // Get the ScheduleID
             int scheduleId = Convert.ToInt32(dataGridViewTimeTable.CurrentRow.Cells["ScheduleID"].Value);
 
-            try
-            {
-                // Call the DAL method to delete the schedule
-                _scheduleService.DeleteSchedule(scheduleId);
+            // Show confirmation message
+            DialogResult dialogResult = MessageBox.Show(
+                "By clicking OK, you are deleting the schedule. Note: This action removes the schedule 24 hours before the specified time. Do you want to proceed?",
+                "Confirm Deletion",
+                MessageBoxButtons.OKCancel,
+                MessageBoxIcon.Warning
+            );
 
-                MessageBox.Show("Schedule deleted successfully!");
-
-                // Refresh the schedule data
-                int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
-                LoadSchedule(employeeId);
-            }
-            catch (Exception ex)
+            if (dialogResult == DialogResult.OK)
             {
-                MessageBox.Show($"Error deleting schedule: {ex.Message}");
+                try
+                {
+                    // Proceed with deletion
+                    _scheduleService.DeleteSchedule(scheduleId);
+                    MessageBox.Show("Schedule deleted successfully!");
+
+                    // Refresh the schedule for the selected employee
+                    if (dataGridViewEmployees.CurrentRow != null && dataGridViewEmployees.CurrentRow.Cells["EmployeeID"] != null)
+                    {
+                        int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
+                        LoadSchedule(employeeId);
+                    }
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"An error occurred while deleting the schedule: {ex.Message}");
+                }
             }
         }
 
-        // Clear the form controls
         private void ButtonClear_Click(object sender, EventArgs e)
         {
             textBoxEmployeeName.Clear();
             comboBoxDaysOfWeek.SelectedIndex = -1;
-            dateTimePickerStart.Value = DateTime.Now;
-            dateTimePickerEnd.Value = DateTime.Now;
+            comboBoxShiftTime.SelectedIndex = -1;
             textBoxTaskDescription.Clear();
             dataGridViewTimeTable.ClearSelection();
         }
 
-        // Handle selection change in the schedule dataGridView
         private void dataGridViewTimeTable_SelectionChanged(object sender, EventArgs e)
         {
-            if (dataGridViewTimeTable.CurrentRow != null)
+            if (dataGridViewTimeTable.CurrentRow != null && dataGridViewTimeTable.CurrentRow.Cells["ScheduleID"] != null)
             {
                 comboBoxDaysOfWeek.SelectedItem = dataGridViewTimeTable.CurrentRow.Cells["DayOfWeek"].Value.ToString();
-                dateTimePickerStart.Value = DateTime.Parse(dataGridViewTimeTable.CurrentRow.Cells["StartTime"].Value.ToString());
-                dateTimePickerEnd.Value = DateTime.Parse(dataGridViewTimeTable.CurrentRow.Cells["EndTime"].Value.ToString());
+
+                if (TimeSpan.TryParse(dataGridViewTimeTable.CurrentRow.Cells["StartTime"].Value.ToString(), out TimeSpan startTime) &&
+                    TimeSpan.TryParse(dataGridViewTimeTable.CurrentRow.Cells["EndTime"].Value.ToString(), out TimeSpan endTime))
+                {
+                    if (startTime == new TimeSpan(8, 0, 0) && endTime == new TimeSpan(17, 0, 0))
+                    {
+                        comboBoxShiftTime.SelectedItem = "Morning (8 AM - 5 PM)";
+                    }
+                    else if (startTime == new TimeSpan(17, 0, 0) && endTime == new TimeSpan(23, 0, 0))
+                    {
+                        comboBoxShiftTime.SelectedItem = "Evening (5 PM - 11 PM)";
+                    }
+                }
+
                 textBoxTaskDescription.Text = dataGridViewTimeTable.CurrentRow.Cells["TaskDescription"].Value.ToString();
             }
+            else
+            {
+                ClearTimeTableSelection();
+            }
+        }
+        private void ClearTimeTableSelection()
+        {
+            comboBoxDaysOfWeek.SelectedIndex = -1;
+            comboBoxShiftTime.SelectedIndex = -1;
+            textBoxTaskDescription.Clear();
+        }
+        private void dateTimePickerStart_ValueChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

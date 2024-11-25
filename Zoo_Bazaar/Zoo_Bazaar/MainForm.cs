@@ -10,6 +10,7 @@ using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.TrackBar;
 
 namespace Zoo_Bazaar
 {
@@ -144,6 +145,18 @@ namespace Zoo_Bazaar
             IBreedingRepository breedingRepository = new BreedingRepository();
             IBreedingService breedingService = new BreedingService(breedingRepository);
             buttonDesigner.ButtonDesign(new BreedingForm(breedingService), PnlNav, BtnAssigne);
+        }
+
+        private void buttonTickets_Click(object sender, EventArgs e)
+        {
+            ButtonManager buttonDesigner = new ButtonManager();
+            buttonDesigner.myHomePage = this;
+
+            ITicketRepository ticketRepository = new TicketRepository();
+            ITicketService ticketService = new TicketService(ticketRepository);
+
+            TicketsForm ticketsForm = new TicketsForm(ticketService);
+            buttonDesigner.ButtonDesign(ticketsForm, PnlNav, buttonTickets);
         }
     }
 }

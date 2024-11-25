@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
+            comboBoxShiftTime = new ComboBox();
             textBoxTaskDescription = new TextBox();
             label5 = new Label();
             buttonDeleteTime = new Button();
@@ -36,10 +37,7 @@
             buttonAddTime = new Button();
             comboBoxDaysOfWeek = new ComboBox();
             label3 = new Label();
-            label2 = new Label();
-            dateTimePickerEnd = new DateTimePicker();
             label1 = new Label();
-            dateTimePickerStart = new DateTimePicker();
             ButtonClear = new Button();
             textBoxEmployeeName = new TextBox();
             EmployeeID = new Label();
@@ -58,6 +56,7 @@
             // 
             panel1.BackColor = SystemColors.ActiveCaption;
             panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(comboBoxShiftTime);
             panel1.Controls.Add(textBoxTaskDescription);
             panel1.Controls.Add(label5);
             panel1.Controls.Add(buttonDeleteTime);
@@ -65,10 +64,7 @@
             panel1.Controls.Add(buttonAddTime);
             panel1.Controls.Add(comboBoxDaysOfWeek);
             panel1.Controls.Add(label3);
-            panel1.Controls.Add(label2);
-            panel1.Controls.Add(dateTimePickerEnd);
             panel1.Controls.Add(label1);
-            panel1.Controls.Add(dateTimePickerStart);
             panel1.Controls.Add(ButtonClear);
             panel1.Controls.Add(textBoxEmployeeName);
             panel1.Controls.Add(EmployeeID);
@@ -78,6 +74,15 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(291, 584);
             panel1.TabIndex = 4;
+            // 
+            // comboBoxShiftTime
+            // 
+            comboBoxShiftTime.FormattingEnabled = true;
+            comboBoxShiftTime.Items.AddRange(new object[] { "Morning ", "Evening " });
+            comboBoxShiftTime.Location = new Point(11, 266);
+            comboBoxShiftTime.Name = "comboBoxShiftTime";
+            comboBoxShiftTime.Size = new Size(246, 23);
+            comboBoxShiftTime.TabIndex = 40;
             // 
             // textBoxTaskDescription
             // 
@@ -105,7 +110,7 @@
             buttonDeleteTime.Cursor = Cursors.Hand;
             buttonDeleteTime.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
             buttonDeleteTime.ForeColor = Color.White;
-            buttonDeleteTime.Location = new Point(155, 476);
+            buttonDeleteTime.Location = new Point(156, 476);
             buttonDeleteTime.Margin = new Padding(2, 1, 2, 1);
             buttonDeleteTime.Name = "buttonDeleteTime";
             buttonDeleteTime.Size = new Size(115, 52);
@@ -164,52 +169,16 @@
             label3.TabIndex = 33;
             label3.Text = "Week Days:";
             // 
-            // label2
-            // 
-            label2.AutoSize = true;
-            label2.Font = new Font("Tahoma", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label2.Location = new Point(10, 315);
-            label2.Margin = new Padding(2, 0, 2, 0);
-            label2.Name = "label2";
-            label2.Size = new Size(83, 19);
-            label2.TabIndex = 32;
-            label2.Text = "End Time:";
-            // 
-            // dateTimePickerEnd
-            // 
-            dateTimePickerEnd.AllowDrop = true;
-            dateTimePickerEnd.Font = new Font("Arial", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dateTimePickerEnd.Format = DateTimePickerFormat.Time;
-            dateTimePickerEnd.ImeMode = ImeMode.NoControl;
-            dateTimePickerEnd.Location = new Point(6, 344);
-            dateTimePickerEnd.Margin = new Padding(2, 1, 2, 1);
-            dateTimePickerEnd.Name = "dateTimePickerEnd";
-            dateTimePickerEnd.Size = new Size(264, 25);
-            dateTimePickerEnd.TabIndex = 31;
-            // 
             // label1
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Tahoma", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label1.Location = new Point(9, 223);
+            label1.Location = new Point(11, 235);
             label1.Margin = new Padding(2, 0, 2, 0);
             label1.Name = "label1";
-            label1.Size = new Size(89, 19);
+            label1.Size = new Size(95, 19);
             label1.TabIndex = 30;
-            label1.Text = "Start Time:";
-            // 
-            // dateTimePickerStart
-            // 
-            dateTimePickerStart.AllowDrop = true;
-            dateTimePickerStart.Font = new Font("Arial", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            dateTimePickerStart.Format = DateTimePickerFormat.Time;
-            dateTimePickerStart.ImeMode = ImeMode.NoControl;
-            dateTimePickerStart.Location = new Point(9, 255);
-            dateTimePickerStart.Margin = new Padding(2, 1, 2, 1);
-            dateTimePickerStart.Name = "dateTimePickerStart";
-            dateTimePickerStart.Size = new Size(264, 25);
-            dateTimePickerStart.TabIndex = 29;
-            dateTimePickerStart.Value = new DateTime(2024, 11, 15, 8, 46, 48, 0);
+            label1.Text = "Schift Time:";
             // 
             // ButtonClear
             // 
@@ -327,10 +296,7 @@
 
         private TextBox textBoxContractType;
         private Panel panel1;
-        private Label label2;
-        private DateTimePicker dateTimePickerEnd;
         private Label label1;
-        private DateTimePicker dateTimePickerStart;
         private Button ButtonClear;
         private Button ButtonTerminate;
         private Button ButtonUpdate;
@@ -355,5 +321,6 @@
         private Button buttonAddTime;
         private TextBox textBoxTaskDescription;
         private Label label5;
+        private ComboBox comboBoxShiftTime;
     }
 }
