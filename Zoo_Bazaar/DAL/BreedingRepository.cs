@@ -78,8 +78,11 @@ namespace DAL
 
         public void InsertParentChildRelationship(int parent1Id, int parent2Id, string parent1Name, string parent2Name, int childId, string childName)
         {
-            string query = "INSERT INTO AnimalParents (Parent1ID, Parent2ID, Parent1Name, Parent2Name, ChildID, ChildName) " +
-                           "VALUES (@Parent1ID, @Parent2ID, @Parent1Name, @Parent2Name, @ChildID, @ChildName)";
+            string query = @"
+    SET IDENTITY_INSERT AnimalParents ON;
+    INSERT INTO AnimalParents (Parent1ID, Parent2ID, Parent1Name, Parent2Name, ChildID, ChildName) 
+    VALUES (@Parent1ID, @Parent2ID, @Parent1Name, @Parent2Name, @ChildID, @ChildName);
+    SET IDENTITY_INSERT AnimalParents OFF;";
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
                 SqlCommand cmd = new SqlCommand(query, conn);
@@ -87,7 +90,7 @@ namespace DAL
                 cmd.Parameters.AddWithValue("@Parent2ID", parent2Id);
                 cmd.Parameters.AddWithValue("@Parent1Name", parent1Name);
                 cmd.Parameters.AddWithValue("@Parent2Name", parent2Name);
-                cmd.Parameters.AddWithValue("@ChildID", childId);
+                cmd.Parameters.AddWithValue("@ChildID", childId); // Explicitly inserting ChildID
                 cmd.Parameters.AddWithValue("@ChildName", childName);
                 conn.Open();
                 cmd.ExecuteNonQuery();

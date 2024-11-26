@@ -52,7 +52,7 @@ namespace DAL
         {
             string insertQuery = @"
         INSERT INTO DeletedAnimals (AnimalID, Name, Species, Age, Gender, HealthStatus, Enclosure, DateOfBirth, Diet, EntryDate, DeletionDate, DeletionReason)
-        SELECT AnimalID, Name, Species, Age, Gender, HealthStatus, Enclosure, FORMAT(DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, Diet, FORMAT(EntryDate, 'dd/MM/yyyy') AS EntryDate, GETDATE(), @DeletionReason
+        SELECT AnimalID, Name, Species, Age, Gender, HealthStatus, Enclosure, DateOfBirth, Diet, EntryDate, GETDATE(), @DeletionReason
         FROM Animals
         WHERE AnimalID = @AnimalID";
 

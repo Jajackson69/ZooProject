@@ -37,18 +37,20 @@
             // 
             // buttonCancel
             // 
-            buttonCancel.Location = new Point(239, 568);
+            buttonCancel.Font = new Font("Century Gothic", 16.125F);
+            buttonCancel.Location = new Point(287, 539);
             buttonCancel.Name = "buttonCancel";
-            buttonCancel.Size = new Size(150, 46);
+            buttonCancel.Size = new Size(351, 93);
             buttonCancel.TabIndex = 0;
             buttonCancel.Text = "Cancel";
             buttonCancel.UseVisualStyleBackColor = true;
             // 
             // buttonValidate
             // 
-            buttonValidate.Location = new Point(728, 563);
+            buttonValidate.Font = new Font("Century Gothic", 16.125F);
+            buttonValidate.Location = new Point(930, 539);
             buttonValidate.Name = "buttonValidate";
-            buttonValidate.Size = new Size(150, 46);
+            buttonValidate.Size = new Size(351, 93);
             buttonValidate.TabIndex = 1;
             buttonValidate.Text = "Validate";
             buttonValidate.UseVisualStyleBackColor = true;
@@ -56,28 +58,31 @@
             // 
             // comboBoxHealth
             // 
+            comboBoxHealth.Font = new Font("Century Gothic", 16.125F);
             comboBoxHealth.FormattingEnabled = true;
             comboBoxHealth.Items.AddRange(new object[] { "Healthy", "Sick", "Injured", "Under Treatment", "Deceased", "Pregnant", "Recovering" });
-            comboBoxHealth.Location = new Point(398, 361);
+            comboBoxHealth.Location = new Point(572, 396);
             comboBoxHealth.Name = "comboBoxHealth";
-            comboBoxHealth.Size = new Size(242, 40);
+            comboBoxHealth.Size = new Size(440, 60);
             comboBoxHealth.TabIndex = 2;
             // 
             // textBoxName
             // 
-            textBoxName.Location = new Point(398, 206);
+            textBoxName.Font = new Font("Century Gothic", 16.125F);
+            textBoxName.Location = new Point(572, 206);
             textBoxName.Multiline = true;
             textBoxName.Name = "textBoxName";
-            textBoxName.Size = new Size(240, 51);
+            textBoxName.Size = new Size(440, 67);
             textBoxName.TabIndex = 3;
             // 
             // comboBoxGender
             // 
+            comboBoxGender.Font = new Font("Century Gothic", 16.125F);
             comboBoxGender.FormattingEnabled = true;
             comboBoxGender.Items.AddRange(new object[] { "Male", "Female" });
-            comboBoxGender.Location = new Point(398, 287);
+            comboBoxGender.Location = new Point(572, 306);
             comboBoxGender.Name = "comboBoxGender";
-            comboBoxGender.Size = new Size(242, 40);
+            comboBoxGender.Size = new Size(440, 60);
             comboBoxGender.TabIndex = 4;
             // 
             // BreedingChildForm

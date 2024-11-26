@@ -33,19 +33,18 @@
             dataGridViewCaretakers = new DataGridView();
             dataGridViewAnimals = new DataGridView();
             dataGridViewAnimalCaretakersRelation = new DataGridView();
-            pictureBox1 = new PictureBox();
             buttonSwitch = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCaretakers).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimals).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimalCaretakersRelation).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // BtnAddCaretaker
             // 
-            BtnAddCaretaker.Location = new Point(1142, 599);
+            BtnAddCaretaker.Font = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnAddCaretaker.Location = new Point(945, 601);
             BtnAddCaretaker.Name = "BtnAddCaretaker";
-            BtnAddCaretaker.Size = new Size(268, 93);
+            BtnAddCaretaker.Size = new Size(644, 151);
             BtnAddCaretaker.TabIndex = 2;
             BtnAddCaretaker.Text = "Add Relation";
             BtnAddCaretaker.UseVisualStyleBackColor = true;
@@ -53,9 +52,10 @@
             // 
             // BtnDelete
             // 
-            BtnDelete.Location = new Point(1142, 910);
+            BtnDelete.Font = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnDelete.Location = new Point(945, 792);
             BtnDelete.Name = "BtnDelete";
-            BtnDelete.Size = new Size(268, 93);
+            BtnDelete.Size = new Size(644, 151);
             BtnDelete.TabIndex = 3;
             BtnDelete.Text = "Delete Relation";
             BtnDelete.UseVisualStyleBackColor = true;
@@ -74,8 +74,6 @@
             // 
             // dataGridViewAnimals
             // 
-            dataGridViewAnimals.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
-            dataGridViewAnimals.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dataGridViewAnimals.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
             dataGridViewAnimals.Location = new Point(1302, 22);
             dataGridViewAnimals.Name = "dataGridViewAnimals";
@@ -88,19 +86,11 @@
             dataGridViewAnimalCaretakersRelation.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewAnimalCaretakersRelation.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dataGridViewAnimalCaretakersRelation.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewAnimalCaretakersRelation.Location = new Point(83, 1111);
+            dataGridViewAnimalCaretakersRelation.Location = new Point(391, 1119);
             dataGridViewAnimalCaretakersRelation.Name = "dataGridViewAnimalCaretakersRelation";
             dataGridViewAnimalCaretakersRelation.RowHeadersWidth = 82;
             dataGridViewAnimalCaretakersRelation.Size = new Size(1805, 531);
             dataGridViewAnimalCaretakersRelation.TabIndex = 7;
-            // 
-            // pictureBox1
-            // 
-            pictureBox1.Location = new Point(2019, 1127);
-            pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(573, 326);
-            pictureBox1.TabIndex = 8;
-            pictureBox1.TabStop = false;
             // 
             // buttonSwitch
             // 
@@ -120,7 +110,6 @@
             BackColor = Color.White;
             ClientSize = new Size(2781, 1680);
             Controls.Add(buttonSwitch);
-            Controls.Add(pictureBox1);
             Controls.Add(dataGridViewAnimalCaretakersRelation);
             Controls.Add(dataGridViewAnimals);
             Controls.Add(dataGridViewCaretakers);
@@ -133,7 +122,6 @@
             ((System.ComponentModel.ISupportInitialize)dataGridViewCaretakers).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimals).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimalCaretakersRelation).EndInit();
-            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
         }
 
@@ -143,7 +131,6 @@
         private DataGridView dataGridViewCaretakers;
         private DataGridView dataGridViewAnimals;
         private DataGridView dataGridViewAnimalCaretakersRelation;
-        private PictureBox pictureBox1;
         private Button buttonSwitch;
     }
 }

@@ -98,7 +98,7 @@ namespace DAL
         public void DeleteAnimalCaretakerRelation(int animalId, int caretakerId, string deletionReason)
         {
             string insertQuery = @"
-        INSERT INTO DeletedAnimalCaretakers (AnimalID, CaretakerID, FORMAT(AssignedDate, 'dd/MM/yyyy') AS AssignedDate, FORMAT(DeletionDate, 'dd//MM/yyyy') AS DeletionDate, DeletionReason)
+        INSERT INTO DeletedAnimalCaretakers (AnimalID, CaretakerID, AssignedDate, DeletionDate, DeletionReason)
         SELECT AnimalID, CaretakerID, AssignedDate, GETDATE(), @DeletionReason
         FROM AnimalCaretakers
         WHERE AnimalID = @AnimalID AND CaretakerID = @CaretakerID";

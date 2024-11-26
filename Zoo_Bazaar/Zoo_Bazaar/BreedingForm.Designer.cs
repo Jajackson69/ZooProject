@@ -43,10 +43,11 @@
             // 
             // comboBox1
             // 
+            comboBox1.Font = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             comboBox1.FormattingEnabled = true;
             comboBox1.Location = new Point(92, 105);
             comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(242, 40);
+            comboBox1.Size = new Size(378, 60);
             comboBox1.TabIndex = 0;
             comboBox1.SelectedIndexChanged += comboBox1_SelectedIndexChanged;
             // 
@@ -74,7 +75,7 @@
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Segoe UI", 18F);
-            label3.Location = new Point(1751, 144);
+            label3.Location = new Point(1844, 144);
             label3.Name = "label3";
             label3.Size = new Size(132, 65);
             label3.TabIndex = 5;
@@ -86,16 +87,16 @@
             dataGridViewFemale.Location = new Point(92, 212);
             dataGridViewFemale.Name = "dataGridViewFemale";
             dataGridViewFemale.RowHeadersWidth = 82;
-            dataGridViewFemale.Size = new Size(1135, 435);
+            dataGridViewFemale.Size = new Size(1243, 435);
             dataGridViewFemale.TabIndex = 6;
             // 
             // dataGridViewMale
             // 
             dataGridViewMale.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewMale.Location = new Point(1262, 212);
+            dataGridViewMale.Location = new Point(1466, 212);
             dataGridViewMale.Name = "dataGridViewMale";
             dataGridViewMale.RowHeadersWidth = 82;
-            dataGridViewMale.Size = new Size(1135, 435);
+            dataGridViewMale.Size = new Size(1311, 435);
             dataGridViewMale.TabIndex = 7;
             // 
             // dataGridViewChild
@@ -103,7 +104,7 @@
             dataGridViewChild.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             dataGridViewChild.AutoSizeRowsMode = DataGridViewAutoSizeRowsMode.AllCells;
             dataGridViewChild.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewChild.Location = new Point(435, 917);
+            dataGridViewChild.Location = new Point(615, 908);
             dataGridViewChild.Name = "dataGridViewChild";
             dataGridViewChild.RowHeadersWidth = 82;
             dataGridViewChild.Size = new Size(1618, 417);
@@ -112,9 +113,9 @@
             // buttonBreed
             // 
             buttonBreed.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonBreed.Location = new Point(1124, 797);
+            buttonBreed.Location = new Point(1172, 707);
             buttonBreed.Name = "buttonBreed";
-            buttonBreed.Size = new Size(239, 69);
+            buttonBreed.Size = new Size(428, 130);
             buttonBreed.TabIndex = 10;
             buttonBreed.Text = "Breed";
             buttonBreed.UseVisualStyleBackColor = true;

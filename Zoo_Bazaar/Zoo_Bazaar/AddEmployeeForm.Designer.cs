@@ -68,153 +68,160 @@
             // 
             // textBoxBSN
             // 
-            textBoxBSN.Location = new Point(1623, 383);
+            textBoxBSN.Font = new Font("Century Gothic", 16.125F);
+            textBoxBSN.Location = new Point(362, 1207);
             textBoxBSN.Margin = new Padding(2);
             textBoxBSN.Multiline = true;
             textBoxBSN.Name = "textBoxBSN";
-            textBoxBSN.Size = new Size(200, 38);
+            textBoxBSN.Size = new Size(338, 70);
             textBoxBSN.TabIndex = 17;
             // 
             // BSNLabel
             // 
             BSNLabel.AutoSize = true;
-            BSNLabel.Font = new Font("Century Gothic", 10.2F);
-            BSNLabel.Location = new Point(1546, 383);
+            BSNLabel.Font = new Font("Century Gothic", 16.125F);
+            BSNLabel.Location = new Point(11, 1210);
             BSNLabel.Margin = new Padding(2, 0, 2, 0);
             BSNLabel.Name = "BSNLabel";
-            BSNLabel.Size = new Size(73, 34);
+            BSNLabel.Size = new Size(111, 52);
             BSNLabel.TabIndex = 16;
             BSNLabel.Text = "BSN:";
             // 
             // DateofbirthLabel
             // 
             DateofbirthLabel.AutoSize = true;
-            DateofbirthLabel.Font = new Font("Century Gothic", 10.2F);
-            DateofbirthLabel.Location = new Point(1427, 332);
+            DateofbirthLabel.Font = new Font("Century Gothic", 16.125F);
+            DateofbirthLabel.Location = new Point(11, 1118);
             DateofbirthLabel.Margin = new Padding(2, 0, 2, 0);
             DateofbirthLabel.Name = "DateofbirthLabel";
-            DateofbirthLabel.Size = new Size(194, 34);
+            DateofbirthLabel.Size = new Size(293, 52);
             DateofbirthLabel.TabIndex = 14;
             DateofbirthLabel.Text = "Date of birth:";
             // 
             // textBoxHomeAdress
             // 
-            textBoxHomeAdress.Location = new Point(1623, 268);
+            textBoxHomeAdress.Font = new Font("Century Gothic", 16.125F);
+            textBoxHomeAdress.Location = new Point(362, 1037);
             textBoxHomeAdress.Margin = new Padding(2);
             textBoxHomeAdress.Multiline = true;
             textBoxHomeAdress.Name = "textBoxHomeAdress";
-            textBoxHomeAdress.Size = new Size(200, 38);
+            textBoxHomeAdress.Size = new Size(338, 61);
             textBoxHomeAdress.TabIndex = 13;
             // 
             // HomeAdressLabel
             // 
             HomeAdressLabel.AutoSize = true;
-            HomeAdressLabel.Font = new Font("Century Gothic", 10.2F);
-            HomeAdressLabel.Location = new Point(1422, 272);
+            HomeAdressLabel.Font = new Font("Century Gothic", 16.125F);
+            HomeAdressLabel.Location = new Point(11, 1046);
             HomeAdressLabel.Margin = new Padding(2, 0, 2, 0);
             HomeAdressLabel.Name = "HomeAdressLabel";
-            HomeAdressLabel.Size = new Size(199, 34);
+            HomeAdressLabel.Size = new Size(304, 52);
             HomeAdressLabel.TabIndex = 12;
             HomeAdressLabel.Text = "Home Adress:";
             // 
             // textBoxEmail
             // 
-            textBoxEmail.Location = new Point(1623, 224);
+            textBoxEmail.Font = new Font("Century Gothic", 16.125F);
+            textBoxEmail.Location = new Point(362, 963);
             textBoxEmail.Margin = new Padding(2);
             textBoxEmail.Multiline = true;
             textBoxEmail.Name = "textBoxEmail";
-            textBoxEmail.Size = new Size(200, 38);
+            textBoxEmail.Size = new Size(338, 61);
             textBoxEmail.TabIndex = 11;
             // 
             // EmailLabel
             // 
             EmailLabel.AutoSize = true;
-            EmailLabel.Font = new Font("Century Gothic", 10.2F);
-            EmailLabel.Location = new Point(1524, 224);
+            EmailLabel.Font = new Font("Century Gothic", 16.125F);
+            EmailLabel.Location = new Point(11, 966);
             EmailLabel.Margin = new Padding(2, 0, 2, 0);
             EmailLabel.Name = "EmailLabel";
-            EmailLabel.Size = new Size(95, 34);
+            EmailLabel.Size = new Size(144, 52);
             EmailLabel.TabIndex = 10;
             EmailLabel.Text = "Email:";
             // 
             // textBoxPhoneNumber
             // 
-            textBoxPhoneNumber.Location = new Point(1623, 170);
+            textBoxPhoneNumber.Font = new Font("Century Gothic", 16.125F);
+            textBoxPhoneNumber.Location = new Point(362, 872);
             textBoxPhoneNumber.Margin = new Padding(2);
             textBoxPhoneNumber.Multiline = true;
             textBoxPhoneNumber.Name = "textBoxPhoneNumber";
-            textBoxPhoneNumber.Size = new Size(200, 38);
+            textBoxPhoneNumber.Size = new Size(338, 67);
             textBoxPhoneNumber.TabIndex = 9;
             // 
             // PhoneNumberLabel
             // 
             PhoneNumberLabel.AutoSize = true;
-            PhoneNumberLabel.Font = new Font("Century Gothic", 10.2F);
-            PhoneNumberLabel.Location = new Point(1393, 170);
+            PhoneNumberLabel.Font = new Font("Century Gothic", 16.125F);
+            PhoneNumberLabel.Location = new Point(11, 875);
             PhoneNumberLabel.Margin = new Padding(2, 0, 2, 0);
             PhoneNumberLabel.Name = "PhoneNumberLabel";
-            PhoneNumberLabel.Size = new Size(226, 34);
+            PhoneNumberLabel.Size = new Size(347, 52);
             PhoneNumberLabel.TabIndex = 8;
             PhoneNumberLabel.Text = "Phone Number:";
             // 
             // comboBoxGender
             // 
+            comboBoxGender.Font = new Font("Century Gothic", 16.125F);
             comboBoxGender.FormattingEnabled = true;
             comboBoxGender.Items.AddRange(new object[] { "Male", "Female" });
-            comboBoxGender.Location = new Point(1623, 126);
+            comboBoxGender.Location = new Point(362, 793);
             comboBoxGender.Margin = new Padding(2);
             comboBoxGender.Name = "comboBoxGender";
-            comboBoxGender.Size = new Size(200, 38);
+            comboBoxGender.Size = new Size(338, 60);
             comboBoxGender.TabIndex = 7;
             // 
             // GenderLabel
             // 
             GenderLabel.AutoSize = true;
-            GenderLabel.Font = new Font("Century Gothic", 10.2F);
-            GenderLabel.Location = new Point(1493, 126);
+            GenderLabel.Font = new Font("Century Gothic", 16.125F);
+            GenderLabel.Location = new Point(11, 796);
             GenderLabel.Margin = new Padding(2, 0, 2, 0);
             GenderLabel.Name = "GenderLabel";
-            GenderLabel.Size = new Size(126, 34);
+            GenderLabel.Size = new Size(194, 52);
             GenderLabel.TabIndex = 6;
             GenderLabel.Text = "Gender:";
             // 
             // textBoxName
             // 
-            textBoxName.Location = new Point(1623, 76);
+            textBoxName.Font = new Font("Century Gothic", 16.125F);
+            textBoxName.Location = new Point(362, 712);
             textBoxName.Margin = new Padding(2);
             textBoxName.Multiline = true;
             textBoxName.Name = "textBoxName";
-            textBoxName.Size = new Size(200, 38);
+            textBoxName.Size = new Size(338, 64);
             textBoxName.TabIndex = 5;
             // 
             // FullNameLabel
             // 
             FullNameLabel.AutoSize = true;
-            FullNameLabel.Font = new Font("Century Gothic", 10.2F);
-            FullNameLabel.Location = new Point(1462, 76);
+            FullNameLabel.Font = new Font("Century Gothic", 16.125F);
+            FullNameLabel.Location = new Point(11, 712);
             FullNameLabel.Margin = new Padding(2, 0, 2, 0);
             FullNameLabel.Name = "FullNameLabel";
-            FullNameLabel.Size = new Size(157, 34);
+            FullNameLabel.Size = new Size(240, 52);
             FullNameLabel.TabIndex = 4;
             FullNameLabel.Text = "Full Name:";
             // 
             // textBoxID
             // 
-            textBoxID.Location = new Point(1623, 30);
+            textBoxID.Font = new Font("Century Gothic", 16.125F);
+            textBoxID.Location = new Point(362, 641);
             textBoxID.Margin = new Padding(2);
             textBoxID.Multiline = true;
             textBoxID.Name = "textBoxID";
-            textBoxID.Size = new Size(200, 38);
+            textBoxID.Size = new Size(338, 64);
             textBoxID.TabIndex = 3;
             // 
             // EmployeeIDLabel
             // 
             EmployeeIDLabel.AutoSize = true;
-            EmployeeIDLabel.Font = new Font("Century Gothic", 10.2F);
-            EmployeeIDLabel.Location = new Point(1427, 30);
+            EmployeeIDLabel.Font = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            EmployeeIDLabel.Location = new Point(11, 644);
             EmployeeIDLabel.Margin = new Padding(2, 0, 2, 0);
             EmployeeIDLabel.Name = "EmployeeIDLabel";
-            EmployeeIDLabel.Size = new Size(192, 34);
+            EmployeeIDLabel.Size = new Size(297, 52);
             EmployeeIDLabel.TabIndex = 2;
             EmployeeIDLabel.Text = "Employee ID:";
             // 
@@ -233,112 +240,118 @@
             // 
             dataGridView1.BackgroundColor = Color.WhiteSmoke;
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(44, 82);
+            dataGridView1.Location = new Point(11, 82);
             dataGridView1.Margin = new Padding(2);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 82;
-            dataGridView1.Size = new Size(1331, 536);
+            dataGridView1.Size = new Size(2608, 536);
             dataGridView1.TabIndex = 1;
+            dataGridView1.CellClick += dataGridView1_CellClick;
             dataGridView1.SelectionChanged += dataGridView1_SelectionChanged;
             // 
             // AddEmployeePicture
             // 
             AddEmployeePicture.BorderStyle = BorderStyle.FixedSingle;
-            AddEmployeePicture.Location = new Point(1872, 212);
+            AddEmployeePicture.Location = new Point(781, 976);
             AddEmployeePicture.Margin = new Padding(2);
             AddEmployeePicture.Name = "AddEmployeePicture";
-            AddEmployeePicture.Size = new Size(469, 275);
+            AddEmployeePicture.Size = new Size(1372, 654);
             AddEmployeePicture.SizeMode = PictureBoxSizeMode.StretchImage;
             AddEmployeePicture.TabIndex = 29;
             AddEmployeePicture.TabStop = false;
+            AddEmployeePicture.Click += AddEmployeePicture_Click;
             // 
             // textBoxEmergencyRelationship
             // 
-            textBoxEmergencyRelationship.Location = new Point(2120, 158);
+            textBoxEmergencyRelationship.Font = new Font("Century Gothic", 16.125F);
+            textBoxEmergencyRelationship.Location = new Point(1103, 887);
             textBoxEmergencyRelationship.Margin = new Padding(2);
             textBoxEmergencyRelationship.Multiline = true;
             textBoxEmergencyRelationship.Name = "textBoxEmergencyRelationship";
-            textBoxEmergencyRelationship.Size = new Size(200, 38);
+            textBoxEmergencyRelationship.Size = new Size(338, 64);
             textBoxEmergencyRelationship.TabIndex = 26;
             // 
             // EmergencyRelationshipLabel
             // 
             EmergencyRelationshipLabel.AutoSize = true;
-            EmergencyRelationshipLabel.Font = new Font("Century Gothic", 10.2F);
-            EmergencyRelationshipLabel.Location = new Point(1928, 158);
+            EmergencyRelationshipLabel.Font = new Font("Century Gothic", 16.125F);
+            EmergencyRelationshipLabel.Location = new Point(752, 887);
             EmergencyRelationshipLabel.Margin = new Padding(2, 0, 2, 0);
             EmergencyRelationshipLabel.Name = "EmergencyRelationshipLabel";
-            EmergencyRelationshipLabel.Size = new Size(188, 34);
+            EmergencyRelationshipLabel.Size = new Size(283, 52);
             EmergencyRelationshipLabel.TabIndex = 25;
             EmergencyRelationshipLabel.Text = "Relationship:";
             // 
             // textBoxEmergencyName
             // 
-            textBoxEmergencyName.Location = new Point(2120, 104);
+            textBoxEmergencyName.Font = new Font("Century Gothic", 16.125F);
+            textBoxEmergencyName.Location = new Point(1103, 796);
             textBoxEmergencyName.Margin = new Padding(2);
             textBoxEmergencyName.Multiline = true;
             textBoxEmergencyName.Name = "textBoxEmergencyName";
-            textBoxEmergencyName.Size = new Size(200, 38);
+            textBoxEmergencyName.Size = new Size(338, 64);
             textBoxEmergencyName.TabIndex = 24;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Century Gothic", 10.2F);
-            label2.Location = new Point(1890, 58);
+            label2.Font = new Font("Century Gothic", 16.125F);
+            label2.Location = new Point(752, 710);
             label2.Margin = new Padding(2, 0, 2, 0);
             label2.Name = "label2";
-            label2.Size = new Size(226, 34);
+            label2.Size = new Size(347, 52);
             label2.TabIndex = 21;
             label2.Text = "Phone Number:";
             // 
             // EmergencyNameLabel
             // 
             EmergencyNameLabel.AutoSize = true;
-            EmergencyNameLabel.Font = new Font("Century Gothic", 10.2F);
-            EmergencyNameLabel.Location = new Point(1959, 104);
+            EmergencyNameLabel.Font = new Font("Century Gothic", 16.125F);
+            EmergencyNameLabel.Location = new Point(752, 793);
             EmergencyNameLabel.Margin = new Padding(2, 0, 2, 0);
             EmergencyNameLabel.Name = "EmergencyNameLabel";
-            EmergencyNameLabel.Size = new Size(157, 34);
+            EmergencyNameLabel.Size = new Size(240, 52);
             EmergencyNameLabel.TabIndex = 23;
             EmergencyNameLabel.Text = "Full Name:";
             // 
             // textBoxEmergencyPhone
             // 
-            textBoxEmergencyPhone.Location = new Point(2120, 58);
+            textBoxEmergencyPhone.Font = new Font("Century Gothic", 16.125F);
+            textBoxEmergencyPhone.Location = new Point(1103, 712);
             textBoxEmergencyPhone.Margin = new Padding(2);
             textBoxEmergencyPhone.Multiline = true;
             textBoxEmergencyPhone.Name = "textBoxEmergencyPhone";
-            textBoxEmergencyPhone.Size = new Size(200, 38);
+            textBoxEmergencyPhone.Size = new Size(338, 64);
             textBoxEmergencyPhone.TabIndex = 22;
             // 
             // comboBoxJobPosition
             // 
+            comboBoxJobPosition.Font = new Font("Century Gothic", 16.125F);
             comboBoxJobPosition.FormattingEnabled = true;
-            comboBoxJobPosition.Items.AddRange(new object[] { "Caretaker", "Manager" });
-            comboBoxJobPosition.Location = new Point(1623, 436);
+            comboBoxJobPosition.Items.AddRange(new object[] { "Caretaker", "Manager", "Receptionist" });
+            comboBoxJobPosition.Location = new Point(362, 1292);
             comboBoxJobPosition.Margin = new Padding(2);
             comboBoxJobPosition.Name = "comboBoxJobPosition";
-            comboBoxJobPosition.Size = new Size(200, 38);
+            comboBoxJobPosition.Size = new Size(338, 60);
             comboBoxJobPosition.TabIndex = 27;
             // 
             // JobPositionLabel
             // 
             JobPositionLabel.AutoSize = true;
-            JobPositionLabel.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            JobPositionLabel.Location = new Point(1434, 436);
+            JobPositionLabel.Font = new Font("Century Gothic", 16.125F);
+            JobPositionLabel.Location = new Point(11, 1292);
             JobPositionLabel.Margin = new Padding(2, 0, 2, 0);
             JobPositionLabel.Name = "JobPositionLabel";
-            JobPositionLabel.Size = new Size(185, 34);
+            JobPositionLabel.Size = new Size(279, 52);
             JobPositionLabel.TabIndex = 26;
             JobPositionLabel.Text = "Job Position:";
             // 
             // AddEmployeeBtn
             // 
             AddEmployeeBtn.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            AddEmployeeBtn.Location = new Point(390, 664);
+            AddEmployeeBtn.Location = new Point(2187, 695);
             AddEmployeeBtn.Name = "AddEmployeeBtn";
-            AddEmployeeBtn.Size = new Size(185, 46);
+            AddEmployeeBtn.Size = new Size(432, 150);
             AddEmployeeBtn.TabIndex = 34;
             AddEmployeeBtn.Text = "Add Employee ";
             AddEmployeeBtn.UseVisualStyleBackColor = true;
@@ -346,27 +359,29 @@
             // 
             // ImportDataBtn
             // 
-            ImportDataBtn.Location = new Point(1990, 495);
+            ImportDataBtn.Location = new Point(1340, 1656);
             ImportDataBtn.Name = "ImportDataBtn";
             ImportDataBtn.Size = new Size(252, 45);
             ImportDataBtn.TabIndex = 34;
             ImportDataBtn.Text = "Import Profile";
             ImportDataBtn.UseVisualStyleBackColor = true;
+            ImportDataBtn.Click += ImportDataBtn_Click;
             // 
             // UpdateDataBtn
             // 
-            UpdateDataBtn.Location = new Point(596, 664);
+            UpdateDataBtn.Location = new Point(2187, 868);
             UpdateDataBtn.Name = "UpdateDataBtn";
-            UpdateDataBtn.Size = new Size(163, 46);
+            UpdateDataBtn.Size = new Size(432, 150);
             UpdateDataBtn.TabIndex = 34;
             UpdateDataBtn.Text = "Update Data";
             UpdateDataBtn.UseVisualStyleBackColor = true;
+            UpdateDataBtn.Click += UpdateDataBtn_Click;
             // 
             // TerminateContract
             // 
-            TerminateContract.Location = new Point(778, 664);
+            TerminateContract.Location = new Point(2187, 1046);
             TerminateContract.Name = "TerminateContract";
-            TerminateContract.Size = new Size(183, 46);
+            TerminateContract.Size = new Size(432, 150);
             TerminateContract.TabIndex = 34;
             TerminateContract.Text = "Terminate Contract";
             TerminateContract.UseVisualStyleBackColor = true;
@@ -375,21 +390,24 @@
             // LblEmergencyContact
             // 
             LblEmergencyContact.AutoSize = true;
-            LblEmergencyContact.Font = new Font("Century Gothic", 10.2F);
-            LblEmergencyContact.Location = new Point(1981, 21);
+            LblEmergencyContact.Font = new Font("Century Gothic", 16.125F);
+            LblEmergencyContact.Location = new Point(862, 641);
             LblEmergencyContact.Margin = new Padding(2, 0, 2, 0);
             LblEmergencyContact.Name = "LblEmergencyContact";
-            LblEmergencyContact.Size = new Size(351, 34);
+            LblEmergencyContact.Size = new Size(536, 52);
             LblEmergencyContact.TabIndex = 21;
             LblEmergencyContact.Text = "Emergency Contact info";
             // 
             // dtpYearOfEntry
             // 
-            dtpYearOfEntry.Format = DateTimePickerFormat.Short;
-            dtpYearOfEntry.Location = new Point(1623, 330);
+            dtpYearOfEntry.CalendarFont = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dtpYearOfEntry.CustomFormat = "dd/MM/yyyy";
+            dtpYearOfEntry.Font = new Font("Century Gothic", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            dtpYearOfEntry.Format = DateTimePickerFormat.Custom;
+            dtpYearOfEntry.Location = new Point(362, 1118);
             dtpYearOfEntry.Margin = new Padding(5);
             dtpYearOfEntry.Name = "dtpYearOfEntry";
-            dtpYearOfEntry.Size = new Size(200, 37);
+            dtpYearOfEntry.Size = new Size(338, 60);
             dtpYearOfEntry.TabIndex = 35;
             // 
             // label1
@@ -404,7 +422,7 @@
             // button1
             // 
             button1.Font = new Font("Segoe UI", 13.875F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            button1.Location = new Point(1036, 651);
+            button1.Location = new Point(1619, 652);
             button1.Name = "button1";
             button1.Size = new Size(518, 63);
             button1.TabIndex = 37;
@@ -417,7 +435,7 @@
             AutoScaleDimensions = new SizeF(14F, 30F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(1986, 919);
+            ClientSize = new Size(2884, 1759);
             Controls.Add(button1);
             Controls.Add(label1);
             Controls.Add(dtpYearOfEntry);

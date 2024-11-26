@@ -37,27 +37,30 @@
             // 
             // cbStatus
             // 
+            cbStatus.Font = new Font("Century Gothic", 16.125F);
             cbStatus.FormattingEnabled = true;
             cbStatus.Items.AddRange(new object[] { "Healthy", "Sick", "Injured", "Under Treatment", "Deceased", "Pregnant", "Recovering" });
-            cbStatus.Location = new Point(634, 183);
+            cbStatus.Location = new Point(644, 240);
             cbStatus.Name = "cbStatus";
-            cbStatus.Size = new Size(242, 40);
+            cbStatus.Size = new Size(378, 60);
             cbStatus.TabIndex = 0;
             // 
             // cbLocation
             // 
+            cbLocation.Font = new Font("Century Gothic", 16.125F);
             cbLocation.FormattingEnabled = true;
             cbLocation.Items.AddRange(new object[] { "Savannah Zone", "Rainforest Zone", "Desert Zone", "Aquatic Zone", "Arctic Zone", "Mountain Zone", "Temperate Forest Zone", "Wetlands Zone", "Aviary Zone", "Nocturnal Zone" });
-            cbLocation.Location = new Point(634, 258);
+            cbLocation.Location = new Point(644, 315);
             cbLocation.Name = "cbLocation";
-            cbLocation.Size = new Size(242, 40);
+            cbLocation.Size = new Size(378, 60);
             cbLocation.TabIndex = 1;
             // 
             // Update
             // 
+            Update.Font = new Font("Segoe UI", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
             Update.Location = new Point(644, 442);
             Update.Name = "Update";
-            Update.Size = new Size(202, 68);
+            Update.Size = new Size(378, 97);
             Update.TabIndex = 2;
             Update.Text = "Update";
             Update.UseVisualStyleBackColor = true;
@@ -66,18 +69,20 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(539, 191);
+            label1.Font = new Font("Century Gothic", 16.125F);
+            label1.Location = new Point(441, 248);
             label1.Name = "label1";
-            label1.Size = new Size(78, 32);
+            label1.Size = new Size(143, 52);
             label1.TabIndex = 3;
             label1.Text = "Status";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(524, 266);
+            label2.Font = new Font("Century Gothic", 16.125F);
+            label2.Location = new Point(426, 323);
             label2.Name = "label2";
-            label2.Size = new Size(104, 32);
+            label2.Size = new Size(204, 52);
             label2.TabIndex = 4;
             label2.Text = "Location";
             // 

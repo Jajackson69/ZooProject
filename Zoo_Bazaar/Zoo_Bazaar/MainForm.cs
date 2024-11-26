@@ -65,12 +65,6 @@ namespace Zoo_Bazaar
 
         }
 
-        private void BtnSettings_Click(object sender, EventArgs e)
-        {
-            ButtonManager buttonDesigner = new ButtonManager();
-            buttonDesigner.myHomePage = this;
-            buttonDesigner.ButtonDesign(new SettingsForm(), PnlNav, BtnSettings);
-        }
 
         private void CloseApp_Click(object sender, EventArgs e)
         {
@@ -113,7 +107,7 @@ namespace Zoo_Bazaar
             IEmployeeService employeeService = new EmployeeService(employeeRepository);
             IContractRepository contractRepository = new ContractRepository();
             IContractService contractService = new ContractService(contractRepository);
-            buttonDesigner.ButtonDesign(new Salary(employeeRepository, contractRepository), PnlNav, BtnEmployees);
+            buttonDesigner.ButtonDesign(new Salary(employeeService, contractService), PnlNav, BtnEmployees);
 
         }
 

@@ -1,0 +1,63 @@
+﻿@page
+@model ZooRealWebsiteProject.Pages.AnimalsByCategoryModel
+@{
+    ViewData["Title"] = $"ZooBazaar - {Model.Category}";
+}
+
+<h1>@Model.Category</h1>
+<div class="animals-grid">
+    @foreach (var animal in Model.Animals)
+    {
+        <div class="animal-card">
+            <img src="~/images/animals/@Model.Category.ToLower()/@(animal.Key.ToLower().Replace(" ", "-")).jpeg"
+                 alt="@animal.Key" class="animal-image"
+                 onerror="this.src='~/images/animals/default-animal.jpeg';" />
+            <h3>@animal.Key</h3>
+            <p><strong>Location:</strong> @animal.Value.Location</p>
+            <p><strong>Diet:</strong> @animal.Value.Diet</p>
+        </div>
+    }
+</div>
+
+<style>
+    h1 {
+        text-align: center;
+        margin: 20px;
+        font-family: Arial, sans-serif;
+        color: #2c3e50;
+    }
+
+    .animals-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 20px;
+        margin: 20px;
+    }
+
+    .animal-card {
+        border: 1px solid #ddd;
+        border-radius: 10px;
+        padding: 15px;
+        background-color: #f9f9f9;
+        text-align: center;
+    }
+
+        .animal-card img {
+            width: 100%;
+            height: auto;
+            max-height: 150px;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            object-fit: cover;
+        }
+
+        .animal-card h3 {
+            margin: 10px 0;
+            color: #2c3e50;
+        }
+
+        .animal-card p {
+            margin: 5px 0;
+            color: #555;
+        }
+</style>

@@ -93,7 +93,7 @@ namespace DAL
                         { "Fiddler Crab", ("Insectarium", "Carnivore") }
                     }
                 },
-                { "Other Invertebrates", new Dictionary<string, (string, string)>
+                { "Invertebrates", new Dictionary<string, (string, string)>
                     {
                         { "Giant Pacific Octopus", ("Aquatic Zone", "Carnivore") },
                         { "Sea Star", ("Aquatic Zone", "Carnivore") },

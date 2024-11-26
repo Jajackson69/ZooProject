@@ -38,6 +38,39 @@ namespace DAL
             }
         }
 
+        public void UpdateEmployeeProfileImage(int employeeId, string profileImagePath)
+        {
+            string updateQuery = "UPDATE Employees " +
+                                 "SET ProfileImagePath = @ProfileImagePath " +
+                                 "WHERE EmployeeID = @EmployeeID";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                
+                SqlCommand cmd = new SqlCommand(updateQuery, conn);
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId); 
+                cmd.Parameters.AddWithValue("@ProfileImagePath", profileImagePath);
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+
+        public void UpdateDeletedEmployeeProfileImage(int employeeId, string profileImagePath)
+        {
+            string updateQuery = "UPDATE DeletedEmployees " +
+                                 "SET ProfileImagePath = @ProfileImagePath " +
+                                 "WHERE EmployeeID = @EmployeeID";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+
+                SqlCommand cmd = new SqlCommand(updateQuery, conn);
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+                cmd.Parameters.AddWithValue("@ProfileImagePath", profileImagePath);
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
         public DataTable LoadEmployees()
         {
             string query = "SELECT e.EmployeeID, e.FullName, e.Gender, e.PhoneNumber, e.Email, e.HomeAddress, FORMAT(e.DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, e.BSN, " +
@@ -82,7 +115,7 @@ namespace DAL
         public void DeleteEmployee(int employeeId, string deletionReason)
         {
             string insertQuery = @"
-        INSERT INTO DeletedEmployees (EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, FORMAT(DateOfBirth, 'dd/MM/yyyy') AS DateOfBirth, BSN, EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, FORMAT(DeletedDate, 'dd/MM/yyyy') AS DeletedDate, DeletionReason)
+        INSERT INTO DeletedEmployees (EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, DeletedDate, DeletionReason)
         SELECT EmployeeID, FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, GETDATE(), @DeletionReason
         FROM Employees
         WHERE EmployeeID = @EmployeeID";
@@ -127,45 +160,70 @@ namespace DAL
                 }
             }
         }
-        public void UpdateEmployee(int employeeId, string phonenumber, string email)
+
+        public void UpdateEmployee(int employeeId, string fullName, string gender, string phoneNumber, string email, string homeAddress,
+                            DateTime dateOfBirth, string bsn, string emergencyContactName,
+                            string emergencyContactPhoneNumber, string emergencyContactRelationship, int roleId)
         {
-                string query = "UPDATE Employees SET PhoneNumber = @PhoneNumber, Email = @Email WHERE EmployeeID = @EmployeeID";
+            string updateQuery = "UPDATE Employees " +
+                         "SET FullName = @FullName, Gender = @Gender, PhoneNumber = @PhoneNumber, Email = @Email, " +
+                         "HomeAddress = @HomeAddress, DateOfBirth = @DateOfBirth, BSN = @BSN, " +
+                         "EmergencyContactName = @EmergencyContactName, EmergencyContactPhoneNumber = @EmergencyContactPhoneNumber, " +
+                         "EmergencyContactRelationship = @EmergencyContactRelationship, RoleID = @RoleID " + 
+                         "WHERE EmployeeID = @EmployeeID";
 
-                using (var connection = new SqlConnection(connectionString))
-                {
-                    SqlCommand command = new SqlCommand(query, connection);
-
-
-                    command.Parameters.AddWithValue("@PhoneNumber", phonenumber);
-                    command.Parameters.AddWithValue("@Email", email);
-                    command.Parameters.AddWithValue("@EmployeeID", employeeId);
-
-                    connection.Open();
-                    int rowsAffected = command.ExecuteNonQuery();
-
-                    if (rowsAffected == 0)
-                    {
-                        throw new Exception("Employee not found or no changes were made.");
-                    }
-                }
-        }
-        public void UpdateDeletedEmployee(int employeeId, string phonenumber, string email)
-        {
-            string query = "UPDATE DeletedEmployees SET PhoneNumber = @PhoneNumber, Email = @Email WHERE EmployeeID = @EmployeeID";
-
-            using (var connection = new SqlConnection(connectionString))
+            using (SqlConnection conn = new SqlConnection(connectionString))
             {
-                SqlCommand command = new SqlCommand(query, connection);
-
-
-                command.Parameters.AddWithValue("@PhoneNumber", phonenumber);
-                command.Parameters.AddWithValue("@Email", email);
-                command.Parameters.AddWithValue("@EmployeeID", employeeId);
-
-                connection.Open();
-                command.ExecuteNonQuery();
+                SqlCommand cmd = new SqlCommand(updateQuery, conn);
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId); // Match the EmployeeID
+                cmd.Parameters.AddWithValue("@FullName", fullName);
+                cmd.Parameters.AddWithValue("@Gender", gender);
+                cmd.Parameters.AddWithValue("@PhoneNumber", phoneNumber);
+                cmd.Parameters.AddWithValue("@Email", email);
+                cmd.Parameters.AddWithValue("@HomeAddress", homeAddress);
+                cmd.Parameters.AddWithValue("@DateOfBirth", dateOfBirth);
+                cmd.Parameters.AddWithValue("@BSN", bsn);
+                cmd.Parameters.AddWithValue("@EmergencyContactName", emergencyContactName);
+                cmd.Parameters.AddWithValue("@EmergencyContactPhoneNumber", emergencyContactPhoneNumber);
+                cmd.Parameters.AddWithValue("@EmergencyContactRelationship", emergencyContactRelationship);
+                cmd.Parameters.AddWithValue("@RoleID", roleId);
+                conn.Open();
+                cmd.ExecuteNonQuery(); // Execute the update command
             }
         }
+
+        public void UpdateDeletedEmployee(int employeeId, string fullName, string gender, string phoneNumber, string email,
+                                  string homeAddress, DateTime dateOfBirth, string bsn, string emergencyContactName,
+                                  string emergencyContactPhoneNumber, string emergencyContactRelationship, int roleId)
+        {
+            string updateQuery = "UPDATE DeletedEmployees " +
+                                 "SET FullName = @FullName, Gender = @Gender, PhoneNumber = @PhoneNumber, Email = @Email, " +
+                                 "HomeAddress = @HomeAddress, DateOfBirth = @DateOfBirth, BSN = @BSN, " +
+                                 "EmergencyContactName = @EmergencyContactName, EmergencyContactPhoneNumber = @EmergencyContactPhoneNumber, " +
+                                 "EmergencyContactRelationship = @EmergencyContactRelationship, RoleID = @RoleID " +
+                                 "WHERE EmployeeID = @EmployeeID";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(updateQuery, conn);
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId); // Match the EmployeeID
+                cmd.Parameters.AddWithValue("@FullName", fullName);
+                cmd.Parameters.AddWithValue("@Gender", gender);
+                cmd.Parameters.AddWithValue("@PhoneNumber", phoneNumber);
+                cmd.Parameters.AddWithValue("@Email", email);
+                cmd.Parameters.AddWithValue("@HomeAddress", homeAddress);
+                cmd.Parameters.AddWithValue("@DateOfBirth", dateOfBirth);
+                cmd.Parameters.AddWithValue("@BSN", bsn);
+                cmd.Parameters.AddWithValue("@EmergencyContactName", emergencyContactName);
+                cmd.Parameters.AddWithValue("@EmergencyContactPhoneNumber", emergencyContactPhoneNumber);
+                cmd.Parameters.AddWithValue("@EmergencyContactRelationship", emergencyContactRelationship);
+                cmd.Parameters.AddWithValue("@RoleID", roleId);
+                conn.Open();
+                cmd.ExecuteNonQuery(); // Execute the update command
+            }
+        }
+
+
 
         public DataTable GetEmployeeData()
         {

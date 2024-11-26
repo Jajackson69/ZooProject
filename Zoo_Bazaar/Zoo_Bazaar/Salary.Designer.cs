@@ -179,7 +179,6 @@
             ButtonAddContract.TabIndex = 25;
             ButtonAddContract.Text = "Add Contract";
             ButtonAddContract.UseVisualStyleBackColor = false;
-            ButtonAddContract.Click += ButtonAddSalary_Click;
             // 
             // textBoxSalary
             // 

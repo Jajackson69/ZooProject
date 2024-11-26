@@ -164,7 +164,7 @@ namespace Zoo_Bazaar
             else
             {
                 LoadAnimalCaretakersRelation();
-                buttonSwitch.Text = "Switch to Deleted Animals";
+                buttonSwitch.Text = "Switch to Relations";
             }
             isShowingAnimals = !isShowingAnimals;
         }
