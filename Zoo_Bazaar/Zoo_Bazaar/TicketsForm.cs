@@ -21,7 +21,12 @@ namespace Zoo_Bazaar
             InitializeChart();
             LoadTickets();
             LoadRefunds();
-            LoadTicketsStatistics();
+            LoadTicketsStatistics("Total");
+
+            radioButtonTotal.CheckedChanged += RadioButton_CheckedChanged;
+            radioButtonMonth.CheckedChanged += RadioButton_CheckedChanged;
+            radioButton3Months.CheckedChanged += RadioButton_CheckedChanged;
+
             dataGridViewTickets.SelectionChanged += dataGridViewTickets_SellectionChanged;
         }
 
@@ -69,12 +74,20 @@ namespace Zoo_Bazaar
             }
         }
 
-        private void LoadTicketsStatistics()
+        private void LoadTicketsStatistics(string timeRange)
         {
             try
             {
-                int totalTickets = _ticketService.LoadTickets().Rows.Count;
-                int totalRefunds = _ticketService.LoadRefunds().Rows.Count;
+                DataTable tickets = _ticketService.LoadTickets();
+                DataTable refunds = _ticketService.LoadRefunds();
+
+                // Filter based on the selected time range
+                DateTime now = DateTime.Now;
+                tickets = FilterDataByTimeRange(tickets, timeRange, "IssueDate");
+                refunds = FilterDataByTimeRange(refunds, timeRange, "RefundDate"); // Corrected column name
+
+                int totalTickets = tickets.Rows.Count;
+                int totalRefunds = refunds.Rows.Count;
 
                 // Create a new pie series
                 var pieSeries = new PieSeries
@@ -91,7 +104,7 @@ namespace Zoo_Bazaar
                 pieSeries.Slices.Add(new PieSlice("Refunded Tickets", totalRefunds) { Fill = OxyColors.OrangeRed });
 
                 // Create a new plot model
-                var plotModel = new PlotModel { Title = "Tickets Statistics" };
+                var plotModel = new PlotModel { Title = $"Tickets Statistics ({timeRange})" };
                 plotModel.Series.Add(pieSeries);
 
                 // Assign the plot model to the PlotView
@@ -115,6 +128,44 @@ namespace Zoo_Bazaar
 
             // Add the PlotView to the form's Controls collection
             this.Controls.Add(plotViewChart);
+        }
+
+
+        private void RadioButton_CheckedChanged(object sender, EventArgs e)
+        {
+            if (radioButtonTotal.Checked)
+                LoadTicketsStatistics("Total");
+            else if (radioButtonMonth.Checked)
+                LoadTicketsStatistics("Month");
+            else if (radioButton3Months.Checked)
+                LoadTicketsStatistics("3Months");
+        }
+
+        private DataTable FilterDataByTimeRange(DataTable data, string timeRange, string dateColumnName)
+        {
+            DateTime now = DateTime.Now;
+            DateTime startDate = now;
+
+            switch (timeRange)
+            {
+                case "Week":
+                    startDate = now.AddDays(-7);
+                    break;
+                case "Month":
+                    startDate = now.AddMonths(-1);
+                    break;
+                case "3Months":
+                    startDate = now.AddMonths(-3);
+                    break;
+                case "Total":
+                    return data; // No filtering for total
+            }
+
+            // Filter the rows based on the date range
+            var filteredRows = data.AsEnumerable()
+                .Where(row => row.Field<DateTime>(dateColumnName) >= startDate && row.Field<DateTime>(dateColumnName) <= now);
+
+            return filteredRows.Any() ? filteredRows.CopyToDataTable() : data.Clone();
         }
 
         private DataTable CreateEmptyTicketsTable()
@@ -169,9 +220,16 @@ namespace Zoo_Bazaar
                 _ticketService.RefundTicket(ticketId, refundReason);
                 MessageBox.Show("Refund request submitted successfully!");
 
-                // Reload refunds and chart
+                // Reload refunds
                 LoadRefunds();
-                LoadTicketsStatistics();
+
+                // Determine the selected time range and reload statistics accordingly
+                if (radioButtonTotal.Checked)
+                    LoadTicketsStatistics("Total");
+                else if (radioButtonMonth.Checked)
+                    LoadTicketsStatistics("Month");
+                else if (radioButton3Months.Checked)
+                    LoadTicketsStatistics("3Months");string chart;
             }
             catch (Exception ex)
             {

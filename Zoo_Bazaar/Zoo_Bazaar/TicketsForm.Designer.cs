@@ -40,6 +40,10 @@
             TicketIDTextbox = new Label();
             ButtonClear = new Button();
             panel1 = new Panel();
+            radioButtonMonth = new RadioButton();
+            label1 = new Label();
+            radioButtonTotal = new RadioButton();
+            radioButton3Months = new RadioButton();
             panel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridViewRefunds).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewTickets).BeginInit();
@@ -179,6 +183,10 @@
             // 
             panel1.BackColor = SystemColors.ActiveCaption;
             panel1.BorderStyle = BorderStyle.FixedSingle;
+            panel1.Controls.Add(radioButton3Months);
+            panel1.Controls.Add(radioButtonTotal);
+            panel1.Controls.Add(label1);
+            panel1.Controls.Add(radioButtonMonth);
             panel1.Controls.Add(textBoxRefundReason);
             panel1.Controls.Add(label5);
             panel1.Controls.Add(ButtonClear);
@@ -192,6 +200,53 @@
             panel1.Size = new Size(210, 722);
             panel1.TabIndex = 6;
             panel1.Paint += panel1_Paint;
+            // 
+            // radioButtonMonth
+            // 
+            radioButtonMonth.AutoSize = true;
+            radioButtonMonth.Font = new Font("Verdana", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButtonMonth.Location = new Point(11, 270);
+            radioButtonMonth.Name = "radioButtonMonth";
+            radioButtonMonth.Size = new Size(70, 20);
+            radioButtonMonth.TabIndex = 40;
+            radioButtonMonth.TabStop = true;
+            radioButtonMonth.Text = "Month";
+            radioButtonMonth.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Tahoma", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(5, 231);
+            label1.Margin = new Padding(2, 0, 2, 0);
+            label1.Name = "label1";
+            label1.Size = new Size(76, 19);
+            label1.TabIndex = 41;
+            label1.Text = "Statistics:";
+            // 
+            // radioButtonTotal
+            // 
+            radioButtonTotal.AutoSize = true;
+            radioButtonTotal.Font = new Font("Verdana", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButtonTotal.Location = new Point(11, 307);
+            radioButtonTotal.Name = "radioButtonTotal";
+            radioButtonTotal.Size = new Size(61, 20);
+            radioButtonTotal.TabIndex = 42;
+            radioButtonTotal.TabStop = true;
+            radioButtonTotal.Text = "Total";
+            radioButtonTotal.UseVisualStyleBackColor = true;
+            // 
+            // radioButton3Months
+            // 
+            radioButton3Months.AutoSize = true;
+            radioButton3Months.Font = new Font("Verdana", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            radioButton3Months.Location = new Point(100, 270);
+            radioButton3Months.Name = "radioButton3Months";
+            radioButton3Months.Size = new Size(91, 20);
+            radioButton3Months.TabIndex = 43;
+            radioButton3Months.TabStop = true;
+            radioButton3Months.Text = "3 Months";
+            radioButton3Months.UseVisualStyleBackColor = true;
             // 
             // TicketsForm
             // 
@@ -228,5 +283,9 @@
         private Label TicketIDTextbox;
         private Button ButtonClear;
         private Panel panel1;
+        private RadioButton radioButton3Months;
+        private RadioButton radioButtonTotal;
+        private Label label1;
+        private RadioButton radioButtonMonth;
     }
 }
