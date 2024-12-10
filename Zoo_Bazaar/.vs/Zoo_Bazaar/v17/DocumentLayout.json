@@ -6,7 +6,43 @@
     {
       "Orientation": 1,
       "VerticalTabListWidth": 256,
+<<<<<<< Updated upstream
       "DocumentGroups": []
+=======
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TicketsForm.cs",
+              "DocumentMoniker": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\TicketsForm.cs",
+              "ToolTip": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\TicketsForm.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAmwOsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T03:22:15.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TicketsForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\TicketsForm.cs",
+              "ToolTip": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs [Design]",
+              "RelativeToolTip": "Zoo_Bazaar\\TicketsForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T23:41:52.823Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+>>>>>>> Stashed changes
     }
   ]
 }

@@ -198,6 +198,7 @@
           "Children": [
             {
               "$type": "Document",
+<<<<<<< Updated upstream
               "DocumentIndex": 3,
               "Title": "IUserRepository.cs",
               "DocumentMoniker": "C:\\Users\\ashid\\Desktop\\ZOO BAZAAR\\zoo-bazaar-group-4\\Zoo_Bazaar\\DAL\\IUserRepository.cs",
@@ -205,6 +206,15 @@
               "ToolTip": "C:\\Users\\ashid\\Desktop\\ZOO BAZAAR\\zoo-bazaar-group-4\\Zoo_Bazaar\\DAL\\IUserRepository.cs*",
               "RelativeToolTip": "DAL\\IUserRepository.cs*",
               "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAcAAAAAAAAAA==",
+=======
+              "DocumentIndex": 0,
+              "Title": "TicketsForm.cs",
+              "DocumentMoniker": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeDocumentMoniker": "Zoo_Bazaar\\TicketsForm.cs",
+              "ToolTip": "C:\\Users\\rlcon\\OneDrive\\Desktop\\BetterZoo\\zooproject-ralph-and-jackson\\Zoo_Bazaar\\Zoo_Bazaar\\TicketsForm.cs",
+              "RelativeToolTip": "Zoo_Bazaar\\TicketsForm.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwDIAAAAGAAAAAAAAAA==",
+>>>>>>> Stashed changes
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-13T14:00:38.106Z",
               "IsPinned": true,
@@ -234,6 +244,7 @@
               "RelativeToolTip": "BLL\\IUserService.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+<<<<<<< Updated upstream
               "WhenOpened": "2024-11-13T14:01:45.692Z",
               "IsPinned": true,
               "EditorCaption": ""
@@ -791,6 +802,9 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-11-11T19:05:06.784Z",
               "EditorCaption": ""
+=======
+              "WhenOpened": "2024-12-09T23:41:52.823Z"
+>>>>>>> Stashed changes
             }
           ]
         }
