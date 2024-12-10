@@ -1,20 +1,27 @@
 ﻿using System;
 using System.Data;
+using System.Drawing;
 using System.Windows.Forms;
 using BLL;
+using OxyPlot;
+using OxyPlot.Series;
+using OxyPlot.WindowsForms;
 
 namespace Zoo_Bazaar
 {
     public partial class TicketsForm : Form
     {
         private readonly ITicketService _ticketService;
+        private PlotView plotViewChart;
 
         public TicketsForm(ITicketService ticketService)
         {
             InitializeComponent();
             _ticketService = ticketService;
+            InitializeChart();
             LoadTickets();
             LoadRefunds();
+            LoadTicketsStatistics();
             dataGridViewTickets.SelectionChanged += dataGridViewTickets_SellectionChanged;
         }
 
@@ -60,6 +67,54 @@ namespace Zoo_Bazaar
                 MessageBox.Show($"Error loading refunds: {ex.Message}");
                 dataGridViewRefunds.DataSource = CreateEmptyRefundsTable();
             }
+        }
+
+        private void LoadTicketsStatistics()
+        {
+            try
+            {
+                int totalTickets = _ticketService.LoadTickets().Rows.Count;
+                int totalRefunds = _ticketService.LoadRefunds().Rows.Count;
+
+                // Create a new pie series
+                var pieSeries = new PieSeries
+                {
+                    StrokeThickness = 2,
+                    InsideLabelPosition = 0.8,
+                    AngleSpan = 360,
+                    StartAngle = 0,
+                    OutsideLabelFormat = "{1}: {0}"
+                };
+
+                // Add data points to the pie series
+                pieSeries.Slices.Add(new PieSlice("Purchased Tickets", totalTickets) { Fill = OxyColors.SkyBlue });
+                pieSeries.Slices.Add(new PieSlice("Refunded Tickets", totalRefunds) { Fill = OxyColors.OrangeRed });
+
+                // Create a new plot model
+                var plotModel = new PlotModel { Title = "Tickets Statistics" };
+                plotModel.Series.Add(pieSeries);
+
+                // Assign the plot model to the PlotView
+                plotViewChart.Model = plotModel;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error loading statistics: {ex.Message}");
+            }
+        }
+
+        private void InitializeChart()
+        {
+            // Create a new instance of PlotView
+            plotViewChart = new PlotView
+            {
+                Name = "plotViewChart",
+                Location = new Point(450, 400), // Set the specified location 
+                Size = new Size(350, 240)        // Set the size
+            };
+
+            // Add the PlotView to the form's Controls collection
+            this.Controls.Add(plotViewChart);
         }
 
         private DataTable CreateEmptyTicketsTable()
@@ -114,8 +169,9 @@ namespace Zoo_Bazaar
                 _ticketService.RefundTicket(ticketId, refundReason);
                 MessageBox.Show("Refund request submitted successfully!");
 
-                // Reload refunds to reflect the new refund
+                // Reload refunds and chart
                 LoadRefunds();
+                LoadTicketsStatistics();
             }
             catch (Exception ex)
             {
@@ -132,20 +188,30 @@ namespace Zoo_Bazaar
         {
             if (dataGridViewTickets.CurrentRow != null && dataGridViewTickets.CurrentRow.Cells["TicketID"] != null)
             {
-                
+
                 object ticketIdValue = dataGridViewTickets.CurrentRow.Cells["TicketID"].Value;
 
                 if (ticketIdValue != DBNull.Value)
                 {
-                  
+
                     textBoxEmployeeID.Text = ticketIdValue.ToString();
                 }
                 else
                 {
-                    
+
                     textBoxEmployeeID.Clear();
                 }
             }
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void panel1_Paint(object sender, PaintEventArgs e)
+        {
+
         }
     }
 }

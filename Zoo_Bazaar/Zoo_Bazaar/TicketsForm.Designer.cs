@@ -50,7 +50,7 @@
             // 
             EmployeesLabel.AutoSize = true;
             EmployeesLabel.Font = new Font("Tahoma", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            EmployeesLabel.Location = new Point(42, 19);
+            EmployeesLabel.Location = new Point(2, 9);
             EmployeesLabel.Margin = new Padding(2, 0, 2, 0);
             EmployeesLabel.Name = "EmployeesLabel";
             EmployeesLabel.Size = new Size(78, 23);
@@ -83,10 +83,10 @@
             buttonRefundsTickets.Cursor = Cursors.Hand;
             buttonRefundsTickets.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
             buttonRefundsTickets.ForeColor = Color.White;
-            buttonRefundsTickets.Location = new Point(151, 404);
+            buttonRefundsTickets.Location = new Point(110, 404);
             buttonRefundsTickets.Margin = new Padding(2, 1, 2, 1);
             buttonRefundsTickets.Name = "buttonRefundsTickets";
-            buttonRefundsTickets.Size = new Size(115, 52);
+            buttonRefundsTickets.Size = new Size(97, 52);
             buttonRefundsTickets.TabIndex = 37;
             buttonRefundsTickets.Text = "Refund Ticket";
             buttonRefundsTickets.UseVisualStyleBackColor = false;
@@ -96,7 +96,7 @@
             // 
             label4.AutoSize = true;
             label4.Font = new Font("Tahoma", 13.875F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            label4.Location = new Point(24, 316);
+            label4.Location = new Point(0, 190);
             label4.Margin = new Padding(2, 0, 2, 0);
             label4.Name = "label4";
             label4.Size = new Size(88, 23);
@@ -110,32 +110,33 @@
             panel2.Controls.Add(dataGridViewRefunds);
             panel2.Controls.Add(dataGridViewTickets);
             panel2.Controls.Add(EmployeesLabel);
-            panel2.Location = new Point(271, -4);
+            panel2.Location = new Point(214, 0);
             panel2.Margin = new Padding(2, 1, 2, 1);
             panel2.Name = "panel2";
-            panel2.Size = new Size(877, 610);
+            panel2.Size = new Size(841, 366);
             panel2.TabIndex = 7;
+            panel2.Paint += panel2_Paint;
             // 
             // dataGridViewRefunds
             // 
             dataGridViewRefunds.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.AllCells;
             dataGridViewRefunds.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewRefunds.Location = new Point(12, 349);
+            dataGridViewRefunds.Location = new Point(0, 214);
             dataGridViewRefunds.Margin = new Padding(2, 1, 2, 1);
             dataGridViewRefunds.Name = "dataGridViewRefunds";
             dataGridViewRefunds.RowHeadersWidth = 82;
             dataGridViewRefunds.ScrollBars = ScrollBars.Horizontal;
-            dataGridViewRefunds.Size = new Size(865, 233);
+            dataGridViewRefunds.Size = new Size(841, 144);
             dataGridViewRefunds.TabIndex = 3;
             // 
             // dataGridViewTickets
             // 
             dataGridViewTickets.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridViewTickets.Location = new Point(12, 55);
+            dataGridViewTickets.Location = new Point(5, 33);
             dataGridViewTickets.Margin = new Padding(2, 1, 2, 1);
             dataGridViewTickets.Name = "dataGridViewTickets";
             dataGridViewTickets.RowHeadersWidth = 82;
-            dataGridViewTickets.Size = new Size(865, 218);
+            dataGridViewTickets.Size = new Size(834, 156);
             dataGridViewTickets.TabIndex = 2;
             dataGridViewTickets.CellContentClick += dataGridViewTickets_SellectionChanged;
             // 
@@ -165,10 +166,10 @@
             ButtonClear.Cursor = Cursors.Hand;
             ButtonClear.Font = new Font("Tahoma", 10.125F, FontStyle.Bold, GraphicsUnit.Point, 0);
             ButtonClear.ForeColor = Color.White;
-            ButtonClear.Location = new Point(2, 404);
+            ButtonClear.Location = new Point(5, 404);
             ButtonClear.Margin = new Padding(2, 1, 2, 1);
             ButtonClear.Name = "ButtonClear";
-            ButtonClear.Size = new Size(115, 52);
+            ButtonClear.Size = new Size(84, 52);
             ButtonClear.TabIndex = 28;
             ButtonClear.Text = "Clear";
             ButtonClear.UseVisualStyleBackColor = false;
@@ -180,26 +181,27 @@
             panel1.BorderStyle = BorderStyle.FixedSingle;
             panel1.Controls.Add(textBoxRefundReason);
             panel1.Controls.Add(label5);
-            panel1.Controls.Add(buttonRefundsTickets);
             panel1.Controls.Add(ButtonClear);
+            panel1.Controls.Add(buttonRefundsTickets);
             panel1.Controls.Add(textBoxEmployeeID);
             panel1.Controls.Add(TicketIDTextbox);
             panel1.Dock = DockStyle.Left;
             panel1.Location = new Point(0, 0);
             panel1.Margin = new Padding(2, 1, 2, 1);
             panel1.Name = "panel1";
-            panel1.Size = new Size(291, 604);
+            panel1.Size = new Size(210, 722);
             panel1.TabIndex = 6;
+            panel1.Paint += panel1_Paint;
             // 
-            // Tickets
+            // TicketsForm
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1086, 604);
+            ClientSize = new Size(1146, 722);
             Controls.Add(panel2);
             Controls.Add(panel1);
             FormBorderStyle = FormBorderStyle.None;
-            Name = "Tickets";
+            Name = "TicketsForm";
             Text = "Tickets";
             panel2.ResumeLayout(false);
             panel2.PerformLayout();

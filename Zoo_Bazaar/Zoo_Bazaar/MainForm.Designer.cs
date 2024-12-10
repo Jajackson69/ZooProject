@@ -133,7 +133,7 @@
             BtnMaximize.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             BtnMaximize.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnMaximize.FillColor = Color.FromArgb(249, 249, 249);
-            BtnMaximize.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnMaximize.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnMaximize.ForeColor = Color.Gray;
             BtnMaximize.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnMaximize.HoverState.ForeColor = Color.White;
@@ -173,20 +173,20 @@
             // label9
             // 
             label9.AutoSize = true;
-            label9.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label9.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label9.Location = new Point(720, 27);
             label9.Name = "label9";
-            label9.Size = new Size(266, 30);
+            label9.Size = new Size(120, 15);
             label9.TabIndex = 2;
             label9.Text = "Welcome To the App";
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label2.Location = new Point(104, 27);
             label2.Name = "label2";
-            label2.Size = new Size(143, 30);
+            label2.Size = new Size(70, 15);
             label2.TabIndex = 2;
             label2.Text = "Zoo Bazaar";
             // 
@@ -210,7 +210,7 @@
             CloseApp.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             CloseApp.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             CloseApp.FillColor = Color.FromArgb(249, 249, 249);
-            CloseApp.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            CloseApp.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             CloseApp.ForeColor = Color.Gray;
             CloseApp.HoverState.FillColor = Color.Red;
             CloseApp.Image = (Image)resources.GetObject("CloseApp.Image");
@@ -232,7 +232,7 @@
             MinimizeBtn.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             MinimizeBtn.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             MinimizeBtn.FillColor = Color.FromArgb(249, 249, 249);
-            MinimizeBtn.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            MinimizeBtn.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             MinimizeBtn.ForeColor = Color.Gray;
             MinimizeBtn.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             MinimizeBtn.HoverState.ForeColor = Color.White;
@@ -255,7 +255,7 @@
             guna2Button6.DisabledState.FillColor = Color.FromArgb(169, 169, 169);
             guna2Button6.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2Button6.FillColor = Color.FromArgb(249, 249, 249);
-            guna2Button6.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button6.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button6.ForeColor = Color.Gray;
             guna2Button6.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2Button6.HoverState.ForeColor = Color.White;
@@ -295,7 +295,7 @@
             buttonTickets.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             buttonTickets.Dock = DockStyle.Top;
             buttonTickets.FillColor = Color.FromArgb(249, 249, 249);
-            buttonTickets.Font = new Font("Century Gothic", 10.8F);
+            buttonTickets.Font = new Font("Microsoft Sans Serif", 10.8F);
             buttonTickets.ForeColor = Color.Gray;
             buttonTickets.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             buttonTickets.HoverState.ForeColor = Color.White;
@@ -320,7 +320,7 @@
             guna2Button1.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2Button1.Dock = DockStyle.Top;
             guna2Button1.FillColor = Color.FromArgb(249, 249, 249);
-            guna2Button1.Font = new Font("Century Gothic", 10.8F);
+            guna2Button1.Font = new Font("Microsoft Sans Serif", 10.8F);
             guna2Button1.ForeColor = Color.Gray;
             guna2Button1.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2Button1.HoverState.ForeColor = Color.White;
@@ -345,7 +345,7 @@
             guna2ButtonTimeTable.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2ButtonTimeTable.Dock = DockStyle.Top;
             guna2ButtonTimeTable.FillColor = Color.FromArgb(249, 249, 249);
-            guna2ButtonTimeTable.Font = new Font("Century Gothic", 10.8F);
+            guna2ButtonTimeTable.Font = new Font("Microsoft Sans Serif", 10.8F);
             guna2ButtonTimeTable.ForeColor = Color.Gray;
             guna2ButtonTimeTable.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2ButtonTimeTable.HoverState.ForeColor = Color.White;
@@ -370,7 +370,7 @@
             BtnAssigne.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnAssigne.Dock = DockStyle.Top;
             BtnAssigne.FillColor = Color.FromArgb(249, 249, 249);
-            BtnAssigne.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnAssigne.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnAssigne.ForeColor = Color.Gray;
             BtnAssigne.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnAssigne.HoverState.ForeColor = Color.White;
@@ -395,7 +395,7 @@
             BtnContract.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnContract.Dock = DockStyle.Top;
             BtnContract.FillColor = Color.FromArgb(249, 249, 249);
-            BtnContract.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnContract.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnContract.ForeColor = Color.Gray;
             BtnContract.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnContract.HoverState.ForeColor = Color.White;
@@ -420,7 +420,7 @@
             guna2Button5.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             guna2Button5.Dock = DockStyle.Bottom;
             guna2Button5.FillColor = Color.FromArgb(249, 249, 249);
-            guna2Button5.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            guna2Button5.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             guna2Button5.ForeColor = Color.Gray;
             guna2Button5.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             guna2Button5.HoverState.ForeColor = Color.White;
@@ -451,7 +451,7 @@
             BtnAnimals.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnAnimals.Dock = DockStyle.Top;
             BtnAnimals.FillColor = Color.FromArgb(249, 249, 249);
-            BtnAnimals.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnAnimals.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnAnimals.ForeColor = Color.Gray;
             BtnAnimals.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnAnimals.HoverState.ForeColor = Color.White;
@@ -476,7 +476,7 @@
             BtnEmployees.DisabledState.ForeColor = Color.FromArgb(141, 141, 141);
             BtnEmployees.Dock = DockStyle.Top;
             BtnEmployees.FillColor = Color.FromArgb(249, 249, 249);
-            BtnEmployees.Font = new Font("Century Gothic", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnEmployees.Font = new Font("Microsoft Sans Serif", 10.8F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnEmployees.ForeColor = Color.Gray;
             BtnEmployees.HoverState.FillColor = Color.FromArgb(30, 170, 231);
             BtnEmployees.HoverState.ForeColor = Color.White;
@@ -506,7 +506,7 @@
             NameLbl.AutoSize = true;
             NameLbl.Location = new Point(45, 66);
             NameLbl.Name = "NameLbl";
-            NameLbl.Size = new Size(120, 32);
+            NameLbl.Size = new Size(60, 15);
             NameLbl.TabIndex = 1;
             NameLbl.Text = "Welcome ";
             // 
@@ -561,11 +561,11 @@
             // 
             label7.AutoSize = true;
             label7.BackColor = Color.Transparent;
-            label7.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label7.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label7.ForeColor = Color.White;
             label7.Location = new Point(14, 55);
             label7.Name = "label7";
-            label7.Size = new Size(145, 34);
+            label7.Size = new Size(69, 17);
             label7.TabIndex = 2;
             label7.Text = "Currently ";
             // 
@@ -573,11 +573,11 @@
             // 
             label8.AutoSize = true;
             label8.BackColor = Color.Transparent;
-            label8.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label8.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label8.ForeColor = Color.White;
             label8.Location = new Point(14, 22);
             label8.Name = "label8";
-            label8.Size = new Size(161, 34);
+            label8.Size = new Size(77, 17);
             label8.TabIndex = 2;
             label8.Text = "Employees";
             // 
@@ -600,11 +600,11 @@
             // 
             label5.AutoSize = true;
             label5.BackColor = Color.Transparent;
-            label5.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label5.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label5.ForeColor = Color.White;
             label5.Location = new Point(14, 55);
             label5.Name = "label5";
-            label5.Size = new Size(145, 34);
+            label5.Size = new Size(69, 17);
             label5.TabIndex = 2;
             label5.Text = "Currently ";
             // 
@@ -612,11 +612,11 @@
             // 
             label6.AutoSize = true;
             label6.BackColor = Color.Transparent;
-            label6.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label6.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label6.ForeColor = Color.White;
             label6.Location = new Point(14, 22);
             label6.Name = "label6";
-            label6.Size = new Size(122, 34);
+            label6.Size = new Size(57, 17);
             label6.TabIndex = 2;
             label6.Text = "Animals";
             // 
@@ -639,11 +639,11 @@
             // 
             label4.AutoSize = true;
             label4.BackColor = Color.Transparent;
-            label4.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label4.ForeColor = Color.White;
             label4.Location = new Point(14, 55);
             label4.Name = "label4";
-            label4.Size = new Size(145, 34);
+            label4.Size = new Size(69, 17);
             label4.TabIndex = 2;
             label4.Text = "Currently ";
             // 
@@ -651,11 +651,11 @@
             // 
             label3.AutoSize = true;
             label3.BackColor = Color.Transparent;
-            label3.Font = new Font("Century Gothic", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label3.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label3.ForeColor = Color.White;
             label3.Location = new Point(14, 22);
             label3.Name = "label3";
-            label3.Size = new Size(161, 34);
+            label3.Size = new Size(77, 17);
             label3.TabIndex = 2;
             label3.Text = "Employees";
             // 
