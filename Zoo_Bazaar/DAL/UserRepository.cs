@@ -192,6 +192,7 @@ namespace DAL
                 }
             }
         }
+
         public int GetCustomerIdByEmail(string email)
         {
             using (var connection = new SqlConnection(connectionString))
@@ -219,5 +220,56 @@ namespace DAL
                 }
             }
         }
+
+        public void GetCustomerByEmail(string email, out int customerId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated)
+        {
+            // Initialize output variables
+            customerId = -1;
+            fullName = null;
+            emailAddress = null;
+            password = null;
+            roleId = -1;
+            dateCreated = DateTime.MinValue;
+
+            using (var connection = new SqlConnection(connectionString))
+            {
+                string query = "SELECT CustomerID, FullName, Email, Password, RoleID, DateCreated FROM Customers WHERE Email = @Email";
+
+                SqlCommand command = new SqlCommand(query, connection);
+                command.Parameters.AddWithValue("@Email", email);  // Pass the email parameter
+
+                connection.Open();
+
+                using (var reader = command.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        customerId = reader.GetInt32(0);
+                        fullName = reader.GetString(1);
+                        emailAddress = reader.GetString(2);
+                        password = reader.GetString(3);
+                        roleId = reader.GetInt32(4);
+                        dateCreated = reader.GetDateTime(5);
+                    }
+                }
+            }
+        }
+
+        public void UpdateProfilePicture(string username, string profilePicturePath)
+        {
+            using (var connection = new SqlConnection(connectionString))
+            {
+                connection.Open();
+
+                string query = "UPDATE Customers SET ProfilePicture = @ProfilePicture WHERE Email = @Email";
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@ProfilePicture", profilePicturePath);
+                    command.Parameters.AddWithValue("@Email", username);
+                    command.ExecuteNonQuery();
+                }
+            }
+        }
+
     }
 }

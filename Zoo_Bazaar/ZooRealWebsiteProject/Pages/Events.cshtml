@@ -1,0 +1,47 @@
+﻿@page
+@model ZooRealWebsiteProject.Pages.EventsModel
+@{
+    ViewData["Title"] = "Special Events";
+}
+
+<div class="container mt-5">
+    <h1 class="text-center mb-4" style="font-family: 'Lora', serif; color: #2d3436;">Special Events</h1>
+    <p class="text-center lead" style="font-family: 'Nunito', sans-serif; color: #636e72;">
+        Join us for unique and exciting events that make your visit to the zoo unforgettable.
+        Discover what's happening next at our zoo!
+    </p>
+
+    <div class="row">
+        <!-- Wildlife Night Card -->
+        <div class="col-md-6">
+            <a href="/Tickets?event=WildlifeNight" class="text-decoration-none">
+                <div class="card event-card shadow-lg rounded-3 border-0">
+                    <img src="/images/WildlifeNight.jpeg" class="card-img-top rounded-3" alt="Wildlife Night">
+                    <div class="card-body">
+                        <h4 class="card-title">Wildlife Night</h4>
+                        <p class="card-text">
+                            Explore the zoo after hours and uncover the mysteries of nocturnal animals.
+                            It's an enchanting experience under the starry sky!
+                        </p>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Reptile Rendezvous Card -->
+        <div class="col-md-6">
+            <a href="/Tickets?event=ReptileRendezvous" class="text-decoration-none">
+                <div class="card event-card shadow-lg rounded-3 border-0">
+                    <img src="/images/reptile_rendevouz.jpeg" class="card-img-top rounded-3" alt="Reptile Rendezvous">
+                    <div class="card-body">
+                        <h4 class="card-title">Reptile Rendezvous</h4>
+                        <p class="card-text">
+                            Get up close and personal with the most fascinating reptiles.
+                            Learn fun facts and engage with expert handlers during this thrilling event.
+                        </p>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+</div>

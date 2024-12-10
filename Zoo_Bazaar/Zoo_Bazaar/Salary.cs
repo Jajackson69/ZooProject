@@ -61,7 +61,7 @@ namespace Zoo_Bazaar
         private void ButtonUpdate_Click(object sender, EventArgs e)
         {
             string position = textBoxPosition.Text;
-            string contractType = textBoxContractType.Text.Trim().ToLower();
+            string contractType = comboBoxContractType.SelectedItem?.ToString()?.Trim().ToLower();
             int salary;
             DateTime startDate = dateTimePicker1.Value;
             DateTime endDate = dateTimePicker2.Value;
@@ -93,7 +93,6 @@ namespace Zoo_Bazaar
             textBoxName.Clear();
             textBoxPosition.Clear();
             textBoxSalary.Clear();
-            textBoxContractType.Clear();
             dateTimePicker1.Value = DateTime.Today;
             dateTimePicker2.Value = DateTime.Today;
         }
@@ -139,7 +138,8 @@ namespace Zoo_Bazaar
                 textBoxName.Text = row.Cells["FullName"].Value.ToString();
                 textBoxPosition.Text = row.Cells["Position"].Value?.ToString() ?? string.Empty;
                 textBoxSalary.Text = row.Cells["Salary"].Value?.ToString() ?? string.Empty;
-                textBoxContractType.Text = row.Cells["ContractType"].Value?.ToString() ?? string.Empty;
+                string contractType = row.Cells["ContractType"].Value?.ToString();
+                comboBoxContractType.SelectedItem = comboBoxContractType.Items.Contains(contractType) ? contractType : null;
 
                 if (row.Cells["StartDate"].Value != DBNull.Value && DateTime.TryParse(row.Cells["StartDate"].Value.ToString(), out DateTime startDate))
                 {
@@ -177,7 +177,45 @@ namespace Zoo_Bazaar
             int employeeID = int.Parse(textBoxID.Text);
             string fullName = textBoxName.Text;
             string position = textBoxPosition.Text;
-            string contractType = textBoxContractType.Text.Trim().ToLower();
+            string contractType = comboBoxContractType.SelectedItem?.ToString()?.Trim().ToLower();
+            int salary;
+            DateTime startDate = dateTimePicker1.Value;
+            DateTime endDate = dateTimePicker2.Value;
+
+            if (string.IsNullOrEmpty(position) || string.IsNullOrEmpty(contractType) || !int.TryParse(textBoxSalary.Text, out salary))
+            {
+                MessageBox.Show("Please fill in all required fields with valid data.");
+                return;
+            }
+
+            try
+            {
+                // Add the contract using the contract service
+                _contractService.AddContract(employeeID, fullName, position, salary, startDate, endDate, contractType);
+
+                MessageBox.Show("Contract added successfully!");
+
+                // Reload the contracts to display the newly added contract
+                LoadContractData();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error adding contract: {ex.Message}");
+            }
+        }
+
+        private void ButtonAddContract_Click_1(object sender, EventArgs e)
+        {
+            if (dataGridView1.CurrentRow == null || string.IsNullOrEmpty(textBoxID.Text))
+            {
+                MessageBox.Show("Please select an employee from the list.");
+                return;
+            }
+
+            int employeeID = int.Parse(textBoxID.Text);
+            string fullName = textBoxName.Text;
+            string position = textBoxPosition.Text;
+            string contractType = comboBoxContractType.SelectedItem?.ToString()?.Trim().ToLower(); // Get selected contract type
             int salary;
             DateTime startDate = dateTimePicker1.Value;
             DateTime endDate = dateTimePicker2.Value;

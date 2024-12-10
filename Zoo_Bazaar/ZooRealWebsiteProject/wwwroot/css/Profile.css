@@ -1,0 +1,56 @@
+﻿/* Profile Card */
+.profile-card {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+    .profile-card h2 {
+        font-family: 'Arial', sans-serif;
+        color: #333;
+    }
+
+    .profile-card h3 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #007bff;
+    }
+
+    .profile-card p {
+        font-size: 16px;
+        color: #495057;
+    }
+
+/* Action Buttons */
+.action-buttons a {
+    text-decoration: none;
+    border-radius: 50px;
+    padding: 12px 24px;
+}
+
+.action-buttons .btn-primary {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+.action-buttons .btn-secondary {
+    background-color: #6c757d;
+    border-color: #6c757d;
+}
+
+.action-buttons .btn:hover {
+    opacity: 0.9;
+}
+
+/* Card Shadow and Hover Effect */
+.profile-card:hover {
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Layout Styling */
+.container {
+    padding: 30px 15px;
+}
+
+.text-muted {
+    font-style: italic;
+}

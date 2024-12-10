@@ -59,5 +59,13 @@ namespace BLL
         }
         public int GetCustomerIdByEmail(string email)
         { return _userRepository.GetCustomerIdByEmail(email); }
+        public void UpdateProfilePicture(string username, string profilePicturePath)
+        { _userRepository.UpdateProfilePicture(username, profilePicturePath); }
+        public void GetCustomerByEmail(string email, out int customerId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated)
+        {
+            // Call the UserRepository method to get customer data
+            _userRepository.GetCustomerByEmail(email, out customerId, out fullName, out emailAddress, out password, out roleId, out dateCreated);
+        }
+
     }
 }
