@@ -1,6 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using BLL;
+using System;
 
 namespace ZooRealWebsiteProject.Pages
 {
@@ -30,6 +31,13 @@ namespace ZooRealWebsiteProject.Pages
 
         public IActionResult OnPost()
         {
+            // Check if the IssueDate is in the past
+            if (IssueDate.Date < DateTime.Now.Date)
+            {
+                TempData["Error"] = "The selected issue date cannot be in the past.";
+                return Page();
+            }
+
             // Check if user is logged in via session
             string username = HttpContext.Session.GetString("Username");
 

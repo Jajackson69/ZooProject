@@ -30,7 +30,11 @@
                             <a class="nav-link text-light" href="/Categories">Our Animals</a>
                         </li>
                         <li class="nav-item">
+<<<<<<< HEAD
                             <a class="nav-link text-light" href="/Events">Events</a>
+=======
+                            <a class="nav-link text-light" href="/Events">Plan Your Visit</a>
+>>>>>>> 0404eb62d3bfb24364fa834556aa1a9d1673e261
                         </li>
                         <li class="nav-item">
                             <a class="nav-link text-light" href="/Tickets">Tickets</a>
@@ -41,12 +45,24 @@
                         <li class="nav-item">
                             <a class="nav-link text-light" href="/Contact">Contact Us</a>
                         </li>
-                        <li class="nav-item">
+                        <li class="nav-item dropdown">
                             @if (Context.Session.GetString("Username") != null)
 
                             {
-                                <span class="navbar-text text-light">Welcome, @Context.Session.GetString("Username")!</span>
-                                <a class="nav-link text-danger" href="/Logout">Logout</a>
+                                <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <img src="@Context.Session.GetString("ProfileImageUrl") ?? '/images/default-profile.png'"
+                                         alt="Profile Icon"
+                                         class="rounded-circle"
+                                         style="width: 40px; height: 40px; object-fit: cover;" />
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="profileDropdown">
+                                    <li>
+                                        <a class="dropdown-item" href="/Profile">Profile</a>
+                                    </li>
+                                    <li>
+                                        <a class="dropdown-item text-danger" href="/Logout">Logout</a>
+                                    </li>
+                                </ul>
                             }
 
                             else
@@ -55,6 +71,7 @@
                                 <a class="nav-link text-light" href="/Login">Login</a>
                             }
                         </li>
+
                     </ul>
                 </div>
             </div>

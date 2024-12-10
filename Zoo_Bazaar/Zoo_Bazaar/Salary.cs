@@ -93,7 +93,10 @@ namespace Zoo_Bazaar
             textBoxName.Clear();
             textBoxPosition.Clear();
             textBoxSalary.Clear();
+<<<<<<< HEAD
             comboBoxContractType.SelectedIndex = -1;
+=======
+>>>>>>> 0404eb62d3bfb24364fa834556aa1a9d1673e261
             dateTimePicker1.Value = DateTime.Today;
             dateTimePicker2.Value = DateTime.Today;
         }

@@ -54,7 +54,6 @@ namespace Zoo_Bazaar
                 }
                 else
                 {
-                    MessageBox.Show("No schedule found for the selected employee.");
                     dataGridViewTimeTable.DataSource = null;
                 }
             }
@@ -281,6 +280,11 @@ namespace Zoo_Bazaar
             textBoxTaskDescription.Clear();
         }
         private void dateTimePickerStart_ValueChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void TimeTableForm_Load(object sender, EventArgs e)
         {
 
         }

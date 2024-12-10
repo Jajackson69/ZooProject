@@ -17,6 +17,8 @@ namespace DAL
         bool RegisterUser(string email, string password, string firstName, string lastName, int roleId);
         public int GetEmployeeIdByEmail(string email);
         public int GetCustomerIdByEmail(string email);
+        void GetCustomerByEmail(string email, out int customerId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated);
+        void UpdateProfilePicture(string username, string profilePicturePath);
 
 
     }
