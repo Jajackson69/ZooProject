@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Data;
 using System.Data.SqlClient;
+using Shared;
 
 namespace DAL
 {
@@ -100,5 +101,50 @@ namespace DAL
                 return scheduleTable;
             }
         }
+
+        public Contract GetContractByEmployeeId(int employeeId)
+        {
+            string query = "SELECT EmployeeID, FullName, ContractType FROM Contract WHERE EmployeeID = @EmployeeID";
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
+                conn.Open();
+                using (SqlDataReader reader = cmd.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        return new Contract
+                        {
+                            EmployeeID = Convert.ToInt32(reader["EmployeeID"]),
+                            FullName = reader["FullName"].ToString(),
+                            ContractType = reader["ContractType"].ToString()
+                        };
+                    }
+                }
+            }
+            return null;
+        }
+
+        public void AddBulkSchedule(List<Schedule> schedules)
+        {
+            string query = "INSERT INTO Schedule (EmployeeID, DayOfWeek, StartTime, EndTime, TaskDescription) " +
+                           "VALUES (@EmployeeID, @DayOfWeek, @StartTime, @EndTime, @TaskDescription)";
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                conn.Open();
+                foreach (var schedule in schedules)
+                {
+                    SqlCommand cmd = new SqlCommand(query, conn);
+                    cmd.Parameters.AddWithValue("@EmployeeID", schedule.EmployeeID);
+                    cmd.Parameters.AddWithValue("@DayOfWeek", schedule.DayOfWeek);
+                    cmd.Parameters.AddWithValue("@StartTime", schedule.StartTime);
+                    cmd.Parameters.AddWithValue("@EndTime", schedule.EndTime);
+                    cmd.Parameters.AddWithValue("@TaskDescription", schedule.TaskDescription);
+                    cmd.ExecuteNonQuery();
+                }
+            }
+        }
+
     }
 }

@@ -3,7 +3,9 @@ using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
 using System.Data.SqlClient;
+using System.Diagnostics.Contracts;
 using BLL;
+using Shared;
 
 namespace Zoo_Bazaar
 {
@@ -86,46 +88,26 @@ namespace Zoo_Bazaar
                 return;
             }
 
-            if (comboBoxDaysOfWeek.SelectedItem == null)
-            {
-                MessageBox.Show("Please select a day of the week.");
-                return;
-            }
-
-            if (comboBoxShiftTime.SelectedItem == null)
-            {
-                MessageBox.Show("Please select a shift time.");
-                return;
-            }
-
             int employeeId = Convert.ToInt32(dataGridViewEmployees.CurrentRow.Cells["EmployeeID"].Value);
-            string dayOfWeek = comboBoxDaysOfWeek.SelectedItem.ToString();
-            string selectedShift = comboBoxShiftTime.SelectedItem.ToString();
-            TimeSpan startTime;
-            TimeSpan endTime;
+            Shared.Contract employeeContract = _scheduleService.GetContractByEmployeeId(employeeId);
 
-            if (selectedShift.Contains("Morning"))
+            if (employeeContract == null)
             {
-                startTime = new TimeSpan(8, 0, 0); // 8 AM
-                endTime = new TimeSpan(17, 0, 0);  // 5 PM
-            }
-            else
-            {
-                startTime = new TimeSpan(17, 0, 0); // 5 PM
-                endTime = new TimeSpan(23, 0, 0);  // 11 PM
+                MessageBox.Show("Contract details not found for the selected employee.");
+                return;
             }
 
-            string taskDescription = textBoxTaskDescription.Text;
+            List<Schedule> schedules = GenerateSchedule(employeeId, employeeContract.ContractType);
 
             try
             {
-                _scheduleService.AddSchedule(employeeId, dayOfWeek, startTime, endTime, taskDescription);
-                MessageBox.Show("Schedule added successfully!");
+                _scheduleService.AddBulkSchedule(schedules);
+                MessageBox.Show("Schedule generated and added successfully!");
                 LoadSchedule(employeeId);
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"Error adding schedule: {ex.Message}");
+                MessageBox.Show($"Error generating schedule: {ex.Message}");
             }
         }
 
@@ -279,14 +261,60 @@ namespace Zoo_Bazaar
             comboBoxShiftTime.SelectedIndex = -1;
             textBoxTaskDescription.Clear();
         }
-        private void dateTimePickerStart_ValueChanged(object sender, EventArgs e)
-        {
-
-        }
 
         private void TimeTableForm_Load(object sender, EventArgs e)
         {
 
         }
+
+
+        // ALGORITHM FOR EMPLOYEE SCHEDULE
+
+
+        private List<Schedule> GenerateSchedule(int employeeId, string contractType)
+        {
+            List<Schedule> schedules = new List<Schedule>();
+            int weeklyHours = contractType == "FullTime" ? 40 : 16;
+            int shiftsPerWeek = weeklyHours / 8; // Each shift is 8 hours.
+            bool wasLastShiftEvening = false;
+            DateTime today = DateTime.Now;
+            int daysInMonth = DateTime.DaysInMonth(today.Year, today.Month);
+
+            for (int day = 1; day <= daysInMonth; day++)
+            {
+                DateTime date = new DateTime(today.Year, today.Month, day);
+                string dayOfWeek = date.DayOfWeek.ToString();
+
+                if (shiftsPerWeek == 0) break;
+
+                TimeSpan startTime, endTime;
+                if (!wasLastShiftEvening)
+                {
+                    startTime = new TimeSpan(8, 0, 0); // Morning
+                    endTime = new TimeSpan(17, 0, 0);
+                    wasLastShiftEvening = true;
+                }
+                else
+                {
+                    startTime = new TimeSpan(17, 0, 0); // Evening
+                    endTime = new TimeSpan(23, 0, 0);
+                    wasLastShiftEvening = false;
+                }
+
+                schedules.Add(new Schedule
+                {
+                    EmployeeID = employeeId,
+                    DayOfWeek = dayOfWeek,
+                    StartTime = startTime,
+                    EndTime = endTime,
+                    TaskDescription = "Auto-generated schedule"
+                });
+
+                shiftsPerWeek--;
+            }
+
+            return schedules;
+        }
+
     }
 }

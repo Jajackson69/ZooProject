@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Data;
+using System.Diagnostics.Contracts;
 using DAL;
 using Shared;
 
@@ -43,5 +44,16 @@ namespace BLL
         {
             return _scheduleRepository.LoadAllSchedules();
         }
+
+        public Shared.Contract GetContractByEmployeeId(int employeeId)
+        {
+            return _scheduleRepository.GetContractByEmployeeId(employeeId);
+        }
+
+        public void AddBulkSchedule(List<Schedule> schedules)
+        {
+            _scheduleRepository.AddBulkSchedule(schedules);
+        }
+
     }
 }
