@@ -30,11 +30,7 @@
                             <a class="nav-link text-light" href="/Categories">Our Animals</a>
                         </li>
                         <li class="nav-item">
-<<<<<<< HEAD
-                            <a class="nav-link text-light" href="/Events">Events</a>
-=======
                             <a class="nav-link text-light" href="/Events">Plan Your Visit</a>
->>>>>>> 0404eb62d3bfb24364fa834556aa1a9d1673e261
                         </li>
                         <li class="nav-item">
                             <a class="nav-link text-light" href="/Tickets">Tickets</a>
@@ -43,14 +39,30 @@
                             <a class="nav-link text-light" href="/TicketHistory">Ticket History</a>
                         </li>
                         <li class="nav-item">
+                            @if (Context.Session.GetInt32("RoleID") == 1 || Context.Session.GetInt32("RoleID") == 2 || Context.Session.GetInt32("RoleID") == 3)
+
+
+
+
+
+
+
+                            {
+                                <a class="nav-link text-light" href="/Schedule">Schedule</a>
+                            }
+                        </li>
+
+
+                        <li class="nav-item">
                             <a class="nav-link text-light" href="/Contact">Contact Us</a>
                         </li>
+
                         <li class="nav-item dropdown">
                             @if (Context.Session.GetString("Username") != null)
 
                             {
                                 <a class="nav-link dropdown-toggle" href="#" id="profileDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                    <img src="@Context.Session.GetString("ProfileImageUrl") ?? '/images/default-profile.png'"
+                                    <img src="/images/profileimage.png"
                                          alt="Profile Icon"
                                          class="rounded-circle"
                                          style="width: 40px; height: 40px; object-fit: cover;" />
@@ -80,7 +92,7 @@
 
     <div class="container">
         <main role="main" class="pb-3">
-            @RenderBody()  
+            @RenderBody()
         </main>
     </div>
 

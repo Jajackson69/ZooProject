@@ -16,7 +16,7 @@
             <div class="profile-card shadow p-4 mb-4 rounded">
                 <h2 class="text-center mb-3">Your Profile</h2>
 
-                @if (Model.CustomerId != 0)
+                @if (Model.UserId != 0)
                 {
                     <div class="text-center mb-4">
                         <h3>@Model.FullName</h3>
@@ -25,7 +25,7 @@
 
                     <div class="row">
                         <div class="col-6">
-                            <p><strong>Role:</strong> @Model.RoleId</p>
+                            <p><strong>Role:</strong> @Model.RoleName</p>
                         </div>
                         <div class="col-6">
                             <p><strong>Date Created:</strong> @Model.DateCreated.ToString("dd-MM-yyyy")</p>
@@ -38,7 +38,7 @@
 
                     <!-- Action Buttons Section -->
                     <div class="action-buttons text-center">
-                        <a href="/EditProfile" class="btn btn-primary btn-lg mx-2">Edit Profile</a>
+                        <a href="/ChangeEmail" class="btn btn-primary btn-lg mx-2">Change Email</a>
                         <a href="/ChangePassword" class="btn btn-secondary btn-lg mx-2">Change Password</a>
                     </div>
                 }

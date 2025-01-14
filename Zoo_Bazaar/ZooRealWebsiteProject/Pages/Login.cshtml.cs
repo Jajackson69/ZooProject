@@ -13,6 +13,8 @@ public class LoginModel : PageModel
     [BindProperty]
     [Required(ErrorMessage = "Password is required.")]
     public string Password { get; set; }
+    public int RoleID { get; set; }
+
 
     private readonly IUserService _userService;
 
@@ -37,6 +39,8 @@ public class LoginModel : PageModel
         {
             // Login successful, set the session and redirect
             HttpContext.Session.SetString("Username", Username);
+            RoleID = _userService.GetRoleIdByEmail(Username);
+            HttpContext.Session.SetInt32("RoleID", RoleID);
             return RedirectToPage("/Index");
         }
 

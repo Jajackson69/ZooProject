@@ -17,8 +17,17 @@ namespace BLL
         LoginStatus CheckWebLogin(string email, string password);
         int GetEmployeeIdByEmail(string email);
         int GetCustomerIdByEmail(string email);
-        void UpdateProfilePicture(string username, string profilePicturePath);
         void GetCustomerByEmail(string email, out int customerId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated);
-
+        void GetEmployeeByEmail(string email, out int employeeId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated);
+        void UpdateCustomerEmail(int customerId, string email);
+        void UpdateCustomerPassword(int customerId, string password);
+        void UpdateProfilePicture(int customerId, string profilePicturePath);
+        void AddActivityLog(int customerId, string activityType, string oldValue, string newValue);
+        string GetRoleNameById(int roleId);
+        void GetUserByEmail(string email, out int userId, out string fullName, out string emailAddress, out string password, out int roleId, out DateTime dateCreated);
+        int GetUserIdByEmail(string email);
+        int GetRoleIdByEmail(string email);
+        void UpdateEmployeePassword(int employeeId, string password);
+        void UpdateEmployeeEmail(int employeeId, string email);
     }
 }

@@ -9,13 +9,13 @@ namespace DAL
         private string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123";
 
         public void AddEmployee(string fullName, string gender, string phoneNumber, string email, string homeAddress,
-                                 DateTime dateOfBirth, string bsn, string emergencyContactName,
-                                 string emergencyContactPhoneNumber, string emergencyContactRelationship, int roleId, string imagePath)
+                         DateTime dateOfBirth, string bsn, string emergencyContactName,
+                         string emergencyContactPhoneNumber, string emergencyContactRelationship, int roleId, string imagePath)
         {
             string insertQuery = "INSERT INTO Employees (FullName, Gender, PhoneNumber, Email, HomeAddress, DateOfBirth, BSN, " +
-                                 "EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, ProfileImagePath) " +
+                                 "EmergencyContactName, EmergencyContactPhoneNumber, EmergencyContactRelationship, RoleID, ProfileImagePath, DateCreated) " +
                                  "VALUES (@FullName, @Gender, @PhoneNumber, @Email, @HomeAddress, @DateOfBirth, @BSN, " +
-                                 "@EmergencyContactName, @EmergencyContactPhoneNumber, @EmergencyContactRelationship, @RoleID, @ProfileImagePath)";
+                                 "@EmergencyContactName, @EmergencyContactPhoneNumber, @EmergencyContactRelationship, @RoleID, @ProfileImagePath, @DateCreated)";
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
@@ -32,11 +32,13 @@ namespace DAL
                 cmd.Parameters.AddWithValue("@EmergencyContactRelationship", emergencyContactRelationship);
                 cmd.Parameters.AddWithValue("@RoleID", roleId);
                 cmd.Parameters.AddWithValue("@ProfileImagePath", imagePath);
+                cmd.Parameters.AddWithValue("@DateCreated", DateTime.Now); 
 
                 conn.Open();
                 cmd.ExecuteNonQuery();
             }
         }
+
 
         public void UpdateEmployeeProfileImage(int employeeId, string profileImagePath)
         {
