@@ -95,6 +95,7 @@ namespace Zoo_Bazaar
                 // refresh
                 LoadEmployees();
                 LoadAnimals();
+                LoadAnimalCaretakersRelation();
             }
             else
             {
@@ -159,12 +160,14 @@ namespace Zoo_Bazaar
             if (isShowingAnimals)
             {
                 LoadDeletedAnimalCaretakersRelation();
-                buttonSwitch.Text = "Switch to Deleted Relations";
+                buttonSwitch.Text = "Switch to Current Relations";
+                BtnDelete.Enabled = false;
             }
             else
             {
                 LoadAnimalCaretakersRelation();
-                buttonSwitch.Text = "Switch to Relations";
+                buttonSwitch.Text = "Switch to Removed Relations";
+                BtnDelete.Enabled = true;
             }
             isShowingAnimals = !isShowingAnimals;
         }

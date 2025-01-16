@@ -103,7 +103,7 @@ namespace Zoo_Bazaar
             DateTime dateOfBirth = dtpBirthday.Value;
             DateTime entryDate = dtpYearOfEntry.Value;
             int age = CalculateAge(dateOfBirth);
-            string gender = comboBoxGender.SelectedItem?.ToString();    
+            string gender = comboBoxGender.SelectedItem?.ToString();
 
             if (string.IsNullOrEmpty(name) || string.IsNullOrEmpty(species) ||
                 string.IsNullOrEmpty(healthStatus) || string.IsNullOrEmpty(diet))
@@ -250,7 +250,7 @@ namespace Zoo_Bazaar
         {
             if (isShowingAnimals)
             { UpdateAnimal(); }
-            else {UpdateDeletedAnimal(); }
+            else { UpdateDeletedAnimal(); }
 
         }
         private void UpdateAnimal()
@@ -288,7 +288,7 @@ namespace Zoo_Bazaar
                 MessageBox.Show("Please select an animal to update.");
             }
         }
-        private void UpdateDeletedAnimal() 
+        private void UpdateDeletedAnimal()
         {
             if (dataGridView1.SelectedRows.Count > 0)
             {
@@ -330,5 +330,42 @@ namespace Zoo_Bazaar
                 MessageBox.Show("Please select a deleted animal to update.");
             }
         }
+
+        private void dataGridView1_CellClick(object sender, DataGridViewCellEventArgs e)
+        {
+            if (e.RowIndex >= 0)
+            {
+                DataGridViewRow row = dataGridView1.Rows[e.RowIndex];
+
+                txbName.Text = row.Cells["Name"].Value.ToString();
+                comboBoxGender.SelectedItem = row.Cells["Gender"].Value.ToString();
+                cbStatus.SelectedItem = row.Cells["HealthStatus"].Value.ToString();
+                cbLocation.SelectedItem = row.Cells["Enclosure"].Value.ToString();
+                cbDiet.SelectedItem = row.Cells["Diet"].Value.ToString();
+
+                string dateOfBirthString = row.Cells["DateOfBirth"].Value.ToString();
+                try
+                {
+                    DateTime parsedDate = DateTime.ParseExact(dateOfBirthString, "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture);
+                    dtpBirthday.Value = parsedDate;
+                }
+                catch (FormatException)
+                {
+                    MessageBox.Show("Invalid date format. Ensure the date is in dd/MM/yyyy format.");
+                }
+
+                string entryDateString = row.Cells["EntryDate"].Value.ToString();
+                try
+                {
+                    DateTime parsedEntryDate = DateTime.ParseExact(entryDateString, "dd/MM/yyyy", System.Globalization.CultureInfo.InvariantCulture);
+                    dtpYearOfEntry.Value = parsedEntryDate;
+                }
+                catch (FormatException)
+                {
+                    MessageBox.Show("Invalid date format. Ensure the date is in dd/MM/yyyy format.");
+                }
+            }
+        }
+
     }
 }

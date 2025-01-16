@@ -34,6 +34,8 @@
             dataGridViewAnimals = new DataGridView();
             dataGridViewAnimalCaretakersRelation = new DataGridView();
             buttonSwitch = new Button();
+            label1 = new Label();
+            label2 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridViewCaretakers).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimals).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimalCaretakersRelation).BeginInit();
@@ -46,7 +48,7 @@
             BtnAddCaretaker.Name = "BtnAddCaretaker";
             BtnAddCaretaker.Size = new Size(644, 151);
             BtnAddCaretaker.TabIndex = 2;
-            BtnAddCaretaker.Text = "Add Relation";
+            BtnAddCaretaker.Text = "Add Caretaker-Animal Relation";
             BtnAddCaretaker.UseVisualStyleBackColor = true;
             BtnAddCaretaker.Click += BtnAddCaretaker_Click;
             // 
@@ -57,7 +59,7 @@
             BtnDelete.Name = "BtnDelete";
             BtnDelete.Size = new Size(644, 151);
             BtnDelete.TabIndex = 3;
-            BtnDelete.Text = "Delete Relation";
+            BtnDelete.Text = "Remove Relation";
             BtnDelete.UseVisualStyleBackColor = true;
             BtnDelete.Click += BtnDelete_Click;
             // 
@@ -103,12 +105,34 @@
             buttonSwitch.UseVisualStyleBackColor = true;
             buttonSwitch.Click += buttonSwitch_Click;
             // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Location = new Point(104, 601);
+            label1.Name = "label1";
+            label1.Size = new Size(250, 65);
+            label1.TabIndex = 10;
+            label1.Text = "Caretakers";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label2.Location = new Point(2318, 601);
+            label2.Name = "label2";
+            label2.Size = new Size(195, 65);
+            label2.TabIndex = 11;
+            label2.Text = "Animals";
+            // 
             // AnimalCaretakerForm
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
             ClientSize = new Size(2781, 1680);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(buttonSwitch);
             Controls.Add(dataGridViewAnimalCaretakersRelation);
             Controls.Add(dataGridViewAnimals);
@@ -123,6 +147,7 @@
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimals).EndInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewAnimalCaretakersRelation).EndInit();
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
@@ -132,5 +157,7 @@
         private DataGridView dataGridViewAnimals;
         private DataGridView dataGridViewAnimalCaretakersRelation;
         private Button buttonSwitch;
+        private Label label1;
+        private Label label2;
     }
 }

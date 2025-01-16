@@ -10,12 +10,15 @@ namespace Zoo_Bazaar
     public partial class BreedingForm : Form
     {
         private readonly IBreedingService breedingService;
+        private readonly IAnimalService animalService;
+
 
         // Constructor with dependency injection
-        public BreedingForm(IBreedingService BService)
+        public BreedingForm(IBreedingService BService, IAnimalService AService)
         {
             InitializeComponent();
             breedingService = BService;
+            animalService = AService;
             LoadSpeciesToComboBox();
             LoadChild();
         }
@@ -91,7 +94,7 @@ namespace Zoo_Bazaar
                     breedingService.InsertParentChildRelationship(maleId, femaleId, maleName, femaleName, childId, childName);
 
                     MessageBox.Show($"New child {childName} created successfully.");
-                    LoadChild(); 
+                    LoadChild();
                 }
                 catch (Exception ex)
                 {
@@ -102,7 +105,61 @@ namespace Zoo_Bazaar
 
         private void buttonBreed_Click(object sender, EventArgs e)
         {
-                CreateChildFromParents();
+            CreateChildFromParents();
         }
+
+        private void buttonUnbreed_Click(object sender, EventArgs e)
+        {
+            if (dataGridViewChild.SelectedRows.Count == 0)
+            {
+                MessageBox.Show("Please select a child from the list to unbreed.");
+                return;
+            }
+
+            DataGridViewRow selectedChildRow = dataGridViewChild.SelectedRows[0];
+            int childId = Convert.ToInt32(selectedChildRow.Cells["ChildID"].Value);
+            string childName = selectedChildRow.Cells["ChildName"].Value.ToString();
+
+            DialogResult confirmResult = MessageBox.Show(
+                $"Are you sure you want to unbreed the child {childName}?",
+                "Confirm Unbreed",
+                MessageBoxButtons.YesNo,
+                MessageBoxIcon.Warning
+            );
+
+            if (confirmResult == DialogResult.Yes)
+            {
+                try
+                {
+                    // Call the service to delete the parent-child relationship
+                    breedingService.DeleteParentChildRelationship(childId);
+
+                    // Optionally delete the child from the Animals table
+                    DialogResult deleteChildResult = MessageBox.Show(
+                        $"Do you also want to delete the child {childName} from the system?",
+                        "Delete Child",
+                        MessageBoxButtons.YesNo,
+                        MessageBoxIcon.Question
+                    );
+
+                    if (deleteChildResult == DialogResult.Yes)
+                    {
+                        animalService.DeleteAnimal(childId, "Removed from breeding records");
+                        MessageBox.Show($"Child {childName} and their parent relationship have been deleted successfully.");
+                    }
+                    else
+                    {
+                        MessageBox.Show($"Parent relationship for child {childName} has been deleted successfully.");
+                    }
+
+                    LoadChild(); // Refresh the list of children
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"An error occurred while unbreeding: {ex.Message}");
+                }
+            }
+        }
+
     }
 }

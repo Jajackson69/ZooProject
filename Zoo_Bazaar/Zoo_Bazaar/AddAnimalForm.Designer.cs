@@ -313,6 +313,7 @@
             dataGridView1.RowHeadersWidth = 82;
             dataGridView1.Size = new Size(2608, 656);
             dataGridView1.TabIndex = 30;
+            dataGridView1.CellClick += dataGridView1_CellClick;
             // 
             // AddAnimalForm
             // 

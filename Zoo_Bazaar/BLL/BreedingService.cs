@@ -30,5 +30,7 @@ namespace BLL
         { return breedingRepo.InsertNewAnimal(childName, species, age, gender, healthStatus, enclosure, diet, dateOfBirth, entryDate, reasonForEntry); }
         public DataTable ShowChildren()
         { return breedingRepo.ShowChildren(); }
+        public void DeleteParentChildRelationship(int childId)
+        { breedingRepo.DeleteParentChildRelationship(childId); }
     }
 }

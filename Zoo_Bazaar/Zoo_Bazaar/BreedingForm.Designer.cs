@@ -36,6 +36,8 @@
             dataGridViewMale = new DataGridView();
             dataGridViewChild = new DataGridView();
             buttonBreed = new Button();
+            label4 = new Label();
+            buttonUnbreed = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridViewFemale).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewMale).BeginInit();
             ((System.ComponentModel.ISupportInitialize)dataGridViewChild).BeginInit();
@@ -113,7 +115,7 @@
             // buttonBreed
             // 
             buttonBreed.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            buttonBreed.Location = new Point(1172, 707);
+            buttonBreed.Location = new Point(907, 698);
             buttonBreed.Name = "buttonBreed";
             buttonBreed.Size = new Size(428, 130);
             buttonBreed.TabIndex = 10;
@@ -121,11 +123,34 @@
             buttonBreed.UseVisualStyleBackColor = true;
             buttonBreed.Click += buttonBreed_Click;
             // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Font = new Font("Segoe UI", 16.125F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label4.Location = new Point(779, 9);
+            label4.Name = "label4";
+            label4.Size = new Size(1211, 59);
+            label4.TabIndex = 11;
+            label4.Text = "Animals above the age of 4 are considered being able to breed";
+            // 
+            // buttonUnbreed
+            // 
+            buttonUnbreed.Font = new Font("Segoe UI", 18F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            buttonUnbreed.Location = new Point(1466, 698);
+            buttonUnbreed.Name = "buttonUnbreed";
+            buttonUnbreed.Size = new Size(428, 130);
+            buttonUnbreed.TabIndex = 12;
+            buttonUnbreed.Text = "UnBreed";
+            buttonUnbreed.UseVisualStyleBackColor = true;
+            buttonUnbreed.Click += buttonUnbreed_Click;
+            // 
             // BreedingForm
             // 
             AutoScaleDimensions = new SizeF(13F, 32F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(2910, 1555);
+            Controls.Add(buttonUnbreed);
+            Controls.Add(label4);
             Controls.Add(buttonBreed);
             Controls.Add(dataGridViewChild);
             Controls.Add(dataGridViewMale);
@@ -153,5 +178,7 @@
         private DataGridView dataGridViewFemale;
         private DataGridView dataGridViewMale;
         private Button buttonBreed;
+        private Label label4;
+        private Button buttonUnbreed;
     }
 }

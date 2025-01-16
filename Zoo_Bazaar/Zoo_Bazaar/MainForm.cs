@@ -138,7 +138,10 @@ namespace Zoo_Bazaar
             buttonDesigner.myHomePage = this;
             IBreedingRepository breedingRepository = new BreedingRepository();
             IBreedingService breedingService = new BreedingService(breedingRepository);
-            buttonDesigner.ButtonDesign(new BreedingForm(breedingService), PnlNav, BtnAssigne);
+            IAnimalRepository animalRepository = new AnimalRepository();
+            ICategoryRepository categoryRepository = new CategoryRepository();
+            IAnimalService animalService = new AnimalService(animalRepository, categoryRepository);
+            buttonDesigner.ButtonDesign(new BreedingForm(breedingService, animalService), PnlNav, BtnAssigne);
         }
 
         private void buttonTickets_Click(object sender, EventArgs e)

@@ -97,6 +97,21 @@ namespace DAL
             }
         }
 
+        public void DeleteParentChildRelationship(int childId)
+        {
+            string query = @"
+DELETE FROM AnimalParents
+WHERE ChildID = @ChildID;";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(query, conn);
+                cmd.Parameters.AddWithValue("@ChildID", childId);
+                conn.Open();
+                cmd.ExecuteNonQuery();
+            }
+        }
+
         public int InsertNewAnimal(string childName, string species, int age, string gender, string healthStatus, string enclosure, string diet, DateTime dateOfBirth, DateTime entryDate, string reasonForEntry)
         {
             string insertQuery = @"INSERT INTO Animals 
