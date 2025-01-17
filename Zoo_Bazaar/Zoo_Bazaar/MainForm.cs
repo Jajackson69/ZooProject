@@ -32,6 +32,9 @@ namespace Zoo_Bazaar
             MainPanel.Left = BtnEmployees.Left;
             BtnEmployees.BackColor = Color.FromArgb(46, 51, 73);
             this.MouseDown += new MouseEventHandler(MainPage_MouseDown);
+
+            // Load dashboard totals
+            LoadDashboardTotals();
         }
         public void loadform(object Form)
         {
@@ -154,6 +157,32 @@ namespace Zoo_Bazaar
 
             TicketsForm ticketsForm = new TicketsForm(ticketService);
             buttonDesigner.ButtonDesign(ticketsForm, PnlNav, buttonTickets);
+        }
+
+
+        private void LoadDashboardTotals()
+        {
+            IEmployeeRepository employeeRepository = new EmployeeRepository();
+            IEmployeeService employeeService = new EmployeeService(employeeRepository);
+            IAnimalRepository animalRepository = new AnimalRepository();
+            IAnimalService animalService = new AnimalService(animalRepository, new CategoryRepository());
+
+            int totalEmployees = employeeService.GetTotalEmployees();
+            int totalAnimals = animalService.GetTotalAnimals();
+
+            labelCurrentEmployees.Text =  $"{totalEmployees}";
+            labelCurrentAnimals.Text = $" {totalAnimals}";
+        }
+
+
+        private void labelCurrentEmployees_Click_1(object sender, EventArgs e)
+        {
+
+        }
+
+        private void labelCurrentAnimals_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

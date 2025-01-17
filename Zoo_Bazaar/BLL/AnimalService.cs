@@ -16,6 +16,11 @@ namespace BLL
             animalRepo = animalRepository;
             categoryRepo = categoryRepository;
         }
+        public int GetTotalAnimals()
+        {
+            return animalRepo.GetTotalAnimals(); 
+        }
+
 
         public void AddAnimal(string name, string species, int age, string gender, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, string reasonForEntry)
         {

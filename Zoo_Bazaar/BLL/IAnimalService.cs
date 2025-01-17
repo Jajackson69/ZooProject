@@ -17,6 +17,8 @@ namespace BLL
         string GetAnimalLocation(string animalName);
         string GetAnimalDiet(string animalName);
         void LogUpdate(int employeeId, string section, string updateInfo);
-        
+
+        int GetTotalAnimals();
+
     }
 }

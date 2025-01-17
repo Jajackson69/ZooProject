@@ -14,6 +14,7 @@ namespace DAL
         string GetAnimalDiet(string animalName);
         void DeleteAnimal(int animalId, string deletionReason);
         void LogUpdate(int employeeId, string section, string updateInfo);
-        
+
+        int GetTotalAnimals();
     }
 }

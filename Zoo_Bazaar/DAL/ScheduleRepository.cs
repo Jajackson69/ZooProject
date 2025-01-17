@@ -60,13 +60,12 @@ namespace DAL
 
         public void UpdateSchedule(int scheduleId, string dayOfWeek, TimeSpan startTime, TimeSpan endTime, string taskDescription)
         {
-            string query = "UPDATE Schedule SET DayOfWeek = @DayOfWeek, StartTime = @StartTime, EndTime = @EndTime, TaskDescription = @TaskDescription WHERE ScheduleID = @ScheduleID";
+            string query = "UPDATE Schedules SET StartTime = @StartTime, EndTime = @EndTime, TaskDescription = @TaskDescription WHERE ScheduleID = @ScheduleID";
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.Parameters.AddWithValue("@ScheduleID", scheduleId);
-                cmd.Parameters.AddWithValue("@DayOfWeek", dayOfWeek);
                 cmd.Parameters.AddWithValue("@StartTime", startTime);
                 cmd.Parameters.AddWithValue("@EndTime", endTime);
                 cmd.Parameters.AddWithValue("@TaskDescription", taskDescription);
@@ -77,7 +76,7 @@ namespace DAL
 
         public void DeleteSchedule(int scheduleId)
         {
-            string query = "DELETE FROM Schedule WHERE ScheduleID = @ScheduleID";
+            string query = "DELETE FROM Schedules WHERE ScheduleID = @ScheduleID";
 
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
@@ -104,7 +103,9 @@ namespace DAL
 
         public Contract GetContractByEmployeeId(int employeeId)
         {
-            string query = "SELECT EmployeeID, FullName, ContractType FROM Contract WHERE EmployeeID = @EmployeeID";
+            string query = @"SELECT EmployeeID, FullName, ContractType 
+                     FROM Contract WHERE EmployeeID = @EmployeeID";
+
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
                 SqlCommand cmd = new SqlCommand(query, conn);
@@ -116,9 +117,9 @@ namespace DAL
                     {
                         return new Contract
                         {
-                            EmployeeID = Convert.ToInt32(reader["EmployeeID"]),
-                            FullName = reader["FullName"].ToString(),
-                            ContractType = reader["ContractType"].ToString()
+                            EmployeeID = reader.GetInt32(reader.GetOrdinal("EmployeeID")),
+                            FullName = reader.GetString(reader.GetOrdinal("FullName")),
+                            ContractType = reader.GetString(reader.GetOrdinal("ContractType"))
                         };
                     }
                 }
@@ -222,7 +223,8 @@ namespace DAL
         {
             using (SqlConnection conn = new SqlConnection(connectionString))
             {
-                string query = @"SELECT * FROM Schedules WHERE EmployeeID = @EmployeeID";
+                string query = @"SELECT ScheduleID, EmployeeID, TaskDescription, Date, StartTime, EndTime, CreatedAt
+                         FROM Schedules WHERE EmployeeID = @EmployeeID";
 
                 SqlCommand cmd = new SqlCommand(query, conn);
                 cmd.Parameters.AddWithValue("@EmployeeID", employeeId);
@@ -249,6 +251,5 @@ namespace DAL
                 return shifts;
             }
         }
-
     }
 }

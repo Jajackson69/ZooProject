@@ -8,6 +8,18 @@ namespace DAL
     {
         private string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123";
 
+        public int GetTotalEmployees()
+        {
+            string query = "SELECT COUNT(*) FROM Employees";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(query, conn);
+                conn.Open();
+                return (int)cmd.ExecuteScalar();
+            }
+        }
+
         public void AddEmployee(string fullName, string gender, string phoneNumber, string email, string homeAddress,
                          DateTime dateOfBirth, string bsn, string emergencyContactName,
                          string emergencyContactPhoneNumber, string emergencyContactRelationship, int roleId, string imagePath)

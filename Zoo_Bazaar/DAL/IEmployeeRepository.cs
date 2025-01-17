@@ -22,5 +22,7 @@ namespace DAL
         void DeleteEmployee(int employeeId, string deletionReason);
         Employee GetEmployeeById(int employeeId);
         DataTable GetEmployeeData();
+
+        int GetTotalEmployees();
     }
 }

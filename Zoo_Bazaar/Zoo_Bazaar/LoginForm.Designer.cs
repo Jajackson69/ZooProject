@@ -49,10 +49,10 @@
             // pictureBox1
             // 
             pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
-            pictureBox1.Location = new Point(151, 43);
-            pictureBox1.Margin = new Padding(5, 5, 5, 5);
+            pictureBox1.Location = new Point(81, 20);
+            pictureBox1.Margin = new Padding(3, 2, 3, 2);
             pictureBox1.Name = "pictureBox1";
-            pictureBox1.Size = new Size(158, 122);
+            pictureBox1.Size = new Size(85, 57);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox1.TabIndex = 0;
             pictureBox1.TabStop = false;
@@ -60,10 +60,10 @@
             // pictureBox2
             // 
             pictureBox2.Image = (Image)resources.GetObject("pictureBox2.Image");
-            pictureBox2.Location = new Point(36, 243);
-            pictureBox2.Margin = new Padding(5, 5, 5, 5);
+            pictureBox2.Location = new Point(19, 114);
+            pictureBox2.Margin = new Padding(3, 2, 3, 2);
             pictureBox2.Name = "pictureBox2";
-            pictureBox2.Size = new Size(54, 58);
+            pictureBox2.Size = new Size(29, 27);
             pictureBox2.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox2.TabIndex = 5;
             pictureBox2.TabStop = false;
@@ -71,10 +71,10 @@
             // pictureBox3
             // 
             pictureBox3.Image = Properties.Resources.padlock;
-            pictureBox3.Location = new Point(36, 368);
-            pictureBox3.Margin = new Padding(5, 5, 5, 5);
+            pictureBox3.Location = new Point(19, 172);
+            pictureBox3.Margin = new Padding(3, 2, 3, 2);
             pictureBox3.Name = "pictureBox3";
-            pictureBox3.Size = new Size(54, 58);
+            pictureBox3.Size = new Size(29, 27);
             pictureBox3.SizeMode = PictureBoxSizeMode.Zoom;
             pictureBox3.TabIndex = 5;
             pictureBox3.TabStop = false;
@@ -83,19 +83,19 @@
             // 
             panel1.BackColor = Color.FromArgb(0, 117, 214);
             panel1.ForeColor = Color.ForestGreen;
-            panel1.Location = new Point(36, 310);
-            panel1.Margin = new Padding(5, 5, 5, 5);
+            panel1.Location = new Point(19, 145);
+            panel1.Margin = new Padding(3, 2, 3, 2);
             panel1.Name = "panel1";
-            panel1.Size = new Size(384, 2);
+            panel1.Size = new Size(207, 1);
             panel1.TabIndex = 6;
             // 
             // panel2
             // 
             panel2.BackColor = Color.FromArgb(0, 117, 214);
-            panel2.Location = new Point(36, 435);
-            panel2.Margin = new Padding(5, 5, 5, 5);
+            panel2.Location = new Point(19, 204);
+            panel2.Margin = new Padding(3, 2, 3, 2);
             panel2.Name = "panel2";
-            panel2.Size = new Size(384, 2);
+            panel2.Size = new Size(207, 1);
             panel2.TabIndex = 6;
             // 
             // BtnLogIn
@@ -103,12 +103,12 @@
             BtnLogIn.BackColor = Color.LightGreen;
             BtnLogIn.FlatAppearance.BorderSize = 0;
             BtnLogIn.FlatStyle = FlatStyle.Flat;
-            BtnLogIn.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            BtnLogIn.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             BtnLogIn.ForeColor = Color.White;
-            BtnLogIn.Location = new Point(36, 499);
-            BtnLogIn.Margin = new Padding(5, 5, 5, 5);
+            BtnLogIn.Location = new Point(19, 234);
+            BtnLogIn.Margin = new Padding(3, 2, 3, 2);
             BtnLogIn.Name = "BtnLogIn";
-            BtnLogIn.Size = new Size(384, 54);
+            BtnLogIn.Size = new Size(207, 25);
             BtnLogIn.TabIndex = 7;
             BtnLogIn.Text = "Log in";
             BtnLogIn.UseVisualStyleBackColor = false;
@@ -118,42 +118,41 @@
             // 
             label1.AutoSize = true;
             label1.BackColor = Color.Transparent;
-            label1.Font = new Font("Century Gothic", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            label1.Font = new Font("Microsoft Sans Serif", 9F, FontStyle.Regular, GraphicsUnit.Point, 0);
             label1.ForeColor = Color.Black;
-            label1.Location = new Point(174, 187);
-            label1.Margin = new Padding(5, 0, 5, 0);
+            label1.Location = new Point(94, 88);
             label1.Name = "label1";
-            label1.Size = new Size(97, 30);
+            label1.Size = new Size(47, 15);
             label1.TabIndex = 8;
             label1.Text = "LOG IN";
             // 
             // TxtUsername
             // 
             TxtUsername.BorderStyle = BorderStyle.None;
-            TxtUsername.Location = new Point(99, 258);
-            TxtUsername.Margin = new Padding(5, 5, 5, 5);
+            TxtUsername.Location = new Point(53, 121);
+            TxtUsername.Margin = new Padding(3, 2, 3, 2);
             TxtUsername.Name = "TxtUsername";
-            TxtUsername.Size = new Size(320, 32);
+            TxtUsername.Size = new Size(172, 16);
             TxtUsername.TabIndex = 10;
             // 
             // TxtPassword
             // 
             TxtPassword.BorderStyle = BorderStyle.None;
-            TxtPassword.Location = new Point(99, 382);
-            TxtPassword.Margin = new Padding(5, 5, 5, 5);
+            TxtPassword.Location = new Point(53, 179);
+            TxtPassword.Margin = new Padding(3, 2, 3, 2);
             TxtPassword.Name = "TxtPassword";
             TxtPassword.PasswordChar = '*';
-            TxtPassword.Size = new Size(320, 32);
+            TxtPassword.Size = new Size(172, 16);
             TxtPassword.TabIndex = 10;
             // 
             // BtnExit
             // 
             BtnExit.FlatAppearance.BorderSize = 0;
             BtnExit.FlatStyle = FlatStyle.Flat;
-            BtnExit.Location = new Point(151, 603);
-            BtnExit.Margin = new Padding(5, 5, 5, 5);
+            BtnExit.Location = new Point(81, 283);
+            BtnExit.Margin = new Padding(3, 2, 3, 2);
             BtnExit.Name = "BtnExit";
-            BtnExit.Size = new Size(158, 48);
+            BtnExit.Size = new Size(85, 22);
             BtnExit.TabIndex = 11;
             BtnExit.Text = "Exit";
             BtnExit.UseVisualStyleBackColor = true;
@@ -162,30 +161,29 @@
             // LblShowPass
             // 
             LblShowPass.AutoSize = true;
-            LblShowPass.Location = new Point(36, 446);
-            LblShowPass.Margin = new Padding(5, 0, 5, 0);
+            LblShowPass.Location = new Point(19, 209);
             LblShowPass.Name = "LblShowPass";
-            LblShowPass.Size = new Size(168, 32);
+            LblShowPass.Size = new Size(85, 15);
             LblShowPass.TabIndex = 12;
             LblShowPass.Text = "Hide Password";
             // 
             // Hidepassword
             // 
             Hidepassword.AutoSize = true;
-            Hidepassword.Location = new Point(224, 451);
-            Hidepassword.Margin = new Padding(5, 5, 5, 5);
+            Hidepassword.Location = new Point(121, 211);
+            Hidepassword.Margin = new Padding(3, 2, 3, 2);
             Hidepassword.Name = "Hidepassword";
-            Hidepassword.Size = new Size(28, 27);
+            Hidepassword.Size = new Size(15, 14);
             Hidepassword.TabIndex = 13;
             Hidepassword.UseVisualStyleBackColor = true;
             Hidepassword.CheckedChanged += Hidepassword_CheckedChanged;
             // 
             // LoginForm
             // 
-            AutoScaleDimensions = new SizeF(13F, 32F);
+            AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.White;
-            ClientSize = new Size(471, 702);
+            ClientSize = new Size(254, 329);
             Controls.Add(Hidepassword);
             Controls.Add(LblShowPass);
             Controls.Add(BtnExit);
@@ -200,7 +198,7 @@
             Controls.Add(pictureBox1);
             ForeColor = Color.DarkSeaGreen;
             FormBorderStyle = FormBorderStyle.None;
-            Margin = new Padding(5, 5, 5, 5);
+            Margin = new Padding(3, 2, 3, 2);
             Name = "LoginForm";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Login";

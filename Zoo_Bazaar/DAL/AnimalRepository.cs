@@ -8,6 +8,19 @@ namespace DAL
     {
         private string connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123";
 
+        public int GetTotalAnimals()
+        {
+            string query = "SELECT COUNT(*) FROM Animals";
+
+            using (SqlConnection conn = new SqlConnection(connectionString))
+            {
+                SqlCommand cmd = new SqlCommand(query, conn);
+                conn.Open();
+                return (int)cmd.ExecuteScalar();
+            }
+        }
+
+
         public void AddAnimal(string name, string species, int age, string gender, string healthStatus, string enclosure, DateTime dateOfBirth, string diet, DateTime entryDate, string reasonForEntry)
         {
             string insertQuery = "INSERT INTO Animals (Name, Species, Age, Gender, HealthStatus, Enclosure, DateOfBirth, Diet, EntryDate, ReasonForEntry) " +

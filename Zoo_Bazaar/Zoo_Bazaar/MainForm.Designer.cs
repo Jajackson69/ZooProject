@@ -60,8 +60,6 @@
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges29 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges30 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges31 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges32 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
-            Guna.UI2.WinForms.Suite.CustomizableEdges customizableEdges33 = new Guna.UI2.WinForms.Suite.CustomizableEdges();
             panel1 = new Panel();
             BtnMaximize = new Guna.UI2.WinForms.Guna2Button();
             guna2TextBox1 = new Guna.UI2.WinForms.Guna2TextBox();
@@ -86,13 +84,12 @@
             guna2CirclePictureBox1 = new Guna.UI2.WinForms.Guna2CirclePictureBox();
             MainPanel = new Panel();
             panel3 = new Panel();
-            guna2GradientPanel3 = new Guna.UI2.WinForms.Guna2GradientPanel();
-            label7 = new Label();
-            label8 = new Label();
             guna2GradientPanel2 = new Guna.UI2.WinForms.Guna2GradientPanel();
+            labelCurrentAnimals = new Label();
             label5 = new Label();
             label6 = new Label();
             guna2GradientPanel1 = new Guna.UI2.WinForms.Guna2GradientPanel();
+            labelCurrentEmployees = new Label();
             label4 = new Label();
             label3 = new Label();
             panel1.SuspendLayout();
@@ -102,7 +99,6 @@
             ((System.ComponentModel.ISupportInitialize)guna2CirclePictureBox1).BeginInit();
             MainPanel.SuspendLayout();
             panel3.SuspendLayout();
-            guna2GradientPanel3.SuspendLayout();
             guna2GradientPanel2.SuspendLayout();
             guna2GradientPanel1.SuspendLayout();
             SuspendLayout();
@@ -192,8 +188,8 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = Properties.Resources.ZooRealLogo_removebg_preview;
-            pictureBox1.Location = new Point(12, 3);
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(12, 6);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(86, 60);
             pictureBox1.SizeMode = PictureBoxSizeMode.Zoom;
@@ -533,7 +529,6 @@
             // 
             // panel3
             // 
-            panel3.Controls.Add(guna2GradientPanel3);
             panel3.Controls.Add(guna2GradientPanel2);
             panel3.Controls.Add(guna2GradientPanel1);
             panel3.Dock = DockStyle.Top;
@@ -542,59 +537,32 @@
             panel3.Size = new Size(1118, 216);
             panel3.TabIndex = 5;
             // 
-            // guna2GradientPanel3
-            // 
-            guna2GradientPanel3.Anchor = AnchorStyles.Top;
-            guna2GradientPanel3.BorderRadius = 20;
-            guna2GradientPanel3.Controls.Add(label7);
-            guna2GradientPanel3.Controls.Add(label8);
-            guna2GradientPanel3.CustomizableEdges = customizableEdges28;
-            guna2GradientPanel3.FillColor = Color.FromArgb(30, 170, 231);
-            guna2GradientPanel3.FillColor2 = Color.Salmon;
-            guna2GradientPanel3.Location = new Point(766, 46);
-            guna2GradientPanel3.Name = "guna2GradientPanel3";
-            guna2GradientPanel3.ShadowDecoration.CustomizableEdges = customizableEdges29;
-            guna2GradientPanel3.Size = new Size(240, 140);
-            guna2GradientPanel3.TabIndex = 0;
-            // 
-            // label7
-            // 
-            label7.AutoSize = true;
-            label7.BackColor = Color.Transparent;
-            label7.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label7.ForeColor = Color.White;
-            label7.Location = new Point(14, 55);
-            label7.Name = "label7";
-            label7.Size = new Size(69, 17);
-            label7.TabIndex = 2;
-            label7.Text = "Currently ";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.BackColor = Color.Transparent;
-            label8.Font = new Font("Microsoft Sans Serif", 10.2F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label8.ForeColor = Color.White;
-            label8.Location = new Point(14, 22);
-            label8.Name = "label8";
-            label8.Size = new Size(77, 17);
-            label8.TabIndex = 2;
-            label8.Text = "Employees";
-            // 
             // guna2GradientPanel2
             // 
             guna2GradientPanel2.Anchor = AnchorStyles.Top;
             guna2GradientPanel2.BorderRadius = 20;
+            guna2GradientPanel2.Controls.Add(labelCurrentAnimals);
             guna2GradientPanel2.Controls.Add(label5);
             guna2GradientPanel2.Controls.Add(label6);
-            guna2GradientPanel2.CustomizableEdges = customizableEdges30;
+            guna2GradientPanel2.CustomizableEdges = customizableEdges28;
             guna2GradientPanel2.FillColor = Color.FromArgb(255, 200, 196);
             guna2GradientPanel2.FillColor2 = Color.FromArgb(30, 170, 231);
             guna2GradientPanel2.Location = new Point(414, 46);
             guna2GradientPanel2.Name = "guna2GradientPanel2";
-            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges31;
+            guna2GradientPanel2.ShadowDecoration.CustomizableEdges = customizableEdges29;
             guna2GradientPanel2.Size = new Size(240, 140);
             guna2GradientPanel2.TabIndex = 0;
+            // 
+            // labelCurrentAnimals
+            // 
+            labelCurrentAnimals.AutoSize = true;
+            labelCurrentAnimals.Font = new Font("Tahoma", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            labelCurrentAnimals.Location = new Point(98, 100);
+            labelCurrentAnimals.Name = "labelCurrentAnimals";
+            labelCurrentAnimals.Size = new Size(59, 19);
+            labelCurrentAnimals.TabIndex = 4;
+            labelCurrentAnimals.Text = "label1";
+            labelCurrentAnimals.Click += labelCurrentAnimals_Click;
             // 
             // label5
             // 
@@ -624,16 +592,29 @@
             // 
             guna2GradientPanel1.Anchor = AnchorStyles.Top;
             guna2GradientPanel1.BorderRadius = 20;
+            guna2GradientPanel1.Controls.Add(labelCurrentEmployees);
             guna2GradientPanel1.Controls.Add(label4);
             guna2GradientPanel1.Controls.Add(label3);
-            guna2GradientPanel1.CustomizableEdges = customizableEdges32;
+            guna2GradientPanel1.CustomizableEdges = customizableEdges30;
             guna2GradientPanel1.FillColor = Color.FromArgb(30, 170, 231);
             guna2GradientPanel1.FillColor2 = Color.LightGreen;
             guna2GradientPanel1.Location = new Point(48, 46);
             guna2GradientPanel1.Name = "guna2GradientPanel1";
-            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges33;
+            guna2GradientPanel1.ShadowDecoration.CustomizableEdges = customizableEdges31;
             guna2GradientPanel1.Size = new Size(240, 140);
             guna2GradientPanel1.TabIndex = 0;
+            // 
+            // labelCurrentEmployees
+            // 
+            labelCurrentEmployees.AutoSize = true;
+            labelCurrentEmployees.BackColor = Color.White;
+            labelCurrentEmployees.Font = new Font("Tahoma", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            labelCurrentEmployees.Location = new Point(83, 100);
+            labelCurrentEmployees.Name = "labelCurrentEmployees";
+            labelCurrentEmployees.Size = new Size(59, 19);
+            labelCurrentEmployees.TabIndex = 3;
+            labelCurrentEmployees.Text = "label1";
+            labelCurrentEmployees.Click += labelCurrentEmployees_Click_1;
             // 
             // label4
             // 
@@ -682,8 +663,6 @@
             ((System.ComponentModel.ISupportInitialize)guna2CirclePictureBox1).EndInit();
             MainPanel.ResumeLayout(false);
             panel3.ResumeLayout(false);
-            guna2GradientPanel3.ResumeLayout(false);
-            guna2GradientPanel3.PerformLayout();
             guna2GradientPanel2.ResumeLayout(false);
             guna2GradientPanel2.PerformLayout();
             guna2GradientPanel1.ResumeLayout(false);
@@ -711,9 +690,6 @@
 		private Guna.UI2.WinForms.Guna2Button guna2Button5;
 		private Panel MainPanel;
 		private Panel panel3;
-		private Guna.UI2.WinForms.Guna2GradientPanel guna2GradientPanel3;
-		private Label label7;
-		private Label label8;
 		private Guna.UI2.WinForms.Guna2GradientPanel guna2GradientPanel2;
 		private Label label5;
 		private Label label6;
@@ -726,5 +702,7 @@
         private Guna.UI2.WinForms.Guna2Button guna2ButtonTimeTable;
         private Guna.UI2.WinForms.Guna2Button guna2Button1;
         private Guna.UI2.WinForms.Guna2Button buttonTickets;
+        private Label labelCurrentAnimals;
+        private Label labelCurrentEmployees;
     }
 }
