@@ -1,5 +1,73 @@
 ﻿@page
 @model ZooRealWebsiteProject.Pages.ScheduleModel
 @{
-	ViewData["Title"] = "Schedule";
+    ViewData["Title"] = "Schedule";
+}
+
+<h2>Schedule Planning</h2>
+
+@if (!string.IsNullOrEmpty(Model.ErrorMessage))
+
+{
+    <div class="alert alert-danger">
+        @Model.ErrorMessage
+    </div>
+}
+
+<form method="post">
+    <div class="form-group">
+        <label for="SelectedDate">Special Date:</label>
+        <input type="date" id="SelectedDate" name="SelectedDate" class="form-control" value="@Model.SelectedDate.ToShortDateString()" required />
+    </div>
+
+    <div class="form-group">
+        <label for="SelectedShift">Select Shift:</label>
+        <select id="SelectedShift" name="SelectedShift" class="form-control" required>
+            <option value="Morning">Morning (12:00 PM - 8:00 PM)</option>
+            <option value="Evening">Evening (4:00 PM - 12:00 AM)</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="TaskDescription">Task Description:</label>
+        <input type="text" id="TaskDescription" name="TaskDescription" class="form-control" required />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Save</button>
+</form>
+
+
+@if (Model.Schedules != null && Model.Schedules.Count > 0)
+
+{
+    <h3>Your Existing Schedules:</h3>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Date</th>
+                <th>Shift</th>
+                <th>Description</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var schedule in Model.Schedules)
+
+            {
+                <tr>
+                    <td>@schedule.ScheduleID</td>
+                    <td>@schedule.Date.ToShortDateString()</td>
+                    <td>@schedule.StartTime.ToString(@"hh\:mm") - @schedule.EndTime.ToString(@"hh\:mm")</td>
+                    <td>@schedule.TaskDescription</td>
+                    <td>
+                        <form method="post" asp-page-handler="Delete">
+                            <input type="hidden" name="scheduleId" value="@schedule.ScheduleID" />
+                            <button type="submit" class="btn btn-danger">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
 }

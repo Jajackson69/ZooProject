@@ -54,6 +54,28 @@ namespace BLL
         {
             _scheduleRepository.AddBulkSchedule(schedules);
         }
+        public void AddScheduleWeb(Schedules schedule)
+        {
+            if (HasConflict(schedule.EmployeeID, schedule.Date, schedule.StartTime, schedule.EndTime))
+            {
+                throw new Exception("Schedule conflict detected.");
+            }
+            _scheduleRepository.AddScheduleWeb(schedule);
+        }
+
+        public bool HasConflict(int employeeId, DateTime date, TimeSpan startTime, TimeSpan endTime)
+        {
+            return _scheduleRepository.HasConflict(employeeId, date, startTime, endTime);
+        }
+
+        public List<Schedules> GetByDate(int employeeId, DateTime date)
+        {
+            return _scheduleRepository.GetByDate(employeeId, date);
+        }
+        public List<Schedules> GetShiftsByEmployee(int employeeId)
+        {
+            return _scheduleRepository.GetShiftsByEmployee(employeeId);
+        }
 
     }
 }

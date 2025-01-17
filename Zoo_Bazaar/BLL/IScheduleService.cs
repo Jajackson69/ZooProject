@@ -19,6 +19,9 @@ namespace BLL
         DataTable LoadAllSchedules();
         Shared.Contract GetContractByEmployeeId(int employeeId);
         void AddBulkSchedule(List<Schedule> schedules);
-
+        void AddScheduleWeb(Schedules schedule);
+        bool HasConflict(int employeeId, DateTime date, TimeSpan startTime, TimeSpan endTime);
+        List<Schedules> GetByDate(int employeeId, DateTime date);
+        List<Schedules> GetShiftsByEmployee(int employeeId);
     }
 }
