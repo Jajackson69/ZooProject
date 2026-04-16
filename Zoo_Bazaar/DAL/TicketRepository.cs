@@ -10,7 +10,7 @@ namespace DAL
 {
     public class TicketRepository : ITicketRepository
     {
-        private readonly string _connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123;";
+        private readonly string _connectionString = "Server=mssqlstud.fhict.local;Database=dbi526275_zoo;User Id=dbi526275_zoo;Password=123";
 
         public DataTable GetTickets()
         {
